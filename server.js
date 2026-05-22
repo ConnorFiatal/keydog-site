@@ -55,7 +55,7 @@ app.get('/signup', (_req, res) => res.redirect(301, '/contact'));
 app.get('/support', (_req, res) =>
   res.render('support', {
     title: 'Support — KeyDog',
-    description: 'Need help with KeyDog? Email support@keydog.app and our team will respond within one business day.',
+    description: 'Need help with KeyDog? Email support@keydog.io and our team will respond within one business day.',
     canonical: `${BASE_URL}/support`,
   }));
 
