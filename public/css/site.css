@@ -2175,6 +2175,8 @@ table.am-tbl tr:last-child td { border-bottom:none; }
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
   scrollbar-width: none;
+  -webkit-mask-image: linear-gradient(to right, black calc(100% - 60px), transparent 100%);
+  mask-image: linear-gradient(to right, black calc(100% - 60px), transparent 100%);
 }
 
 .feat-tabs-inner::-webkit-scrollbar { display: none; }
@@ -2236,4 +2238,123 @@ table.am-tbl tr:last-child td { border-bottom:none; }
   width: 14px; height: 14px;
   color: var(--gold);
   flex-shrink: 0;
+}
+
+/* ── Mobile hamburger nav ─────────────────────────────────────────── */
+.nav-hamburger {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 6px;
+  color: rgba(255,255,255,.85);
+  flex-shrink: 0;
+  border-radius: 6px;
+  transition: background 0.15s;
+}
+.nav-hamburger:hover { background: rgba(255,255,255,.08); }
+.nav-hamburger svg { display: block; }
+.nav-hamburger .icon-close { display: none; }
+.nav-hamburger.is-open .icon-menu { display: none; }
+.nav-hamburger.is-open .icon-close { display: block; }
+
+@media (max-width: 768px) {
+  .nav-hamburger { display: flex; }
+}
+
+.mobile-menu {
+  position: fixed;
+  top: var(--nav-h);
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: var(--navy);
+  z-index: 99;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  transform: translateX(100%);
+  transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.mobile-menu.is-open { transform: translateX(0); }
+
+body.menu-open { overflow: hidden; }
+
+.mobile-menu-nav {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding-top: 8px;
+}
+
+.mobile-menu-nav a {
+  display: flex;
+  align-items: center;
+  color: rgba(255,255,255,.75);
+  font-size: 1rem;
+  font-weight: 500;
+  padding: 15px clamp(20px, 5vw, 40px);
+  border-bottom: 1px solid rgba(255,255,255,.07);
+  text-decoration: none;
+  transition: color 0.15s, background 0.15s;
+}
+.mobile-menu-nav a:hover {
+  color: var(--white);
+  background: rgba(255,255,255,.05);
+  text-decoration: none;
+}
+
+.mobile-menu-ctas {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 24px clamp(20px, 5vw, 40px);
+  padding-bottom: max(24px, env(safe-area-inset-bottom, 24px));
+  border-top: 1px solid rgba(255,255,255,.08);
+}
+
+/* ── Trust bar: clean stacking on mobile ──────────────────────────── */
+@media (max-width: 640px) {
+  .trust-inner { flex-direction: column; align-items: flex-start; gap: 16px; }
+  .trust-sectors { gap: 10px 20px; }
+  .trust-sector-divider { display: none; }
+  .trust-stats { gap: 10px 20px; }
+  .trust-divider { display: none; }
+}
+
+/* ── HIW: centre the section heading to match the centred steps ───── */
+.hiw .section-label,
+.hiw .section-title { text-align: center; }
+
+/* ── Hero: reduce height and hide visual on very small screens ──────── */
+@media (max-width: 540px) {
+  .hero-content { padding-top: 48px; padding-bottom: 40px; }
+  .hero-visual { display: none; }
+}
+
+/* ── Feat teaser grid: 2-col on small tablets ─────────────────────── */
+@media (min-width: 441px) and (max-width: 700px) {
+  .feat-teaser-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* ── App mock: prevent horizontal overflow on narrow containers ─────── */
+.app-mock { overflow: hidden; }
+
+/* ── Pricing: give stacked featured card breathing room for badge ────── */
+@media (max-width: 900px) {
+  .pricing-cards .pricing-card-featured { margin-top: 20px; }
+}
+
+/* ── Footer: tighten gap on mid-range screens ─────────────────────── */
+@media (min-width: 641px) and (max-width: 900px) {
+  .footer-inner { gap: clamp(28px, 4vw, 60px); }
+}
+
+/* ── Addons grid: single-col at 500px (earlier than 640px) ────────── */
+@media (max-width: 500px) {
+  .addons-grid { grid-template-columns: 1fr; }
+  .addon-card { flex-direction: column; align-items: flex-start; gap: 8px; }
+  .addon-price { font-size: 1rem; }
 }
