@@ -1134,7 +1134,14 @@ img, svg { display: block; }
   padding: 20px clamp(20px, 5vw, 60px);
   font-size: 0.78rem;
   color: rgba(255,255,255,.3);
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
 }
+.footer-bottom-parent { color: rgba(255,255,255,.22); }
+.footer-bottom-parent a { color: rgba(255,255,255,.35); text-decoration: none; }
+.footer-bottom-parent a:hover { color: rgba(255,255,255,.55); text-decoration: underline; }
 
 @media (max-width: 640px) {
   .footer-inner { grid-template-columns: 1fr; }

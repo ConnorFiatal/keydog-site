@@ -109,6 +109,13 @@ app.get('/privacy', (_req, res) =>
     canonical: `${BASE_URL}/privacy`,
   }));
 
+app.get('/company', (_req, res) =>
+  res.render('company', {
+    title: 'About GoodDog Labs — KeyDog',
+    description: 'KeyDog is built by GoodDog Labs, a software studio focused on operational tools for campus facilities teams.',
+    canonical: `${BASE_URL}/company`,
+  }));
+
 app.get('/robots.txt', (_req, res) => {
   res.type('text/plain');
   res.send([
