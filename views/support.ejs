@@ -20,11 +20,19 @@
 
     <h1>Support</h1>
     <p class="status-lead">
-      Need help with KeyDog? Our support team is here. Email us and we'll get back to you within one business day.
+      Need help with KeyDog? Our support team is here.
     </p>
 
+    <button class="btn btn-gold" id="open-chat-btn" onclick="BrevoConversations('openChat')">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="margin-right:6px;vertical-align:-2px">
+        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+      </svg>
+      Chat with support
+    </button>
+
     <p class="status-note">
-      <a href="mailto:support@keydog.io">support@keydog.io</a>
+      Or email us: <a href="mailto:support@keydog.io">support@keydog.io</a><br>
+      <span style="font-size:0.82rem;opacity:.65">We reply within one business day.</span>
     </p>
 
     <a href="/" class="btn btn-navy">Back to homepage</a>
@@ -32,6 +40,21 @@
 </main>
 
 <%- include('partials/footer') %>
+
+<!-- Brevo Conversations {literal} -->
+<script>
+    (function(d, w, c) {
+        w.BrevoConversationsID = '6a0fbc5e06aa17e6b6039817';
+        w[c] = w[c] || function() {
+            (w[c].q = w[c].q || []).push(arguments);
+        };
+        var s = d.createElement('script');
+        s.async = true;
+        s.src = 'https://conversations-widget.brevo.com/brevo-conversations.js';
+        if (d.head) d.head.appendChild(s);
+    })(document, window, 'BrevoConversations');
+</script>
+<!-- /Brevo Conversations {/literal} -->
 
 </body>
 </html>
