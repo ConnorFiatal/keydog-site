@@ -50,7 +50,7 @@ app.get('/pricing', (_req, res) =>
     plans: PLANS,
   }));
 
-app.get('/signup', (_req, res) => res.redirect(301, '/contact'));
+app.get('/signup', (_req, res) => res.redirect(301, '/sales'));
 
 app.get('/support', (_req, res) =>
   res.render('support', {
@@ -93,7 +93,7 @@ app.get('/success', (_req, res) =>
     noindex: true,
   }));
 
-app.get('/cancel', (_req, res) => res.redirect(301, '/contact'));
+app.get('/cancel', (_req, res) => res.redirect(301, '/sales'));
 
 app.get('/terms', (_req, res) =>
   res.render('terms', {
