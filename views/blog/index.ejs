@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><%- include('../partials/head') %></head>
+<body>
+
+<%- include('../partials/nav') %>
+
+<section class="page-hero page-hero-sm blog-hero">
+  <div class="section-inner text-center">
+    <div class="section-label">The KeyDog Blog</div>
+    <h1 class="page-hero-title"><%= activeCategory ? activeCategory : 'Field notes from the people building KeyDog' %></h1>
+    <p class="page-hero-sub">Customer stories, product releases, and what we're learning from the facilities teams who depend on KeyDog every day.</p>
+  </div>
+</section>
+
+<section class="blog-section">
+  <div class="section-inner">
+
+    <nav class="blog-cat-bar" aria-label="Blog categories">
+      <a href="/blog" class="blog-cat <%= activeCategory ? '' : 'is-active' %>">All posts</a>
+      <% categories.forEach(function(c){ var slug = c.toLowerCase().replace(/\s+/g,'-'); %>
+        <a href="/blog/category/<%= slug %>" class="blog-cat <%= activeCategory === c ? 'is-active' : '' %>"><%= c %></a>
+      <% }); %>
+    </nav>
+
+    <% if (featured) { %>
+      <a href="/blog/<%= featured.slug %>" class="blog-feature">
+        <div class="blog-feature-meta">
+          <span class="blog-cat-chip"><%= featured.category %></span>
+          <span class="blog-meta-sep">·</span>
+          <time datetime="<%= featured.date %>"><%= new Date(featured.date).toLocaleDateString('en-US', { year:'numeric', month:'long', day:'numeric' }) %></time>
+          <span class="blog-meta-sep">·</span>
+          <span><%= featured.readingMinutes %> min read</span>
+        </div>
+        <h2 class="blog-feature-title"><%= featured.title %></h2>
+        <p class="blog-feature-excerpt"><%= featured.description %></p>
+        <% if (featured.author) { %>
+          <div class="blog-author-line">
+            <span class="blog-avatar"><%= featured.author.initials %></span>
+            <span><strong><%= featured.author.name %></strong> · <%= featured.author.title %></span>
+          </div>
+        <% } %>
+      </a>
+    <% } %>
+
+    <div class="blog-grid">
+      <% rest.forEach(function(p){ %>
+        <article class="blog-card">
+          <a href="/blog/<%= p.slug %>" class="blog-card-inner">
+            <div class="blog-card-meta">
+              <span class="blog-cat-chip"><%= p.category %></span>
+              <span class="blog-meta-sep">·</span>
+              <time datetime="<%= p.date %>"><%= new Date(p.date).toLocaleDateString('en-US', { month:'short', day:'numeric', year:'numeric' }) %></time>
+            </div>
+            <h3 class="blog-card-title"><%= p.title %></h3>
+            <p class="blog-card-excerpt"><%= p.description %></p>
+            <% if (p.author) { %>
+              <div class="blog-author-line">
+                <span class="blog-avatar blog-avatar-sm"><%= p.author.initials %></span>
+                <span><%= p.author.name %> · <%= p.readingMinutes %> min</span>
+              </div>
+            <% } %>
+          </a>
+        </article>
+      <% }); %>
+    </div>
+
+  </div>
+</section>
+
+<%- include('../partials/footer') %>
+
+</body>
+</html>

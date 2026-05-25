@@ -3,7 +3,9 @@ const express = require('express');
 const path = require('path');
 
 const webhookRoutes  = require('./routes/webhook');
+const blogRoutes     = require('./routes/blog');
 const { notifyInquiry } = require('./lib/notify');
+const blog = require('./lib/blog');
 
 const app  = express();
 const PORT = process.env.PORT || 3100;
@@ -109,6 +111,8 @@ app.get('/privacy', (_req, res) =>
     canonical: `${BASE_URL}/privacy`,
   }));
 
+app.use('/blog', blogRoutes);
+
 app.get('/company', (_req, res) =>
   res.render('company', {
     title: 'About GoodDog Labs — KeyDog',
@@ -135,13 +139,21 @@ app.get('/sitemap.xml', (_req, res) => {
     { path: '/pricing',  priority: '0.9', changefreq: 'monthly' },
     { path: '/contact',  priority: '0.7', changefreq: 'monthly' },
     { path: '/support',  priority: '0.5', changefreq: 'monthly' },
+    { path: '/blog',     priority: '0.8', changefreq: 'weekly'  },
     { path: '/terms',    priority: '0.3', changefreq: 'yearly'  },
     { path: '/privacy',  priority: '0.3', changefreq: 'yearly'  },
   ];
   const today = new Date().toISOString().slice(0, 10);
-  const urls = pages.map(p =>
+  const staticUrls = pages.map(p =>
     `  <url>\n    <loc>${BASE_URL}${p.path}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>${p.changefreq}</changefreq>\n    <priority>${p.priority}</priority>\n  </url>`
   ).join('\n');
+  const postUrls = blog.all().map(p =>
+    `  <url>\n    <loc>${BASE_URL}/blog/${p.slug}</loc>\n    <lastmod>${p.date}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.7</priority>\n  </url>`
+  ).join('\n');
+  const authorUrls = blog.authors().map(a =>
+    `  <url>\n    <loc>${BASE_URL}/blog/author/${a.slug}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.5</priority>\n  </url>`
+  ).join('\n');
+  const urls = [staticUrls, postUrls, authorUrls].filter(Boolean).join('\n');
   res.type('application/xml');
   res.send(`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`);
 });

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('../partials/head') %>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": <%- JSON.stringify(post.title) %>,
+    "description": <%- JSON.stringify(post.description) %>,
+    "datePublished": "<%= post.date %>",
+    "author": { "@type": "Person", "name": "<%= post.author ? post.author.name : 'KeyDog Team' %>" },
+    "publisher": { "@type": "Organization", "name": "KeyDog", "url": "<%= baseUrl %>" },
+    "mainEntityOfPage": "<%= baseUrl %>/blog/<%= post.slug %>",
+    "articleSection": "<%= post.category %>"
+  }
+  </script>
+</head>
+<body>
+
+<%- include('../partials/nav') %>
+
+<article class="blog-post">
+
+  <header class="blog-post-hero">
+    <div class="section-inner">
+      <div class="blog-post-hero-inner">
+        <a href="/blog" class="blog-back-link">← All posts</a>
+        <div class="blog-post-meta">
+          <span class="blog-cat-chip blog-cat-chip-light"><%= post.category %></span>
+          <span class="blog-meta-sep">·</span>
+          <time datetime="<%= post.date %>"><%= formatDate(post.date) %></time>
+          <span class="blog-meta-sep">·</span>
+          <span><%= post.readingMinutes %> min read</span>
+        </div>
+        <h1 class="blog-post-title"><%= post.title %></h1>
+        <p class="blog-post-dek"><%= post.description %></p>
+        <% if (post.author) { %>
+          <a href="/blog/author/<%= post.author.slug %>" class="blog-post-author">
+            <span class="blog-avatar"><%= post.author.initials %></span>
+            <span class="blog-post-author-text">
+              <strong><%= post.author.name %></strong>
+              <small><%= post.author.title %></small>
+            </span>
+          </a>
+        <% } %>
+      </div>
+    </div>
+  </header>
+
+  <div class="blog-post-body">
+    <div class="section-inner">
+      <div class="blog-prose">
+        <%- post.html %>
+      </div>
+
+      <% if (post.tags && post.tags.length) { %>
+        <div class="blog-tags">
+          <% post.tags.forEach(function(t){ %><span class="blog-tag">#<%= t %></span><% }); %>
+        </div>
+      <% } %>
+
+      <% if (post.author) { %>
+        <aside class="blog-author-card">
+          <a href="/blog/author/<%= post.author.slug %>" class="blog-avatar blog-avatar-lg"><%= post.author.initials %></a>
+          <div class="blog-author-card-body">
+            <div class="blog-author-card-name">
+              <a href="/blog/author/<%= post.author.slug %>"><%= post.author.name %></a>
+            </div>
+            <div class="blog-author-card-title"><%= post.author.title %></div>
+            <p><%= post.author.bio %></p>
+            <a href="/blog/author/<%= post.author.slug %>" class="blog-author-card-link">More from <%= post.author.name.split(' ')[0] %> →</a>
+          </div>
+        </aside>
+      <% } %>
+
+      <nav class="blog-pager" aria-label="Post navigation">
+        <% if (prev) { %>
+          <a href="/blog/<%= prev.slug %>" class="blog-pager-item">
+            <small>← Older</small><strong><%= prev.title %></strong>
+          </a>
+        <% } else { %><span></span><% } %>
+        <% if (next) { %>
+          <a href="/blog/<%= next.slug %>" class="blog-pager-item blog-pager-next">
+            <small>Newer →</small><strong><%= next.title %></strong>
+          </a>
+        <% } else { %><span></span><% } %>
+      </nav>
+
+      <% if (related && related.length) { %>
+        <section class="blog-related">
+          <h2 class="blog-related-title">Keep reading</h2>
+          <div class="blog-grid">
+            <% related.forEach(function(p){ %>
+              <article class="blog-card">
+                <a href="/blog/<%= p.slug %>" class="blog-card-inner">
+                  <div class="blog-card-meta">
+                    <span class="blog-cat-chip"><%= p.category %></span>
+                    <span class="blog-meta-sep">·</span>
+                    <time datetime="<%= p.date %>"><%= new Date(p.date).toLocaleDateString('en-US', { month:'short', day:'numeric', year:'numeric' }) %></time>
+                  </div>
+                  <h3 class="blog-card-title"><%= p.title %></h3>
+                  <p class="blog-card-excerpt"><%= p.description %></p>
+                </a>
+              </article>
+            <% }); %>
+          </div>
+        </section>
+      <% } %>
+
+      <section class="blog-cta">
+        <h2>See KeyDog for yourself</h2>
+        <p>Replace the key spreadsheet. Spin up a live demo or talk to our team about your campus.</p>
+        <div class="blog-cta-actions">
+          <a href="https://demo.keydog.io" class="btn btn-gold" target="_blank" rel="noopener">Try the live demo</a>
+          <a href="/sales" class="btn btn-outline-navy">Talk to sales</a>
+        </div>
+      </section>
+
+    </div>
+  </div>
+</article>
+
+<%- include('../partials/footer') %>
+
+</body>
+</html>
