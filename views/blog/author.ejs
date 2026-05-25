@@ -9,7 +9,9 @@
   <div class="section-inner">
     <a href="/blog" class="blog-back-link blog-back-link-light">← All posts</a>
     <div class="blog-author-hero-inner">
-      <div class="blog-avatar blog-avatar-xl"><%= author.initials %></div>
+      <div class="blog-avatar blog-avatar-xl" aria-label="<%= author.name %>">
+        <% if (author.photo) { %><img src="<%= author.photo %>" alt="<%= author.name %>" width="96" height="96"><% } else { %><%= author.initials %><% } %>
+      </div>
       <div>
         <div class="section-label">Author</div>
         <h1 class="page-hero-title"><%= author.name %></h1>

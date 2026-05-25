@@ -37,7 +37,7 @@
         <p class="blog-post-dek"><%= post.description %></p>
         <% if (post.author) { %>
           <a href="/blog/author/<%= post.author.slug %>" class="blog-post-author">
-            <span class="blog-avatar"><%= post.author.initials %></span>
+            <% if (post.author.photo) { %><img class="blog-avatar" src="<%= post.author.photo %>" alt="<%= post.author.name %>" width="36" height="36"><% } else { %><span class="blog-avatar"><%= post.author.initials %></span><% } %>
             <span class="blog-post-author-text">
               <strong><%= post.author.name %></strong>
               <small><%= post.author.title %></small>
@@ -62,7 +62,9 @@
 
       <% if (post.author) { %>
         <aside class="blog-author-card">
-          <a href="/blog/author/<%= post.author.slug %>" class="blog-avatar blog-avatar-lg"><%= post.author.initials %></a>
+          <a href="/blog/author/<%= post.author.slug %>" class="blog-avatar blog-avatar-lg" aria-label="<%= post.author.name %>">
+            <% if (post.author.photo) { %><img src="<%= post.author.photo %>" alt="<%= post.author.name %>" width="56" height="56" loading="lazy"><% } else { %><%= post.author.initials %><% } %>
+          </a>
           <div class="blog-author-card-body">
             <div class="blog-author-card-name">
               <a href="/blog/author/<%= post.author.slug %>"><%= post.author.name %></a>

@@ -2637,6 +2637,16 @@ body.menu-open { overflow: hidden; }
 .blog-avatar-sm { width: 28px; height: 28px; font-size: 0.75rem; }
 .blog-avatar-lg { width: 56px; height: 56px; font-size: 1.3rem; }
 .blog-avatar-xl { width: 96px; height: 96px; font-size: 2rem; box-shadow: var(--shadow); }
+img.blog-avatar, .blog-avatar img {
+  object-fit: cover;
+  border-radius: 999px;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+img.blog-avatar { width: 36px; height: 36px; }
+img.blog-avatar-sm { width: 28px; height: 28px; }
+.blog-avatar { overflow: hidden; padding: 0; }
 
 /* Post page */
 .blog-post-hero {
