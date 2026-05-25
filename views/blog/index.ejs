@@ -36,7 +36,7 @@
         <p class="blog-feature-excerpt"><%= featured.description %></p>
         <% if (featured.author) { %>
           <div class="blog-author-line">
-            <span class="blog-avatar"><%= featured.author.initials %></span>
+            <% if (featured.author.photo) { %><img class="blog-avatar" src="<%= featured.author.photo %>" alt="<%= featured.author.name %>" width="36" height="36" loading="lazy"><% } else { %><span class="blog-avatar"><%= featured.author.initials %></span><% } %>
             <span><strong><%= featured.author.name %></strong> · <%= featured.author.title %></span>
           </div>
         <% } %>
@@ -56,7 +56,7 @@
             <p class="blog-card-excerpt"><%= p.description %></p>
             <% if (p.author) { %>
               <div class="blog-author-line">
-                <span class="blog-avatar blog-avatar-sm"><%= p.author.initials %></span>
+                <% if (p.author.photo) { %><img class="blog-avatar blog-avatar-sm" src="<%= p.author.photo %>" alt="<%= p.author.name %>" width="28" height="28" loading="lazy"><% } else { %><span class="blog-avatar blog-avatar-sm"><%= p.author.initials %></span><% } %>
                 <span><%= p.author.name %> · <%= p.readingMinutes %> min</span>
               </div>
             <% } %>
