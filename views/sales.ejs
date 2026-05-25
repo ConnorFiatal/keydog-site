@@ -5,53 +5,68 @@
 
 <%- include('partials/nav') %>
 
-<main class="checkout-flow">
-  <div class="checkout-wrap checkout-wrap-narrow">
-    <div class="checkout-card">
-      <div class="section-label">Talk to Sales</div>
-      <h1 class="checkout-title">Let's find the right fit</h1>
-      <p class="checkout-sub">Tell us about your team and we'll walk you through the best plan — or build a custom quote for larger deployments.</p>
+<main class="support-page">
+  <div class="support-header">
+    <div class="section-label">Talk to Sales</div>
+    <h1>Let's find the right fit</h1>
+    <p>Reach us however works best — we'll walk you through the right plan.</p>
+  </div>
 
-      <% if (sent) { %>
-        <p class="checkout-legal" style="font-size:1rem;color:var(--gold);">Message received — we'll be in touch within one business day.</p>
-      <% } else { %>
-      <form action="/sales" method="POST" class="checkout-form">
-        <div class="form-group">
-          <label for="name">Your name</label>
-          <input type="text" id="name" name="name" placeholder="Jane Smith" required autocomplete="name">
-        </div>
-        <div class="form-group">
-          <label for="email">Work email</label>
-          <input type="email" id="email" name="email" placeholder="jane@yourorg.org" required autocomplete="email">
-        </div>
-        <div class="form-group">
-          <label for="org">Organisation name</label>
-          <input type="text" id="org" name="org" placeholder="City School District" required>
-        </div>
-        <div class="form-group">
-          <label for="size">How many buildings do you manage?</label>
-          <select id="size" name="size">
-            <option value="">Select a range</option>
-            <option>1–5</option>
-            <option>6–20</option>
-            <option>21–50</option>
-            <option>50+</option>
-          </select>
-        </div>
-        <div class="form-group">
-          <label for="message">What are you hoping to solve? <span class="label-optional">(optional)</span></label>
-          <textarea id="message" name="message" rows="3" placeholder="e.g. We lose track of keys during handoffs between shifts…"></textarea>
-        </div>
-        <button type="submit" class="btn btn-gold btn-full btn-lg">Send message</button>
-      </form>
-      <% } %>
+  <div class="support-contacts">
 
-      <% if (!sent) { %><p class="checkout-legal">We reply within one business day. No pitch decks, no pressure.</p><% } %>
-    </div>
+    <a href="tel:+18313163188" class="support-card">
+      <div class="support-card-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.6 1.21h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.8a16 16 0 0 0 6 6l.95-1.95a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 15a2 2 0 0 1 0 1.92z"/>
+        </svg>
+      </div>
+      <h2>Call Us</h2>
+      <p class="support-card-action">(831) 316-3188</p>
+      <p class="support-card-note">Mon – Fri, 9 am – 5 pm PT</p>
+    </a>
+
+    <button class="support-card" onclick="BrevoConversations('openChat')">
+      <div class="support-card-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+        </svg>
+      </div>
+      <h2>Chat With Us</h2>
+      <p class="support-card-action">Start a live chat</p>
+      <p class="support-card-note">Typically replies in a few minutes</p>
+    </button>
+
+    <a href="mailto:sales@keydog.io" class="support-card">
+      <div class="support-card-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+          <polyline points="22,6 12,13 2,6"/>
+        </svg>
+      </div>
+      <h2>Email Us</h2>
+      <p class="support-card-action">sales@keydog.io</p>
+      <p class="support-card-note">We reply within one business day</p>
+    </a>
+
   </div>
 </main>
 
 <%- include('partials/footer') %>
+
+<!-- Brevo Conversations {literal} -->
+<script>
+    (function(d, w, c) {
+        w.BrevoConversationsID = '6a0fbc5e06aa17e6b6039817';
+        w[c] = w[c] || function() {
+            (w[c].q = w[c].q || []).push(arguments);
+        };
+        var s = d.createElement('script');
+        s.async = true;
+        s.src = 'https://conversations-widget.brevo.com/brevo-conversations.js';
+        if (d.head) d.head.appendChild(s);
+    })(document, window, 'BrevoConversations');
+</script>
+<!-- /Brevo Conversations {/literal} -->
 
 </body>
 </html>

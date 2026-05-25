@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><%- include('../partials/head') %></head>
+<body>
+
+<%- include('../partials/nav') %>
+
+<section class="page-hero page-hero-sm blog-author-hero">
+  <div class="section-inner">
+    <a href="/blog" class="blog-back-link blog-back-link-light">← All posts</a>
+    <div class="blog-author-hero-inner">
+      <div class="blog-avatar blog-avatar-xl"><%= author.initials %></div>
+      <div>
+        <div class="section-label">Author</div>
+        <h1 class="page-hero-title"><%= author.name %></h1>
+        <p class="blog-author-hero-title"><%= author.title %></p>
+        <p class="page-hero-sub"><%= author.bio %></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="blog-section">
+  <div class="section-inner">
+    <h2 class="blog-related-title">Posts by <%= author.name %></h2>
+    <% if (!posts.length) { %>
+      <p>No posts yet.</p>
+    <% } %>
+    <div class="blog-grid">
+      <% posts.forEach(function(p){ %>
+        <article class="blog-card">
+          <a href="/blog/<%= p.slug %>" class="blog-card-inner">
+            <div class="blog-card-meta">
+              <span class="blog-cat-chip"><%= p.category %></span>
+              <span class="blog-meta-sep">·</span>
+              <time datetime="<%= p.date %>"><%= new Date(p.date).toLocaleDateString('en-US', { month:'short', day:'numeric', year:'numeric' }) %></time>
+            </div>
+            <h3 class="blog-card-title"><%= p.title %></h3>
+            <p class="blog-card-excerpt"><%= p.description %></p>
+          </a>
+        </article>
+      <% }); %>
+    </div>
+  </div>
+</section>
+
+<%- include('../partials/footer') %>
+
+</body>
+</html>
