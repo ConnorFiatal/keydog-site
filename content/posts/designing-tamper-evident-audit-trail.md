@@ -2,6 +2,7 @@
 title: "How We Designed KeyDog's Tamper-Evident Audit Trail"
 description: "A deep look at the engineering decisions behind the KeyDog audit log — why it is append-only, how we keep it tamper-evident without a blockchain, and what that means for compliance teams."
 date: "2025-12-16"
+hero: "/img/blog/designing-tamper-evident-audit-trail.png"
 author: "diego-guisande"
 category: "Feature"
 tags: ["audit log", "compliance", "engineering", "postgres"]

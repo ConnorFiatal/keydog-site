@@ -2,6 +2,7 @@
 title: "Key Agreements, Signed: PDF Workflows That Hold Up in a Dispute"
 description: "A signed key agreement is the difference between a recoverable lost-key incident and a he-said-she-said. KeyDog generates them automatically at issuance. Here is what is in them, why each element matters, and how to customise them for your campus."
 date: "2026-04-07"
+hero: "/img/blog/key-agreements-pdf-workflows.png"
 author: "connor-fiatal"
 category: "Feature"
 tags: ["key agreements", "PDF", "policy", "documentation"]

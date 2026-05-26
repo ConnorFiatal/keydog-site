@@ -48,6 +48,14 @@
     </div>
   </header>
 
+  <% if (post.hero) { %>
+    <figure class="blog-post-hero-figure">
+      <div class="section-inner">
+        <img src="<%= post.hero %>" alt="<%= post.heroAlt %>" loading="eager">
+      </div>
+    </figure>
+  <% } %>
+
   <div class="blog-post-body">
     <div class="section-inner">
       <div class="blog-prose">

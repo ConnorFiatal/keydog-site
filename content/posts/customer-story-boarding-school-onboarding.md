@@ -2,6 +2,7 @@
 title: "Customer Story: How a Boarding School Onboarded 1,200 Keys in a Weekend"
 description: "A century-old boarding school in the northeast was sitting on a paper-and-binder key system with 1,200 keys across nine buildings. They went live on KeyDog in 72 hours. Here is how."
 date: "2026-03-10"
+hero: "/img/blog/customer-story-boarding-school-onboarding.png"
 author: "chad-reynolds"
 category: "Customer Story"
 tags: ["case study", "K-12", "boarding school", "implementation"]

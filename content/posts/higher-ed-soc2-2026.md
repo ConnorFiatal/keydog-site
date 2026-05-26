@@ -2,6 +2,7 @@
 title: "What Higher Ed Facilities Teams Should Know About SOC 2 in 2026"
 description: "SOC 2 is no longer just a problem for SaaS vendors. Procurement teams at universities and community colleges are starting to require it from any vendor that touches operational data. Here is what facilities directors need to understand."
 date: "2026-02-24"
+hero: "/img/blog/higher-ed-soc2-2026.png"
 author: "connor-fiatal"
 category: "Industry"
 tags: ["SOC 2", "compliance", "higher education", "procurement"]

@@ -2,6 +2,7 @@
 title: "Floor Plans in KeyDog: From PDF to Live Access Map"
 description: "Most facilities teams have building floor plans sitting in a PDF or a closet somewhere. KeyDog turns them into a live, clickable map of every key and door on campus. Here is how the feature was built and how customers are using it."
 date: "2026-01-27"
+hero: "/img/blog/floor-plans-from-pdf-to-live-access-map.png"
 author: "connor-fiatal"
 category: "Feature"
 tags: ["floor plans", "feature", "spatial data"]

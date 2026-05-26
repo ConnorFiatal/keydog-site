@@ -2657,6 +2657,26 @@ img.blog-avatar-sm { width: 28px; height: 28px; }
   padding-block: clamp(40px, 5vw, 72px) clamp(48px, 6vw, 96px);
 }
 .blog-post-hero-inner { max-width: 820px; }
+
+.blog-post-hero-figure {
+  margin: 0;
+  margin-top: clamp(-72px, -5vw, -40px);
+  margin-bottom: clamp(32px, 4vw, 56px);
+  position: relative;
+  z-index: 1;
+}
+.blog-post-hero-figure img {
+  display: block;
+  width: 100%;
+  max-width: 980px;
+  margin: 0 auto;
+  height: auto;
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+  border-radius: 14px;
+  box-shadow: 0 18px 48px rgba(10, 20, 40, 0.28);
+  background: var(--navy-700);
+}
 .blog-back-link {
   display: inline-block;
   font-size: 0.85rem;

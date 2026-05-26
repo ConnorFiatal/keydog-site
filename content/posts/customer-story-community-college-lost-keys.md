@@ -2,6 +2,7 @@
 title: "Customer Story: How One Community College Cut Lost Keys 78% in 90 Days"
 description: "A mid-sized community college had 47 active master and classroom keys, a turnover-heavy facilities team, and a spreadsheet that nobody trusted. Ninety days after switching to KeyDog, lost-key incidents dropped 78%. Here is exactly what changed."
 date: "2026-01-13"
+hero: "/img/blog/customer-story-community-college-lost-keys.png"
 author: "chad-reynolds"
 category: "Customer Story"
 tags: ["case study", "higher education", "community college", "ROI"]

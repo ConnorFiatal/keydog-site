@@ -2,6 +2,7 @@
 title: "Release Notes — KeyDog 2.3: Self-Service Kiosks, Bulk Imports, and More"
 description: "KeyDog 2.3 ships self-service checkout kiosks, a much-improved bulk import flow, a redesigned dashboard, and a handful of smaller wins. Full notes from the engineering team."
 date: "2026-02-10"
+hero: "/img/blog/release-notes-2-3-kiosks-bulk-imports.png"
 author: "diego-guisande"
 category: "Release Notes"
 tags: ["release notes", "kiosks", "bulk import", "v2.3"]

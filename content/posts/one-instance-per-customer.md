@@ -2,6 +2,7 @@
 title: "Inside the Stack: Why KeyDog Runs One Instance Per Customer"
 description: "Most SaaS products are multi-tenant. KeyDog is not. Every customer gets their own dedicated instance with their own database. Here is why we made that choice, what it costs us, and what it gets you."
 date: "2026-03-24"
+hero: "/img/blog/one-instance-per-customer.png"
 author: "diego-guisande"
 category: "Product"
 tags: ["architecture", "single-tenant", "infrastructure", "isolation"]

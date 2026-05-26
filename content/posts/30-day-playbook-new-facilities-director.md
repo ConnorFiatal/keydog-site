@@ -2,6 +2,7 @@
 title: "Onboarding a New Facilities Director: The 30-Day KeyDog Playbook"
 description: "You just took the facilities director job. The previous director left no documentation. There are 600 keys, 14 buildings, and three months until your first board report. Here is the 30-day playbook we wrote with a dozen new directors."
 date: "2026-04-21"
+hero: "/img/blog/30-day-playbook-new-facilities-director.png"
 author: "chad-reynolds"
 category: "Industry"
 tags: ["facilities director", "onboarding", "playbook", "leadership transition"]

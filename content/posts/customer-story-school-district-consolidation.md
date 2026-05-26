@@ -2,6 +2,7 @@
 title: "Customer Story: Why One School District Replaced Three Apps with KeyDog"
 description: "A mid-sized school district was running a key tracker, a separate fob management system, and a homegrown access database. They consolidated all three into KeyDog. Here is what changed — and what the IT director wishes he had done sooner."
 date: "2026-05-19"
+hero: "/img/blog/customer-story-school-district-consolidation.png"
 author: "chad-reynolds"
 category: "Customer Story"
 tags: ["case study", "K-12", "school district", "consolidation"]
