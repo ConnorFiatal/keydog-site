@@ -1757,7 +1757,7 @@ img, svg { display: block; }
 
 .feat-layout {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: clamp(40px, 6vw, 80px);
   align-items: center;
   width: 100%;
@@ -1837,11 +1837,13 @@ img, svg { display: block; }
   z-index: 1;
 }
 
-@media (max-width: 860px) {
+@media (max-width: 1000px) {
   .feat-section { min-height: auto; padding: clamp(48px, 7vw, 80px) 0; }
   .feat-layout { grid-template-columns: 1fr; gap: 36px; }
   .feat-section:nth-child(even) .feat-text  { order: 1; }
   .feat-section:nth-child(even) .feat-image { order: 2; }
+  .feat-image .am-inner { height:360px; }
+  .feat-image .app-mock { max-width: 640px; margin: 0 auto; }
 }
 
 /* ── App Mockup (contextualized demo screenshots) ───────────────── */
@@ -1869,7 +1871,7 @@ img, svg { display: block; }
 .feat-image .am-inner { height:330px; }
 .demo-image-wrap .am-inner { height:390px; }
 .am-sidebar {
-  width:148px; min-width:148px; background:#0d1f3c;
+  width:130px; min-width:130px; background:#0d1f3c;
   display:flex; flex-direction:column; overflow:hidden;
 }
 .am-sidebar-logo {
@@ -1943,12 +1945,12 @@ img, svg { display: block; }
 .am-status-pill.am-active { background:#eef2ff; color:#1e3a5f; font-weight:600; }
 table.am-tbl { width:100%; border-collapse:collapse; font-size:11px; }
 table.am-tbl th {
-  padding:4px 10px; text-align:left; font-size:9.5px; font-weight:600;
+  padding:4px 8px; text-align:left; font-size:9.5px; font-weight:600;
   color:#9ca3af; text-transform:uppercase; letter-spacing:.04em;
   border-bottom:1px solid #e8eaed; background:#f9fafb; white-space:nowrap;
 }
 table.am-tbl td {
-  padding:5px 10px; border-bottom:1px solid #f1f5f9;
+  padding:5px 8px; border-bottom:1px solid #f1f5f9;
   color:#374151; white-space:nowrap; overflow:hidden;
 }
 table.am-tbl tr:last-child td { border-bottom:none; }
