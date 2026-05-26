@@ -24,13 +24,13 @@
 
   <header class="blog-post-hero<%= post.hero ? ' blog-post-hero-with-image' : '' %>">
     <div class="section-inner">
+      <a href="/blog" class="blog-back-link">← All posts</a>
+      <% if (post.hero) { %>
+        <figure class="blog-post-hero-figure">
+          <img src="<%= post.hero %>" alt="<%= post.heroAlt %>" loading="eager">
+        </figure>
+      <% } %>
       <div class="blog-post-hero-inner">
-        <a href="/blog" class="blog-back-link">← All posts</a>
-        <% if (post.hero) { %>
-          <figure class="blog-post-hero-figure">
-            <img src="<%= post.hero %>" alt="<%= post.heroAlt %>" loading="eager">
-          </figure>
-        <% } %>
         <div class="blog-post-meta">
           <span class="blog-cat-chip blog-cat-chip-light"><%= post.category %></span>
           <span class="blog-meta-sep">·</span>

@@ -2664,22 +2664,33 @@ img.blog-avatar-sm { width: 28px; height: 28px; }
   padding-block: clamp(28px, 3.5vw, 44px) clamp(40px, 5vw, 72px);
   background: linear-gradient(180deg, var(--navy) 0%, var(--navy-700) 100%);
 }
-.blog-post-hero-with-image .blog-back-link { margin-bottom: 24px; }
+.blog-post-hero-with-image .blog-back-link { margin-bottom: 20px; }
 
 .blog-post-hero-figure {
-  margin: 0 0 28px;
-  border-radius: 12px;
+  margin: 0 0 32px;
+  border-radius: 14px;
   overflow: hidden;
   border: 1px solid rgba(255,255,255,.08);
-  box-shadow: 0 12px 32px rgba(0,0,0,.32);
+  box-shadow: 0 16px 40px rgba(0,0,0,.34);
   background: var(--navy-700);
+  /* Wider than the 820px text column but capped so it doesn't dwarf the
+     title on large screens. Left-aligned with the title block below. */
+  width: 100%;
+  max-width: 1040px;
 }
 .blog-post-hero-figure img {
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 2 / 1;
+  aspect-ratio: 21 / 9;
   object-fit: cover;
+}
+@media (max-width: 640px) {
+  .blog-post-hero-figure {
+    border-radius: 10px;
+    margin-bottom: 24px;
+  }
+  .blog-post-hero-figure img { aspect-ratio: 16 / 9; }
 }
 .blog-back-link {
   display: inline-block;
