@@ -2,6 +2,7 @@
 title: "Release Notes — KeyDog 2.4: Approvals, Custom Roles, and the New Permissions Engine"
 description: "KeyDog 2.4 introduces a complete rewrite of the permissions system: custom roles, fine-grained approvals, request workflows, and a much-improved reports section. The full notes from engineering."
 date: "2026-05-05"
+hero: "/img/blog/release-notes-2-4-permissions-engine.png"
 author: "diego-guisande"
 category: "Release Notes"
 tags: ["release notes", "permissions", "approvals", "v2.4"]
