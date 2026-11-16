@@ -3002,3 +3002,13 @@ img.blog-avatar-sm { width: 28px; height: 28px; }
   line-height: 1.7;
 }
 .scope-note strong { color: var(--navy); }
+
+/* Small screens: keep screenshots at a readable size and let the frame scroll sideways */
+@media (max-width: 600px) {
+  .shot { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .shot img { width: auto; max-width: none; min-width: 560px; }
+}
+@media (max-width: 600px) {
+  .feat-layout, .demo-layout { grid-template-columns: minmax(0, 1fr); }
+  .feat-image, .demo-image-wrap { min-width: 0; }
+}
