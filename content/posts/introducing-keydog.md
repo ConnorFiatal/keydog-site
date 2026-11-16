@@ -1,60 +1,56 @@
 ---
-title: "Introducing KeyDog: Key & Door Management Built for Campus Facilities"
-description: "After eighteen months of design and pilots with real facilities teams, KeyDog is now generally available. Here is what we built, who it is for, and why it does not look like the access control software you are used to."
-date: "2025-11-18"
+title: "Introducing KeyDog: Master Key Systems, Pinning and Key Control"
+description: "KeyDog is Windows software for designing master key systems, pinning cylinders, recovering inherited systems and keeping every key on record. Here is what it does, who it is for, and what it does not do yet."
+date: "2026-11-16"
 author: "connor-fiatal"
 category: "Company"
-tags: ["announcement", "product launch", "facilities"]
+tags: ["announcement", "master key systems", "pinning", "key control"]
 ---
 
-Today we are making KeyDog generally available.
+KeyDog is a Windows program for the work that sits between a key blank and a door: designing a master key system, pinning the cylinders, recovering a system nobody has records for, and keeping track of every key that comes out of the shop.
 
-KeyDog is a key and door management platform for the people who run campuses. Schools. Colleges. Healthcare facilities. Municipal sites. The kind of operation where there are hundreds or thousands of physical keys, dozens of doors, several layers of staff turnover per year, and a binder somewhere that is supposed to keep track of all of it.
-
-This launch comes after eighteen months of design, three months of paid pilots, and roughly nine hundred hours of conversations with facilities directors, security supervisors, and administrative staff. It does not solve every problem in physical access. It does solve the operational problem of who has what right now, and whether you can prove it.
+This post explains what we built, who it is for, and where it still falls short.
 
 ## Why we built it
 
-My background is in operating complex physical systems — semiconductor fabs, manufacturing plants, capital projects. I have spent a lot of time in rooms where someone needed a specific tool, a specific record, or a specific signature, and where the answer to "where is it" was either "I do not know" or "let me check the binder."
+Most of the tools a locksmith uses for this work were built one job at a time. A generator here, a spreadsheet there, a paper binder for the keys that were handed out, and a pinning chart copied by hand. Each one works until a customer asks a question that spans two of them.
 
-The binder is always wrong. It is wrong because it is maintained by a human under time pressure, and because the person who knows what is actually in it left two reorgs ago. Every operational discipline I have worked in eventually replaces the binder with a system that is honest about state — that knows the difference between the model of reality and reality itself, and that captures every change to either one.
+Typical questions: which doors does this master open, and what happens if it is lost? Which bittings would a new change key collide with? Who has the key that opens the server room, and when did they last sign for it?
 
-Facilities teams have not had that system for physical keys. Most of the access control market is focused on electronic credentials — readers, controllers, badge management. Physical keys, which are still the dominant access mechanism for the majority of doors on the average campus, get treated like a leftover problem. The answer has been "use a spreadsheet" or "buy enterprise security software that was designed for the federal government and costs accordingly."
+We wanted one program that holds the design, the records and the custody trail, and that checks its own work. We also wanted the records to stay readable if we disappear, so a customer's data never depends on us to be read.
 
-We do not think those are the only options. KeyDog is what sits between them.
+## What KeyDog does
 
-## What KeyDog actually does
+- **Master key system design.** Choose a keyway from the spec library, enter or generate a top master, and describe the levels. KeyDog generates the keys under them using total position progression or rotating constant, and checks depth limits, MACS and progression rules as you work.
+- **Analysis.** It looks for unwanted cross keys, incidental masters and ghost keys before anything is cut.
+- **Pinning.** Pinning per cylinder is worked out from the keys each lock must accept, with a pin diagram and the kit's part numbers.
+- **Recovery.** Paste in decoded keys and pulled-cylinder pinnings. KeyDog works out a likely structure and rebuilds it as a committed system if you agree with the reading.
+- **Records and issuance.** Customers, sites, doors, cylinders, holders, rings, receipts and deposits. Every issue and return is recorded with the person who handled it.
+- **Audit.** An append-only log, protected by the database itself, with a hash chain you can check from the audit screen.
 
-KeyDog is not access control hardware. It does not sit on the wire between a reader and a door. It is the system of record that tells you, for every physical key and every door on your campus, who is responsible for it, who has the right to use it, and what has happened to it over time.
-
-The core modules:
-
-- **Physical key tracking.** Every key is a record. Every issuance, return, and status change is an event in an immutable log. Automated reminders go out for overdue keys without anyone having to chase.
-- **Door management.** Every door has a record — the hardware that is installed, the fob profile that applies, the access level, the building, the floor plan pin. When the hardware is replaced, the change is captured.
-- **Fob profiles.** Electronic access mapped to people, doors, and zones. When somebody leaves, you can see exactly which profiles they held without cross-referencing the access control system against HR.
-- **Audit trail.** Every action taken in the system is captured with the user, the timestamp, the resource, and a plain-language description. The log cannot be edited from inside the application.
-- **Staff and safe management.** Combinations, system credentials, and access PINs live in role-gated records. Reveals are logged.
-- **Key agreements.** PDFs that auto-populate from the issuance record, get signed, and live with the transaction.
-- **Floor plans.** Upload the building plan. Pin the keys and doors to it. New staff can find their way without learning your numbering convention.
-
-That is the surface. The deeper design choice is that everything is built around the audit log. Every other surface in the application is a view of events that have happened. You cannot change the past in KeyDog — you can only add new events.
+Your data lives in one encrypted database file. The program can also run against a shop server, so several computers share the same records.
 
 ## Who it is for
 
-We built KeyDog for a specific kind of organization:
+KeyDog is built for two kinds of user:
 
-- You manage at least one building. Probably several.
-- You have somewhere between a few dozen and a few thousand physical keys in active circulation.
-- You have a mixed environment — physical keys on most doors, electronic credentials on the high-traffic or high-security ones.
-- You have to answer audit questions. Maybe from a regulator, maybe from insurance, maybe from a board.
-- You have lost track of at least one key in the last year. Most teams who talk to us have lost track of many more than that.
+- **Locksmith shops** that design and cut systems for customers, and need the design, the pinning and the records to agree.
+- **Facilities teams** at schools, colleges, hospitals and government sites that hold the keys for their own buildings and need to know who has what.
 
-If you are in this position, KeyDog is built for you. If you are running a small office with twelve keys and three doors, you are probably fine with what you have. If you are operating a federal-grade SCIF, you need more than we offer.
+If you only have a dozen keys and three doors, a labelled cabinet and a sign-out sheet may still serve you well.
 
-## How to try it
+## What it does not do yet
 
-Pricing starts at $49 a month for the Starter plan, which covers one building, three admin seats, and the full core feature set. The Campus plan is $199 a month and covers up to five buildings with the full add-on stack. Pricing details are on the [pricing page](/pricing).
+We would rather you hear this from us than find it out later.
 
-There is a [live demo](https://demo.keydog.io) you can poke at without signing up — it is loaded with a synthetic community college and shows every module the way a real customer would see it. If you want to talk to us about your specific environment, [our sales team is one form away](/sales).
+- **Windows only.** There is no Mac version.
+- **Pin tumbler cylinders only.** Sidelocks, disc, dimple and high-security hardware each need their own geometry, and most of them are not in the program.
+- **No interchangeable core pinning** (SFIC or LFIC).
+- **The hosted edition is in development.** The shop server is the multi-computer option today.
+- **Some manufacturer data is unverified.** Only the Schlage SC1 six-pin specification has been checked against the manufacturer's own sheet. The other specs are marked as unverified in the library.
 
-This is the start. We have a road map that runs through mid-2027, most of which came directly out of pilot feedback. We will be shipping continuously, and we will be writing about what we ship here. Thanks for reading. We are glad you are here.
+## How to start
+
+KeyDog is sold per customer and per edition, and pricing depends on how you work. [Tell us about your shop or campus](/sales) and we will send a quote and the installer. Questions before that are welcome at [support](/support).
+
+Thanks for reading.

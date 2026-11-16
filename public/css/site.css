@@ -2954,3 +2954,51 @@ img.blog-avatar-sm { width: 28px; height: 28px; }
   .blog-pager-next { text-align: left; }
   .blog-author-card { flex-direction: column; text-align: center; align-items: center; }
 }
+
+/* ── Real app screenshots (desktop app) ─────────────────────────── */
+.shot {
+  margin: 0;
+  width: 100%;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: var(--white);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-xl);
+}
+.shot img { display: block; width: 100%; height: auto; }
+.shot figcaption {
+  padding: 8px 14px;
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  background: var(--off-white);
+  border-top: 1px solid var(--border-light);
+}
+.hero-visual .shot { max-width: 640px; border-color: rgba(255,255,255,.12); }
+.feat-image .shot { max-width: 720px; margin: 0 auto; }
+.demo-image-wrap .shot { max-width: 720px; }
+
+/* Editions (pricing page) */
+.edition-status {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--gold-pale);
+  color: var(--navy);
+  margin-bottom: 0.75rem;
+}
+.scope-note {
+  max-width: 880px;
+  margin: 2.5rem auto 0;
+  padding: 20px 24px;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--off-white);
+  font-size: 0.9rem;
+  color: var(--text-mid);
+  line-height: 1.7;
+}
+.scope-note strong { color: var(--navy); }

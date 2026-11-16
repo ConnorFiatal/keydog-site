@@ -9,9 +9,9 @@
   <div class="checkout-wrap checkout-wrap-narrow">
 
     <div class="checkout-card">
-      <div class="section-label">Enterprise &amp; Sales</div>
+      <div class="section-label">Sales</div>
       <h1 class="checkout-title">Talk to the team</h1>
-      <p class="checkout-sub">Tell us about your institution and we'll put together a tailored quote. Your account will be ready within 24 hours of your request.</p>
+      <p class="checkout-sub">Tell us about your shop or institution and we'll put together a quote.</p>
 
       <form action="/contact" method="POST" class="checkout-form">
         <div class="form-group">
@@ -23,11 +23,11 @@
           <input type="email" id="email" name="email" placeholder="jane@university.edu" required autocomplete="email">
         </div>
         <div class="form-group">
-          <label for="institution">Institution name</label>
-          <input type="text" id="institution" name="institution" placeholder="State University" required>
+          <label for="institution">Shop or institution name</label>
+          <input type="text" id="institution" name="institution" placeholder="Acme Lock &amp; Safe" required>
         </div>
         <div class="form-group">
-          <label for="buildings">Number of buildings to manage</label>
+          <label for="buildings">Customer buildings you manage keys for</label>
           <select id="buildings" name="buildings">
             <option value="">Select a range</option>
             <option>1–5</option>
@@ -38,7 +38,7 @@
         </div>
         <div class="form-group">
           <label for="message">Anything else we should know? <span class="label-optional">(optional)</span></label>
-          <textarea id="message" name="message" rows="4" placeholder="e.g. We need SSO, or we're migrating from a legacy system…"></textarea>
+          <textarea id="message" name="message" rows="4" placeholder="e.g. We need several computers, or we're migrating from another keying program…"></textarea>
         </div>
         <button type="submit" class="btn btn-gold btn-full btn-lg">Send message</button>
       </form>

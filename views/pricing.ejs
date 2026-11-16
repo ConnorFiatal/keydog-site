@@ -9,51 +9,28 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How does the free trial work?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Every plan starts with a 14-day free trial. Contact our team and your account will be set up within 24 hours — you'll receive login details by email. No payment details needed to get started."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What counts as a campus building?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Any physical building you manage keys and doors for — dorms, academic buildings, rec centres, etc. Each one counts as one campus building in your plan."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can I upgrade or downgrade my plan?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, at any time. Contact us and we'll handle the change. Upgrades take effect immediately; downgrades apply at the end of your billing period."
-      }
+      "name": "How much does KeyDog cost?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Pricing is quoted per customer and edition. Tell us how you work and we will send a quote." }
     },
     {
       "@type": "Question",
       "name": "Where is my data stored?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Your data is stored on our managed infrastructure in an isolated, private database — your data never mingles with other tenants'."
-      }
+      "acceptedAnswer": { "@type": "Answer", "text": "On the Desktop edition, in one encrypted file on your computer. With a shop server, on the server you run. Backups go to any folder you choose, including a network or cloud-synced folder." }
     },
     {
       "@type": "Question",
-      "name": "Is there a per-key or per-door limit?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No hard limits. Track as many keys and doors as your campus needs."
-      }
+      "name": "What if I forget the database passphrase?",
+      "acceptedAnswer": { "@type": "Answer", "text": "There is no back door. KeyDog offers to print a recovery sheet when you create a database and reminds you once a year to check it is stored safely." }
     },
     {
       "@type": "Question",
-      "name": "How does cancellation work?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Cancel any time by contacting us. Your data export is available for 30 days after cancellation."
-      }
+      "name": "Can I take my data out of KeyDog?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. Each customer can be exported as a documented client file, every list exports to CSV, and a client data package can be produced when service ends." }
+    },
+    {
+      "@type": "Question",
+      "name": "Does KeyDog run on Mac?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. KeyDog is Windows software." }
     }
   ]
 }
@@ -67,9 +44,9 @@
 
   <section class="page-hero page-hero-sm">
     <div class="section-inner text-center">
-      <div class="section-label">Pricing</div>
-      <h1 class="page-hero-title">Simple, transparent plans</h1>
-      <p class="page-hero-sub">No hidden fees. No per-seat surprises. Cancel any time.</p>
+      <div class="section-label">Editions</div>
+      <h1 class="page-hero-title">Pick the setup that fits your shop</h1>
+      <p class="page-hero-sub">The same program on one PC, on several computers, or hosted. Pricing is quoted per customer.</p>
     </div>
   </section>
 
@@ -78,205 +55,83 @@
 
       <div class="pricing-cards pricing-cards-lg">
 
-        <!-- Starter -->
+        <!-- Desktop -->
         <div class="pricing-card">
           <div class="plan-header">
-            <div class="plan-name">Starter</div>
-            <div class="plan-price">
-              <span class="price-amount">$49</span>
-              <span class="price-period">/month</span>
-            </div>
-            <p class="plan-desc">Up to 15 buildings. Unlimited admins. Core key and door tracking.</p>
+            <div class="plan-name">Desktop</div>
+            <span class="edition-status">Available</span>
+            <p class="plan-desc">One shop, one computer. The database is a single encrypted file you control.</p>
           </div>
           <ul class="plan-features plan-features-full">
-            <li class="feat-yes">Up to 15 campus buildings</li>
-            <li class="feat-yes">Unlimited admin users</li>
-            <li class="feat-yes">Unlimited keys &amp; users</li>
-            <li class="feat-yes">Physical key checkout &amp; recovery</li>
-            <li class="feat-yes">Door records &amp; fob profiles</li>
-            <li class="feat-yes">Staff &amp; safe management</li>
-            <li class="feat-yes">Audit log (3-year retention)</li>
-            <li class="feat-yes">Email overdue alerts</li>
-            <li class="feat-yes">CSV import &amp; export</li>
-            <li class="feat-yes">Custom subdomain</li>
-            <li class="feat-yes">Requests &amp; approval workflows</li>
-            <li class="feat-yes">Staff self-service portal</li>
-            <li class="feat-no">Floor plan management</li>
-            <li class="feat-no">Key agreement workflows</li>
-            <li class="feat-no">Ring checkout system</li>
-            <li class="feat-no">Vehicle fleet management</li>
-            <li class="feat-no">Teams &amp; group management</li>
-            <li class="feat-no">Self-service kiosks</li>
-            <li class="feat-no">Access planning templates</li>
+            <li class="feat-yes">Master key system design and pinning</li>
+            <li class="feat-yes">Cross-key analysis and recovery</li>
+            <li class="feat-yes">Customers, sites, doors and keys</li>
+            <li class="feat-yes">Issuance, receipts and custody history</li>
+            <li class="feat-yes">Rekeying, ordering and key agreements</li>
+            <li class="feat-yes">Work orders, inventory and invoices</li>
+            <li class="feat-yes">Optional user accounts and roles</li>
+            <li class="feat-yes">Tamper-evident audit log</li>
+            <li class="feat-yes">Scheduled encrypted backups</li>
+            <li class="feat-yes">PDF, Excel and CSV export</li>
+            <li class="feat-no">More than one computer at once</li>
+            <li class="feat-no">Phone page for field look-ups</li>
           </ul>
-          <a href="/sales" class="btn btn-navy btn-full">Contact sales</a>
-          <p class="plan-trial-note">14-day free trial &nbsp;·&nbsp; Setup within 24 hours</p>
+          <a href="/sales" class="btn btn-navy btn-full">Request pricing</a>
         </div>
 
-        <!-- Campus (featured) -->
+        <!-- Shop server -->
         <div class="pricing-card pricing-card-featured">
-          <div class="plan-badge">Most popular</div>
+          <div class="plan-badge">For growing shops</div>
           <div class="plan-header">
-            <div class="plan-name">Campus</div>
-            <div class="plan-price">
-              <span class="price-amount">$199</span>
-              <span class="price-period">/month</span>
-            </div>
-            <p class="plan-desc">Up to 50 buildings with every feature included. The complete platform for facilities teams of any size.</p>
+            <div class="plan-name">Shop server</div>
+            <span class="edition-status">Available</span>
+            <p class="plan-desc">Several computers share one database on a server you run, with roles enforced on the server.</p>
           </div>
           <ul class="plan-features plan-features-full">
-            <li class="feat-yes">Up to 50 campus buildings</li>
-            <li class="feat-yes">Unlimited admin users</li>
-            <li class="feat-yes">Unlimited keys &amp; users</li>
-            <li class="feat-yes">Physical key checkout &amp; recovery</li>
-            <li class="feat-yes">Door records &amp; fob profiles</li>
-            <li class="feat-yes">Staff &amp; safe management</li>
-            <li class="feat-yes">Audit log (10-year retention)</li>
-            <li class="feat-yes">Email overdue alerts</li>
-            <li class="feat-yes">CSV import &amp; export</li>
-            <li class="feat-yes">Custom subdomain</li>
-            <li class="feat-yes">Requests &amp; approval workflows</li>
-            <li class="feat-yes">Staff self-service portal</li>
-            <li class="feat-yes">Floor plan management</li>
-            <li class="feat-yes">Key agreement workflows</li>
-            <li class="feat-yes">Ring checkout system</li>
-            <li class="feat-yes">Vehicle fleet management</li>
-            <li class="feat-yes">Teams &amp; group management</li>
-            <li class="feat-yes">Self-service kiosks</li>
-            <li class="feat-yes">Access planning templates</li>
+            <li class="feat-yes">Everything in Desktop</li>
+            <li class="feat-yes">Two or more computers at once</li>
+            <li class="feat-yes">HTTPS only, sign-in required</li>
+            <li class="feat-yes">Roles and audit log enforced server-side</li>
+            <li class="feat-yes">Automatic backups with an offsite copy</li>
+            <li class="feat-yes">Move an existing database onto the server</li>
+            <li class="feat-yes">Phone page for look-ups and issuing in the field</li>
+            <li class="feat-yes">Works across locations over your VPN</li>
           </ul>
-          <a href="/sales" class="btn btn-gold btn-full">Contact sales</a>
-          <p class="plan-trial-note">14-day free trial &nbsp;·&nbsp; Setup within 24 hours</p>
+          <a href="/sales" class="btn btn-gold btn-full">Request pricing</a>
         </div>
 
-        <!-- Enterprise -->
+        <!-- Hosted -->
         <div class="pricing-card">
           <div class="plan-header">
-            <div class="plan-name">Enterprise</div>
-            <div class="plan-price">
-              <span class="price-amount">Custom</span>
-            </div>
-            <p class="plan-desc">Campus plan plus SSO / SAML for institutions with centralised identity management requirements.</p>
+            <div class="plan-name">Hosted</div>
+            <span class="edition-status">In development</span>
+            <p class="plan-desc">KeyDog run for you online, with access for your clients. Ask about early access.</p>
           </div>
           <ul class="plan-features plan-features-full">
-            <li class="feat-yes">Everything in Campus</li>
-            <li class="feat-yes">SSO / SAML integration</li>
-            <li class="feat-yes">Uptime SLA</li>
-            <li class="feat-yes">Dedicated onboarding &amp; support</li>
+            <li class="feat-yes">Everything in Shop server</li>
+            <li class="feat-yes">A separate database per company</li>
+            <li class="feat-yes">Two-factor sign-in</li>
+            <li class="feat-yes">Staff request portal</li>
+            <li class="feat-yes">Offline queue for field laptops</li>
+            <li class="feat-no">Client portal with access codes (planned)</li>
           </ul>
-          <a href="/sales" class="btn btn-navy btn-full">Contact sales</a>
-          <p class="plan-trial-note">Tailored quote &nbsp;·&nbsp; Pilot period available</p>
+          <a href="/sales" class="btn btn-navy btn-full">Ask about early access</a>
         </div>
 
       </div>
 
       <div class="pricing-trust-row">
         <div class="pricing-trust-badge">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-          Dedicated instance — your data is never shared with other tenants
+          Encrypted database and encrypted backups
         </div>
         <div class="pricing-trust-badge">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-          Full audit log included on every plan
+          Append-only audit log in every edition
         </div>
         <div class="pricing-trust-badge">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-          Account live within 24 hours
+          Your records export to open formats
         </div>
         <div class="pricing-trust-badge">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
           No per-key or per-door limits
-        </div>
-      </div>
-
-      <p class="pricing-demo-note">Want to explore the app before committing? <a href="https://demo.keydog.io" target="_blank" rel="noopener">Try the live demo &rarr;</a></p>
-
-      <!-- Add-ons -->
-      <div class="addons-section">
-        <h2 class="addons-title">Add-ons</h2>
-        <p class="addons-intro">Start with Starter and switch on exactly what you need. Pay only for what you add &mdash; and the totals always line up.</p>
-
-        <div class="addons-group">
-          <div class="addons-group-header">
-            <span class="addons-group-label">Feature Add-ons</span>
-            <span class="addons-group-badge">Starter &rarr; Campus</span>
-          </div>
-          <p class="addons-group-desc">Unlock individual Campus capabilities on a Starter plan. Add only what your team needs, and upgrade to Campus when you want everything at once.</p>
-          <div class="addons-grid">
-            <div class="addon-card">
-              <div class="addon-info">
-                <div class="addon-name">Floor Plan Management</div>
-                <div class="addon-desc">Upload building plans and pin keys &amp; doors to visual locations</div>
-              </div>
-              <div class="addon-price">$20 <span class="addon-unit">/mo</span></div>
-            </div>
-            <div class="addon-card">
-              <div class="addon-info">
-                <div class="addon-name">Key Agreement Workflows</div>
-                <div class="addon-desc">Auto-generated PDF key agreements with signature capture</div>
-              </div>
-              <div class="addon-price">$20 <span class="addon-unit">/mo</span></div>
-            </div>
-            <div class="addon-card">
-              <div class="addon-info">
-                <div class="addon-name">Ring Checkout System</div>
-                <div class="addon-desc">Keyring-level checkout and return tracking</div>
-              </div>
-              <div class="addon-price">$15 <span class="addon-unit">/mo</span></div>
-            </div>
-            <div class="addon-card">
-              <div class="addon-info">
-                <div class="addon-name">Vehicle Fleet Management</div>
-                <div class="addon-desc">Fleet records, insurance &amp; registration docs, vehicle key custody</div>
-              </div>
-              <div class="addon-price">$20 <span class="addon-unit">/mo</span></div>
-            </div>
-            <div class="addon-card">
-              <div class="addon-info">
-                <div class="addon-name">Teams &amp; Group Management</div>
-                <div class="addon-desc">Staff groups, keyring assignments to teams, portal manager delegation</div>
-              </div>
-              <div class="addon-price">$10 <span class="addon-unit">/mo</span></div>
-            </div>
-            <div class="addon-card">
-              <div class="addon-info">
-                <div class="addon-name">Self-Service Kiosks</div>
-                <div class="addon-desc">Dedicated terminals for staff key checkout via PIN — no admin required</div>
-              </div>
-              <div class="addon-price">$25 <span class="addon-unit">/mo</span></div>
-            </div>
-            <div class="addon-card">
-              <div class="addon-info">
-                <div class="addon-name">Access Planning Templates</div>
-                <div class="addon-desc">Define key access by job title; approval-gated template changes</div>
-              </div>
-              <div class="addon-price">$15 <span class="addon-unit">/mo</span></div>
-            </div>
-            <div class="addon-card">
-              <div class="addon-info">
-                <div class="addon-name">Extended Retention &mdash; 10 years</div>
-                <div class="addon-desc">Upgrade Starter&rsquo;s 3-year audit log to a full ten years</div>
-              </div>
-              <div class="addon-price">$10 <span class="addon-unit">/mo</span></div>
-            </div>
-          </div>
-        </div>
-
-        <div class="addons-group">
-          <div class="addons-group-header">
-            <span class="addons-group-label">Capacity Add-ons</span>
-            <span class="addons-group-badge">Any plan</span>
-          </div>
-          <p class="addons-group-desc">Need more buildings than your plan includes? Scale up at a flat per-unit rate that stays the same whether you add one building or twenty.</p>
-          <div class="addons-grid">
-            <div class="addon-card">
-              <div class="addon-info">
-                <div class="addon-name">Extra Buildings</div>
-                <div class="addon-desc">Each campus building beyond your plan&rsquo;s included count &mdash; same rate on Starter or Campus</div>
-              </div>
-              <div class="addon-price">$10 <span class="addon-unit">/building/mo</span></div>
-            </div>
-          </div>
         </div>
       </div>
 
@@ -285,32 +140,32 @@
         <h2 class="faq-title">Frequently asked questions</h2>
         <div class="faq-grid">
           <div class="faq-item">
-            <h3>How does the free trial work?</h3>
-            <p>Every plan starts with a 14-day free trial. Contact our team and your account will be set up within 24 hours — you'll receive login details by email. No payment details needed to get started.</p>
+            <h3>How much does KeyDog cost?</h3>
+            <p>Pricing is quoted per customer and edition. <a href="/sales">Tell us how you work</a> and we will send a quote.</p>
           </div>
           <div class="faq-item">
-            <h3>What counts as a "campus building"?</h3>
-            <p>Any physical building you manage keys and doors for — dorms, academic buildings, rec centres, etc. Each one counts as one campus building in your plan.</p>
-          </div>
-          <div class="faq-item">
-            <h3>Can I upgrade or downgrade my plan?</h3>
-            <p>Yes, at any time. Contact us and we'll handle the change. Upgrades take effect immediately; downgrades apply at the end of your billing period.</p>
+            <h3>Can I try it first?</h3>
+            <p>Talk to us about your setup and what an evaluation could look like for you. <a href="/sales">Get in touch</a>.</p>
           </div>
           <div class="faq-item">
             <h3>Where is my data stored?</h3>
-            <p>Your data is stored on our managed infrastructure in an isolated, private database — your data never mingles with other tenants'.</p>
+            <p>On Desktop, in one encrypted file on your computer. With a shop server, on the server you run. Backups go to any folder you choose, including a network or cloud-synced folder for an offsite copy.</p>
           </div>
           <div class="faq-item">
-            <h3>Is there a per-key or per-door limit?</h3>
-            <p>No hard limits. Track as many keys and doors as your campus needs.</p>
+            <h3>What if I forget the passphrase?</h3>
+            <p>There is no back door: the passphrase is the only key. KeyDog offers to print a recovery sheet when you create a database and reminds you once a year to check it is stored safely.</p>
           </div>
           <div class="faq-item">
-            <h3>How do add-ons work?</h3>
-            <p>Add-ons are billed monthly on top of your base plan. Feature add-ons unlock individual Campus capabilities &mdash; floor plans, key agreements, ring checkout, priority support, and extended retention &mdash; on a Starter plan. Extra buildings can be added to any plan at $10 per building per month.</p>
+            <h3>Can I take my data out?</h3>
+            <p>Yes. Each customer exports as a documented client file, every list exports to CSV, and a client data package can be produced when service ends.</p>
           </div>
           <div class="faq-item">
-            <h3>How does cancellation work?</h3>
-            <p>Cancel any time by contacting us. Your data export is available for 30 days after cancellation.</p>
+            <h3>Does it run on Mac?</h3>
+            <p>No. KeyDog is Windows software.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Is there a limit on keys or doors?</h3>
+            <p>No hard limits. KeyDog is tested with systems of 50,000 keys.</p>
           </div>
         </div>
       </div>

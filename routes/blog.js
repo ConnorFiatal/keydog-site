@@ -8,8 +8,8 @@ router.get('/', (req, res) => {
   const posts = blog.all();
   const categories = blog.categories();
   res.render('blog/index', {
-    title: 'The KeyDog Blog — Key & Door Management for Campus Facilities',
-    description: 'Field notes, product releases, customer stories, and industry analysis from the team building KeyDog — key and door management for campus facilities teams.',
+    title: 'The KeyDog Blog — Master Key Systems & Key Control',
+    description: 'Notes on master key system design, pinning, recovery and key control from the team building KeyDog.',
     canonical: `${baseUrl}/blog`,
     posts,
     categories,
@@ -28,7 +28,7 @@ router.get('/category/:cat', (req, res, next) => {
   const posts = all.filter(p => p.category === match);
   res.render('blog/index', {
     title: `${match} — The KeyDog Blog`,
-    description: `${match} posts from the KeyDog team — key and door management for campus facilities.`,
+    description: `${match} posts from the KeyDog team — master key systems and key control.`,
     canonical: `${baseUrl}/blog/category/${cat}`,
     posts,
     categories: blog.categories(),

@@ -24,32 +24,25 @@ app.use(express.urlencoded({ extended: true }));
 app.use(express.json());
 app.use(express.static(path.join(__dirname, 'public')));
 
-const PLANS = {
-  starter:    { name: 'Starter',    price: '$49',   interval: 'mo' },
-  campus:     { name: 'Campus',     price: '$149',  interval: 'mo' },
-  enterprise: { name: 'Enterprise', price: 'Custom', interval: '' },
-};
-
 app.get('/', (_req, res) =>
   res.render('index', {
-    title: 'KeyDog — Campus Key & Door Management',
-    description: 'Replace spreadsheets with KeyDog — physical key tracking, door management, and access credential control for campus facilities teams. Get organised in 24 hours.',
+    title: 'KeyDog — Master Key Systems, Pinning & Key Control',
+    description: 'Windows software for master key system design, pinning, recovery and key control. Built for locksmiths and the facilities teams they serve.',
     canonical: BASE_URL,
   }));
 
 app.get('/features', (_req, res) =>
   res.render('features', {
-    title: 'Key & Door Management Features — KeyDog',
-    description: 'Physical key tracking, door records, fob profiles, tamper-evident audit trail, staff management, floor plans, and auto-generated key agreements — all in one platform.',
+    title: 'Features — Master Key Design, Pinning & Key Control — KeyDog',
+    description: 'Master key system design, cross-key analysis, pinning sheets, recovery of inherited systems, key issuance and custody, and a tamper-evident audit log.',
     canonical: `${BASE_URL}/features`,
   }));
 
 app.get('/pricing', (_req, res) =>
   res.render('pricing', {
-    title: 'Pricing from $49/mo — KeyDog',
-    description: 'KeyDog plans start at $49/month. Starter, Campus, and Enterprise tiers for facilities teams of every size. 14-day free trial, account setup within 24 hours.',
+    title: 'Editions & Pricing — KeyDog',
+    description: 'KeyDog runs on one PC, on a shop server for several computers, or hosted. Pricing is quoted per customer.',
     canonical: `${BASE_URL}/pricing`,
-    plans: PLANS,
   }));
 
 app.get('/signup', (_req, res) => res.redirect(301, '/sales'));
@@ -64,7 +57,7 @@ app.get('/support', (_req, res) =>
 app.get('/sales', (_req, res) =>
   res.render('sales', {
     title: 'Talk to Sales — KeyDog',
-    description: 'Talk to the KeyDog sales team about key and door management for your campus. We\'ll set up your account within 24 hours.',
+    description: 'Talk to the KeyDog team about master key systems and key control for your shop or campus. Request pricing.',
     canonical: `${BASE_URL}/sales`,
   }));
 
@@ -77,7 +70,7 @@ app.post('/sales', async (req, res) => {
 app.get('/contact', (_req, res) =>
   res.render('contact', {
     title: 'Contact Sales — KeyDog',
-    description: 'Contact the KeyDog sales team to start your free trial. Campus key and door management for education, healthcare, and government facilities.',
+    description: 'Contact the KeyDog team about editions and pricing for locksmith shops and institutional facilities.',
     canonical: `${BASE_URL}/contact`,
   }));
 
@@ -90,7 +83,7 @@ app.post('/contact', async (req, res) => {
 app.get('/success', (_req, res) =>
   res.render('success', {
     title: 'Request Received — KeyDog',
-    description: 'Your request has been received. The KeyDog team will be in touch within 24 hours.',
+    description: 'Your request has been received. The KeyDog team will be in touch within one business day.',
     canonical: `${BASE_URL}/success`,
     noindex: true,
   }));
@@ -100,7 +93,7 @@ app.get('/cancel', (_req, res) => res.redirect(301, '/sales'));
 app.get('/terms', (_req, res) =>
   res.render('terms', {
     title: 'Terms of Service — KeyDog',
-    description: 'Read the KeyDog Terms of Service — the service agreement governing use of the KeyDog platform.',
+    description: 'Read the KeyDog Terms of Service.',
     canonical: `${BASE_URL}/terms`,
   }));
 
@@ -116,7 +109,7 @@ app.use('/blog', blogRoutes);
 app.get('/company', (_req, res) =>
   res.render('company', {
     title: 'About GoodDog Labs — KeyDog',
-    description: 'KeyDog is built by GoodDog Labs, a software studio focused on operational tools for campus facilities teams.',
+    description: 'KeyDog is built by GoodDog Labs, a software studio focused on operational tools for locksmiths and facilities teams.',
     canonical: `${BASE_URL}/company`,
   }));
 
@@ -137,7 +130,9 @@ app.get('/sitemap.xml', (_req, res) => {
     { path: '',          priority: '1.0', changefreq: 'weekly'  },
     { path: '/features', priority: '0.9', changefreq: 'monthly' },
     { path: '/pricing',  priority: '0.9', changefreq: 'monthly' },
+    { path: '/sales',    priority: '0.8', changefreq: 'monthly' },
     { path: '/contact',  priority: '0.7', changefreq: 'monthly' },
+    { path: '/company',  priority: '0.6', changefreq: 'monthly' },
     { path: '/support',  priority: '0.5', changefreq: 'monthly' },
     { path: '/blog',     priority: '0.8', changefreq: 'weekly'  },
     { path: '/terms',    priority: '0.3', changefreq: 'yearly'  },
