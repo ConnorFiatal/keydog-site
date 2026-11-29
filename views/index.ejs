@@ -12,11 +12,7 @@
       "name": "KeyDog",
       "url": "<%= baseUrl %>",
       "description": "Master key system design, pinning, key records and key control software for locksmiths and facilities teams.",
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "contactType": "customer support",
-        "email": "support@keydog.io"
-      }
+      "contactPoint": { "@type": "ContactPoint", "contactType": "customer support", "email": "support@keydog.io" }
     },
     {
       "@type": "SoftwareApplication",
@@ -34,376 +30,172 @@
 
 <%- include('partials/nav') %>
 
-<!-- ── Hero ──────────────────────────────────────────────────────── -->
-<section class="hero">
-<div class="hero-content">
-  <div class="hero-inner">
-    <div class="hero-badge">For locksmiths &amp; the facilities teams they serve</div>
-    <h1 class="hero-headline">
-      Design the system.<br>
-      Pin the lock.<br>
-      <em>Know every key.</em>
-    </h1>
-    <p class="hero-sub">
-      KeyDog is Windows software for designing master key systems, working out pinning,
-      keeping key and door records, and tracking who holds what.
-    </p>
-    <div class="hero-cta">
-      <a href="/sales" class="btn btn-gold btn-lg">Request pricing</a>
-      <a href="/features" class="btn btn-outline-light btn-lg">See what it does</a>
-    </div>
-    <p class="hero-note">Runs on your own PC &nbsp;·&nbsp; Encrypted database &nbsp;·&nbsp; CSV and Excel import</p>
-  </div>
+<main>
 
-  <div class="hero-visual">
-    <figure class="shot">
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">For locksmiths and facilities teams</p>
+    <h1>Master key design, pinning and key records in one Windows program.</h1>
+    <p class="lede">Design a system, work out the pinning, and keep a record of every key, door and key holder in one encrypted database.</p>
+    <div class="actions">
+      <a href="/sales" class="btn">Request pricing</a>
+      <a href="/features" class="btn btn--line">See features</a>
+    </div>
+
+    <figure class="fig">
       <img src="/img/app/main.png" alt="The KeyDog home screen with tiles for issuance, rekeying, master key systems, pinning, recovery and more" width="910" height="520">
+      <figcaption><b>Fig. 1</b> The home screen. Sample data.</figcaption>
+    </figure>
+    <dl class="facts">
+      <div><dt>Platform</dt><dd>Windows</dd></div>
+      <div><dt>Database</dt><dd>Encrypted, on your PC or shop server</dd></div>
+      <div><dt>Keyway specs</dt><dd>96 from 45 makers</dd></div>
+      <div><dt>Tested with</dt><dd>50,000 keys</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="section section--flush">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">What it does</p>
+      <h2>One program from design to key control</h2>
+      <p class="muted">Most shops use a key generator, a spreadsheet and a paper binder. KeyDog keeps the design, the pinning, the records and the custody trail together.</p>
+    </div>
+    <ul class="rows" role="list">
+      <li><a href="/features#design"><h3>Master key system design</h3><p>Hierarchies, progression and capacity, generated and checked against the keyway's rules.</p><span class="go" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="/features#pinning"><h3>Analysis and pinning</h3><p>Cross-key analysis, pin diagrams, pinning sheets and kit lists.</p><span class="go" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="/features#recovery"><h3>Recovery</h3><p>Rebuild an inherited system from decoded keys and pulled cylinders.</p><span class="go" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="/features#custody"><h3>Issuance and custody</h3><p>Who holds which key, with receipts, due dates and a full history.</p><span class="go" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="/features#records"><h3>Records and doors</h3><p>Customers, sites, doors, cylinders, a keying matrix and floor plans.</p><span class="go" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="/features#security"><h3>Security and audit</h3><p>Encrypted data, roles that hide bittings, and an append-only audit log.</p><span class="go" aria-hidden="true">&rarr;</span></a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section section--paper">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">Master key systems</p>
+      <h2>Design it once, with the rules enforced</h2>
+      <p>Pick a keyway, set a top master and the hierarchy, and KeyDog generates every key under it. Depth limits, MACS and progression rules are checked as you type. The capacity calculator warns you when a level is short of room.</p>
+      <ul class="ticks" role="list">
+        <li>Total position progression or rotating constant, any number of levels</li>
+        <li>Editable key bitting array, constant cuts and reserved blocks</li>
+        <li>A committed system can grow but is never regenerated</li>
+      </ul>
+      <div class="actions"><a href="/features#design" class="btn btn--line">How design works</a></div>
+    </div>
+    <figure class="fig">
+      <img src="/img/app/systems-draft.png" alt="The KeyDog system designer showing a Schlage SC1 six-pin draft with levels, key bitting array and capacity check" width="926" height="400" loading="lazy">
+      <figcaption><b>Fig. 2</b> The system designer: levels, key bitting array and capacity check. Sample data.</figcaption>
     </figure>
   </div>
-</div><!-- /.hero-content -->
 </section>
 
-<!-- ── Built-for bar ─────────────────────────────────────────────── -->
-<div class="trust-bar">
-  <div class="trust-inner">
-    <span class="trust-label">Built for</span>
-    <div class="trust-sectors">
-      <div class="trust-sector">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"/></svg>
-        Locksmith shops
-      </div>
-      <div class="trust-sector-divider"></div>
-      <div class="trust-sector">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
-        Schools &amp; campuses
-      </div>
-      <div class="trust-sector-divider"></div>
-      <div class="trust-sector">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 3H8a2 2 0 0 0-2 2v2h12V5a2 2 0 0 0-2-2z"/></svg>
-        Healthcare &amp; government
-      </div>
-      <div class="trust-sector-divider"></div>
-      <div class="trust-sector">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-        Institutional facilities
-      </div>
+<section class="section">
+  <div class="wrap split split--flip">
+    <div>
+      <p class="eyebrow">Pinning</p>
+      <h2>From the hierarchy to the bench</h2>
+      <p>Pinning is worked out from the keys each lock has to accept. Bottom, master and top pins come out per chamber with the pin kit's part numbers, so the pinning sheet matches the system on screen.</p>
+      <ul class="ticks" role="list">
+        <li>Pin diagrams for every cylinder</li>
+        <li>Unwanted cross keys, incidental masters and ghost keys found before cutting</li>
+        <li>Kit lists and pin change lists for rekeys</li>
+      </ul>
+      <div class="actions"><a href="/features#pinning" class="btn btn--line">How pinning works</a></div>
     </div>
-    <div class="trust-stats">
-      <div class="trust-stat"><strong>96</strong> keyway specs built in</div>
-      <div class="trust-divider"></div>
-      <div class="trust-stat"><strong>Encrypted</strong> database</div>
-      <div class="trust-divider"></div>
-      <div class="trust-stat"><strong>Open</strong> file &amp; CSV export</div>
-    </div>
+    <figure class="fig">
+      <img src="/img/app/pinning.png" alt="Pin diagram for one cylinder from the KeyDog pinning screen, one column per chamber" width="620" height="307" loading="lazy">
+      <figcaption><b>Fig. 3</b> The pin diagram for one cylinder. Sample data.</figcaption>
+    </figure>
   </div>
-</div>
+</section>
 
-<!-- ── Features teaser ────────────────────────────────────────── -->
-<section class="features-teaser" id="features">
-  <div class="section-inner">
-    <div class="section-label">What it does</div>
-    <h2 class="section-title">One program from design to key control</h2>
-    <p class="section-sub">Most shops stitch together a generator, a spreadsheet and a paper binder. KeyDog keeps the design, the pinning, the records and the custody trail in one place.</p>
-
-    <div class="feat-teaser-grid">
-      <a href="/features#design" class="feat-teaser-item">
-        <div class="feature-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><line x1="6" y1="3" x2="6" y2="15"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 0 1-9 9"/></svg>
-        </div>
-        <h3>Master Key System Design</h3>
-      </a>
-      <a href="/features#pinning" class="feat-teaser-item">
-        <div class="feature-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="10" x2="8" y2="10.01"/><line x1="12" y1="10" x2="12" y2="10.01"/><line x1="16" y1="10" x2="16" y2="10.01"/><line x1="8" y1="14" x2="16" y2="14"/></svg>
-        </div>
-        <h3>Analysis &amp; Pinning</h3>
-      </a>
-      <a href="/features#recovery" class="feat-teaser-item">
-        <div class="feature-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></svg>
-        </div>
-        <h3>Recovery of Inherited Systems</h3>
-      </a>
-      <a href="/features#records" class="feat-teaser-item">
-        <div class="feature-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-        </div>
-        <h3>Keys, Doors &amp; Customers</h3>
-      </a>
-      <a href="/features#custody" class="feat-teaser-item">
-        <div class="feature-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-        </div>
-        <h3>Issuance &amp; Key Custody</h3>
-      </a>
-      <a href="/features#security" class="feat-teaser-item">
-        <div class="feature-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-        </div>
-        <h3>Security &amp; Audit Trail</h3>
-      </a>
+<section class="section section--paper">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Why switch</p>
+      <h2>Where binders and spreadsheets fall short</h2>
     </div>
-
-    <div class="feat-teaser-cta">
-      <a href="/features" class="btn btn-navy">Explore all features &rarr;</a>
+    <div class="table-scroll">
+      <table class="table">
+        <thead>
+          <tr><th scope="col">Task</th><th scope="col">Binder or spreadsheet</th><th scope="col">KeyDog</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Bitting records</th><td>In a notebook, a spreadsheet or one person's head</td><td>One encrypted record with a permanent history</td></tr>
+          <tr><th scope="row">Cross keys</th><td>Found after the keys are cut</td><td>Flagged by analysis before cutting</td></tr>
+          <tr><th scope="row">Inherited systems</th><td>Arrive with no records</td><td>Rebuilt from decoded keys and pulled cylinders</td></tr>
+          <tr><th scope="row">Lost master key</th><td>Nobody can say which doors it opens</td><td>Every door it opens, with a rekey plan</td></tr>
+          <tr><th scope="row">Pinning sheets</th><td>Worked out by hand, one door at a time</td><td>Generated from the same record, with kit lists</td></tr>
+        </tbody>
+      </table>
     </div>
   </div>
 </section>
 
-<!-- ── Spotlight: design ─────────────────────────────────────────── -->
-<section class="demo-section" id="demo">
-  <div class="section-inner">
-    <div class="demo-layout">
-      <div class="demo-copy">
-        <div class="section-label">Master key systems</div>
-        <h2 class="section-title">Design it once, with the rules enforced</h2>
-        <p>Pick a keyway, set a top master and the hierarchy, and KeyDog generates every key under it. Depth limits, MACS and progression rules are checked as you type, and the capacity calculator tells you early if you are short of room.</p>
-        <ul class="demo-list">
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-            Total position progression or rotating constant, any number of levels
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-            Editable key bitting array, constant cuts and reserved blocks
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-            Commit and lock: a committed system can grow but never be regenerated
-          </li>
-        </ul>
-        <div class="demo-cta-row">
-          <a href="/features#design" class="btn btn-navy">How design works</a>
-          <a href="/sales" class="btn btn-outline-navy">Request pricing</a>
-        </div>
-      </div>
-      <div class="demo-image-wrap">
-        <figure class="shot">
-          <img src="/img/app/systems-draft.png" alt="The KeyDog system designer showing a Schlage SC1 six-pin draft with levels, key bitting array and capacity check" width="926" height="400" loading="lazy">
-          <figcaption>Sample data. The system designer: levels, key bitting array, live capacity check.</figcaption>
-        </figure>
-      </div>
+<section class="section" id="how-it-works">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Getting started</p>
+      <h2>From install to first system</h2>
     </div>
-  </div>
-</section>
-
-<!-- ── Spotlight: pinning ────────────────────────────────────────── -->
-<section class="demo-section demo-section-alt">
-  <div class="section-inner">
-    <div class="demo-layout demo-layout-reverse">
-      <div class="demo-image-wrap">
-        <figure class="shot">
-          <img src="/img/app/pinning.png" alt="Pin diagram for one cylinder from the KeyDog pinning screen, one column per chamber" width="620" height="307" loading="lazy">
-          <figcaption>Sample data. The pin diagram for one cylinder.</figcaption>
-        </figure>
-      </div>
-      <div class="demo-copy">
-        <div class="section-label">Pinning</div>
-        <h2 class="section-title">From the hierarchy straight to the bench</h2>
-        <p>Pinning is worked out from the keys a lock has to accept, not typed in by hand. Bottom pins, master pins and top pins come out per chamber, with the pin kit's part numbers, so the pinning sheet matches the system on screen.</p>
-        <ul class="demo-list">
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-            Pinning per cylinder, with colour-coded pin diagrams
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-            Unwanted cross keys, incidental masters and ghost keys found before cutting
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-            Kit lists and pin change lists for rekeys
-          </li>
-        </ul>
-        <div class="demo-cta-row">
-          <a href="/features#pinning" class="btn btn-navy">How pinning works</a>
-          <a href="/sales" class="btn btn-outline-navy">Request pricing</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ── How it works ──────────────────────────────────────────────── -->
-<section class="hiw" id="how-it-works">
-  <div class="section-inner">
-    <div class="section-label">Setup</div>
-    <h2 class="section-title">From install to first system</h2>
-
-    <div class="hiw-steps">
-      <div class="hiw-step">
-        <div class="hiw-num">01</div>
+    <ol class="steps">
+      <li>
         <h3>Talk to us</h3>
-        <p>Tell us how you work and which edition fits: one PC, several computers in a shop, or hosted. We will answer questions and send the installer.</p>
-      </div>
-      <div class="hiw-connector" aria-hidden="true"></div>
-      <div class="hiw-step">
-        <div class="hiw-num">02</div>
+        <p>Tell us how you work and which edition fits: one PC, several computers in a shop, or hosted. We answer questions and send the installer.</p>
+      </li>
+      <li>
         <h3>Bring your records in</h3>
-        <p>Create an encrypted database, then import doors and keys from CSV or Excel. If the records are missing, rebuild the system from decoded keys and pulled cylinders.</p>
-      </div>
-      <div class="hiw-connector" aria-hidden="true"></div>
-      <div class="hiw-step">
-        <div class="hiw-num">03</div>
-        <h3>Design, key, issue</h3>
-        <p>Generate new systems, print pinning sheets and cutting lists, hand keys out with receipts, and let the audit log keep the history.</p>
-      </div>
+        <p>Create an encrypted database and import doors and keys from CSV or Excel. If records are missing, rebuild the system from decoded keys and pulled cylinders.</p>
+      </li>
+      <li>
+        <h3>Design, key and issue</h3>
+        <p>Generate systems, print pinning sheets and cutting lists, and issue keys with receipts. The audit log keeps the history.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Editions</p>
+      <h2>Start on one PC and add computers later</h2>
+      <p class="muted">Every edition is the same program. Pricing is quoted per customer.</p>
+    </div>
+    <div class="table-scroll">
+      <table class="table">
+        <thead>
+          <tr><th scope="col">Edition</th><th scope="col">How it runs</th><th scope="col">Status</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Desktop</th><td>One computer. The database is a single encrypted file.</td><td><span class="status">Available</span></td></tr>
+          <tr><th scope="row">Shop server</th><td>Several computers share one database on a server you run, with roles enforced on the server.</td><td><span class="status">Available</span></td></tr>
+          <tr><th scope="row">Hosted</th><td>Run for you online, with access for your clients.</td><td><span class="status status--dev">In development</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="actions"><a href="/pricing" class="btn btn--line">Compare editions</a></div>
+  </div>
+</section>
+
+<section class="section section--paper">
+  <div class="wrap closing">
+    <h2>Tell us how you work and we will send a quote.</h2>
+    <div class="actions">
+      <a href="/sales" class="btn">Request pricing</a>
+      <a href="/support" class="btn btn--line">Ask a question</a>
     </div>
   </div>
 </section>
 
-<!-- ── Replace your spreadsheets ─────────────────────────────────── -->
-<section class="replace-section">
-  <div class="section-inner">
-    <div class="section-label">The problem</div>
-    <h2 class="section-title replace-title">Binders and spreadsheets weren't built for this</h2>
-    <p class="section-sub replace-sub">Every shop and every facilities team starts there. Here is where it breaks down.</p>
-
-    <div class="replace-grid">
-      <div class="replace-col replace-col-before">
-        <div class="replace-col-header">
-          <span class="replace-badge replace-badge-bad">Before KeyDog</span>
-        </div>
-        <ul class="replace-list replace-list-bad">
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-            Bittings live in a notebook, a spreadsheet or one person's head
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-            Unwanted cross keys are discovered after the keys are cut
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-            An inherited system arrives with no records at all
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-            "A master key is lost": nobody can say which doors it opens
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-            Pinning sheets are worked out and typed by hand, one door at a time
-          </li>
-        </ul>
-      </div>
-
-      <div class="replace-divider-col" aria-hidden="true">
-        <div class="replace-divider-line"></div>
-        <div class="replace-divider-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
-        </div>
-        <div class="replace-divider-line"></div>
-      </div>
-
-      <div class="replace-col replace-col-after">
-        <div class="replace-col-header">
-          <span class="replace-badge replace-badge-good">With KeyDog</span>
-        </div>
-        <ul class="replace-list replace-list-good">
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-            Every bitting in one encrypted record, with a permanent history
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-            Analysis flags unwanted crosses and incidental masters before you cut
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-            Rebuild the system from decoded keys and pulled cylinder pinnings
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-            Report a key lost and see every door it opens, with a rekey plan
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-            Pinning sheets, load charts and kit lists generated from the same record
-          </li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ── Editions preview ──────────────────────────────────────────── -->
-<section class="pricing-preview">
-  <div class="section-inner">
-    <div class="section-label">Editions</div>
-    <h2 class="section-title">Start on one PC. Grow when you need to.</h2>
-
-    <div class="pricing-cards">
-
-      <div class="pricing-card">
-        <div class="plan-name">Desktop</div>
-        <p class="plan-desc">One shop, one computer. Everything in KeyDog, with the database in a single encrypted file.</p>
-        <ul class="plan-features">
-          <li>Master key design and pinning</li>
-          <li>Records, issuance and reports</li>
-          <li>Encrypted backups</li>
-        </ul>
-        <a href="/sales" class="btn btn-navy btn-full">Request pricing</a>
-      </div>
-
-      <div class="pricing-card pricing-card-featured">
-        <div class="plan-badge">For growing shops</div>
-        <div class="plan-name">Shop server</div>
-        <p class="plan-desc">Several computers share one database, with sign-ins and roles enforced on the server.</p>
-        <ul class="plan-features">
-          <li>Everything in Desktop</li>
-          <li>Two or more computers at once</li>
-          <li>Phone page for look-ups in the field</li>
-          <li>Server-side backups</li>
-        </ul>
-        <a href="/sales" class="btn btn-gold btn-full">Request pricing</a>
-      </div>
-
-      <div class="pricing-card">
-        <div class="plan-name">Hosted</div>
-        <p class="plan-desc">KeyDog run for you online, with client access. In development: ask about early access.</p>
-        <ul class="plan-features">
-          <li>Everything in Shop server</li>
-          <li>Two-factor sign-in</li>
-          <li>Client request portal</li>
-        </ul>
-        <a href="/sales" class="btn btn-navy btn-full">Ask about early access</a>
-      </div>
-
-    </div>
-
-    <p class="pricing-note">Pricing is quoted per customer. <a href="/pricing">See what each edition includes</a>.</p>
-  </div>
-</section>
-
-<!-- ── Final CTA ─────────────────────────────────────────────────── -->
-<section class="cta-section">
-  <div class="section-inner cta-inner">
-    <h2>Know who can open what.</h2>
-    <p>Whether you design systems for customers or hold the keys for a campus, KeyDog keeps the design, the pinning and the paper trail in one place.</p>
-    <div class="cta-buttons">
-      <a href="/sales" class="btn btn-gold btn-lg">Request pricing</a>
-      <a href="/features" class="btn btn-outline-light btn-lg">See features</a>
-    </div>
-  </div>
-</section>
+</main>
 
 <%- include('partials/footer') %>
-
-<!-- Brevo Conversations {literal} -->
-<script>
-    (function(d, w, c) {
-        w.BrevoConversationsID = '6a0fbc5e06aa17e6b6039817';
-        w[c] = w[c] || function() {
-            (w[c].q = w[c].q || []).push(arguments);
-        };
-        var s = d.createElement('script');
-        s.async = true;
-        s.src = 'https://conversations-widget.brevo.com/brevo-conversations.js';
-        if (d.head) d.head.appendChild(s);
-    })(document, window, 'BrevoConversations');
-</script>
-<!-- /Brevo Conversations {/literal} -->
+<%- include('partials/chat') %>
 
 </body>
 </html>

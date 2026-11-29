@@ -5,68 +5,47 @@
 
 <%- include('../partials/nav') %>
 
-<section class="page-hero page-hero-sm blog-hero">
-  <div class="section-inner text-center">
-    <div class="section-label">The KeyDog Blog</div>
-    <h1 class="page-hero-title"><%= activeCategory ? activeCategory : 'Field notes from the people building KeyDog' %></h1>
-    <p class="page-hero-sub">Notes on master key systems, pinning, recovery and key control, from the team building KeyDog.</p>
-  </div>
-</section>
+<main>
 
-<section class="blog-section">
-  <div class="section-inner">
-
-    <nav class="blog-cat-bar" aria-label="Blog categories">
-      <a href="/blog" class="blog-cat <%= activeCategory ? '' : 'is-active' %>">All posts</a>
-      <% categories.forEach(function(c){ var slug = c.toLowerCase().replace(/\s+/g,'-'); %>
-        <a href="/blog/category/<%= slug %>" class="blog-cat <%= activeCategory === c ? 'is-active' : '' %>"><%= c %></a>
+<header class="page-head">
+  <div class="wrap">
+    <p class="eyebrow">Blog</p>
+    <h1><%= activeCategory || 'KeyDog blog' %></h1>
+    <p class="lede">Master key systems, pinning, recovery and key control, written by the people building KeyDog.</p>
+    <ul class="cats" role="list" aria-label="Categories">
+      <li><a href="/blog" <%- activeCategory ? '' : 'aria-current="page"' %>>All posts</a></li>
+      <% categories.forEach(function (c) { var slug = c.toLowerCase().replace(/\s+/g, '-'); %>
+        <li><a href="/blog/category/<%= slug %>" <%- activeCategory === c ? 'aria-current="page"' : '' %>><%= c %></a></li>
       <% }); %>
-    </nav>
+    </ul>
+  </div>
+</header>
 
+<section class="section">
+  <div class="wrap">
     <% if (featured) { %>
-      <a href="/blog/<%= featured.slug %>" class="blog-feature">
-        <div class="blog-feature-meta">
-          <span class="blog-cat-chip"><%= featured.category %></span>
-          <span class="blog-meta-sep">·</span>
-          <time datetime="<%= featured.date %>"><%= new Date(featured.date).toLocaleDateString('en-US', { year:'numeric', month:'long', day:'numeric' }) %></time>
-          <span class="blog-meta-sep">·</span>
-          <span><%= featured.readingMinutes %> min read</span>
-        </div>
-        <h2 class="blog-feature-title"><%= featured.title %></h2>
-        <p class="blog-feature-excerpt"><%= featured.description %></p>
-        <% if (featured.author) { %>
-          <div class="blog-author-line">
-            <% if (featured.author.photo) { %><img class="blog-avatar" src="<%= featured.author.photo %>" alt="<%= featured.author.name %>" width="36" height="36" loading="lazy"><% } else { %><span class="blog-avatar"><%= featured.author.initials %></span><% } %>
-            <span><strong><%= featured.author.name %></strong> · <%= featured.author.title %></span>
+      <a href="/blog/<%= featured.slug %>" class="feature-post<%= featured.hero ? '' : ' feature-post--text' %>">
+        <div>
+          <div class="meta">
+            <span class="cat"><%= featured.category %></span>
+            <time datetime="<%= isoDate(featured.date) %>"><%= formatDate(featured.date) %></time>
+            <span><%= featured.readingMinutes %> min read</span>
           </div>
-        <% } %>
+          <h2><%= featured.title %></h2>
+          <p><%= featured.description %></p>
+          <% if (featured.author) { %><p class="muted" style="margin-top:14px"><%= featured.author.name %></p><% } %>
+        </div>
+        <% if (featured.hero) { %><img src="<%= featured.hero %>" alt="<%= featured.heroAlt %>" width="640" height="360"><% } %>
       </a>
     <% } %>
 
-    <div class="blog-grid">
-      <% rest.forEach(function(p){ %>
-        <article class="blog-card">
-          <a href="/blog/<%= p.slug %>" class="blog-card-inner">
-            <div class="blog-card-meta">
-              <span class="blog-cat-chip"><%= p.category %></span>
-              <span class="blog-meta-sep">·</span>
-              <time datetime="<%= p.date %>"><%= new Date(p.date).toLocaleDateString('en-US', { month:'short', day:'numeric', year:'numeric' }) %></time>
-            </div>
-            <h3 class="blog-card-title"><%= p.title %></h3>
-            <p class="blog-card-excerpt"><%= p.description %></p>
-            <% if (p.author) { %>
-              <div class="blog-author-line">
-                <% if (p.author.photo) { %><img class="blog-avatar blog-avatar-sm" src="<%= p.author.photo %>" alt="<%= p.author.name %>" width="28" height="28" loading="lazy"><% } else { %><span class="blog-avatar blog-avatar-sm"><%= p.author.initials %></span><% } %>
-                <span><%= p.author.name %> · <%= p.readingMinutes %> min</span>
-              </div>
-            <% } %>
-          </a>
-        </article>
-      <% }); %>
-    </div>
-
+    <% if (rest.length) { %>
+      <%- include('../partials/post-list', { posts: rest }) %>
+    <% } %>
   </div>
 </section>
+
+</main>
 
 <%- include('../partials/footer') %>
 

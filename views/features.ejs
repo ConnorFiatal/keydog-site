@@ -5,258 +5,168 @@
 
 <%- include('partials/nav') %>
 
-<!-- ── Page hero ─────────────────────────────────────────────────── -->
-<section class="page-hero page-hero-sm">
-  <div class="section-inner text-center">
-    <div class="section-label">Features</div>
-    <h1 class="page-hero-title">From the first bitting to the last key back</h1>
-    <p class="page-hero-sub">Master key system design, pinning, recovery, key records and key custody, in one Windows program with one encrypted database.</p>
+<main>
+
+<header class="page-head">
+  <div class="wrap">
+    <p class="eyebrow">Features</p>
+    <h1>What KeyDog does</h1>
+    <p class="lede">Master key system design, pinning, recovery, key records and key custody, in one Windows program with one encrypted database.</p>
+    <ul class="jump" role="list">
+      <li><a href="#design">System design</a></li>
+      <li><a href="#pinning">Analysis and pinning</a></li>
+      <li><a href="#recovery">Recovery</a></li>
+      <li><a href="#custody">Issuance and custody</a></li>
+      <li><a href="#more">Records, rekeying, ordering and security</a></li>
+      <li><a href="#limits">Current limits</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="section" id="design">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">Master key system design</p>
+      <h2>Generate the whole system with the rules enforced</h2>
+      <p>Choose a keyway from the spec library, enter or generate a top master, and describe the hierarchy: GGMK, GMK, MK, change keys and sub-masters. KeyDog generates every key under it using total position progression, or rotating constant where you want it.</p>
+      <p>Depth limits, MACS, position rules and progression steps are checked live. The capacity calculator warns when a level is short of room before you commit. If you are unsure of the shape, the guided builder asks about door counts and growth and recommends a design.</p>
+      <ul class="ticks" role="list">
+        <li>Any number of levels, with the key bitting array shown and editable</li>
+        <li>Constant chambers, excluded ranges and patterns, and custom symbol schemes</li>
+        <li>Draft, regenerate with a new top master, then commit and lock</li>
+        <li>Keys, masters and whole buildings can be added to a committed system; existing bittings never change</li>
+      </ul>
+    </div>
+    <figure class="fig">
+      <img src="/img/app/systems-committed.png" alt="A committed master key system shown as a tree from the top master AA down through masters A, B and C to change keys" width="560" height="372" loading="lazy">
+      <figcaption><b>Fig. 1</b> A committed three-level system with the selected key's details. Sample data.</figcaption>
+    </figure>
   </div>
 </section>
 
-<!-- ── Summary grid ──────────────────────────────────────────────── -->
-<section class="feat-summary-section">
-  <div class="section-inner">
-    <div class="feat-summary-grid">
-
-      <a href="#design" class="feat-summary-card">
-        <div class="feature-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><line x1="6" y1="3" x2="6" y2="15"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 0 1-9 9"/></svg>
-        </div>
-        <h3>Master Key System Design</h3>
-        <p>Hierarchies, progression and capacity, generated and checked.</p>
-      </a>
-
-      <a href="#pinning" class="feat-summary-card">
-        <div class="feature-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="14" x2="16" y2="14"/><line x1="8" y1="18" x2="12" y2="18"/></svg>
-        </div>
-        <h3>Analysis &amp; Pinning</h3>
-        <p>Cross-key analysis, pinning sheets and kit lists.</p>
-      </a>
-
-      <a href="#recovery" class="feat-summary-card">
-        <div class="feature-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></svg>
-        </div>
-        <h3>Recovery</h3>
-        <p>Rebuild an inherited system from decoded keys.</p>
-      </a>
-
-      <a href="#custody" class="feat-summary-card">
-        <div class="feature-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-        </div>
-        <h3>Issuance &amp; Custody</h3>
-        <p>Who holds which key, with receipts and a full history.</p>
-      </a>
-
-      <a href="#records" class="feat-summary-card">
-        <div class="feature-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-        </div>
-        <h3>Records &amp; Doors</h3>
-        <p>Customers, sites, doors, cylinders and a keying matrix.</p>
-      </a>
-
-      <a href="#security" class="feat-summary-card">
-        <div class="feature-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-        </div>
-        <h3>Security &amp; Audit</h3>
-        <p>Encrypted data, roles that hide bittings, a tamper-evident log.</p>
-      </a>
-
+<section class="section section--paper" id="pinning">
+  <div class="wrap split split--flip">
+    <div>
+      <p class="eyebrow">Analysis and pinning</p>
+      <h2>Find the problems before the keys are cut</h2>
+      <p>Analysis looks for unwanted cross keys, incidental masters, ghost keys (bittings a lock accepts that nobody was issued) and shear lines beyond a limit you set. Compare two systems to see where their keys interchange.</p>
+      <p>Pinning comes from the keys each lock has to accept: bottom, master and top pins per chamber, drawn as a diagram and listed with the pin kit's part numbers.</p>
+      <ul class="ticks" role="list">
+        <li>Pinning for every cylinder at a site, saved back to the record</li>
+        <li>Kit lists by part number and pin change lists for rekeys</li>
+        <li>Shear line and security factor reporting</li>
+        <li>Pinning sheet, cutting list and door schedule as PDFs</li>
+      </ul>
     </div>
+    <figure class="fig">
+      <img src="/img/app/pinning.png" alt="Pin diagram for one cylinder showing the bottom, master and top pins in each chamber with the cut depths" width="620" height="307" loading="lazy">
+      <figcaption><b>Fig. 2</b> The pin diagram for one cylinder. Sample data.</figcaption>
+    </figure>
   </div>
 </section>
 
-<!-- ── Feature detail sections ───────────────────────────────────── -->
-<div class="feat-sections">
-
-  <!-- Design -->
-  <section class="feat-section" id="design">
-    <div class="section-inner">
-      <div class="feat-layout">
-        <div class="feat-text">
-          <div class="section-label">Master key system design</div>
-          <h2>Generate the whole system, with the rules enforced.</h2>
-          <p>Choose a keyway from the spec library, enter or generate a top master, and describe the hierarchy: GGMK, GMK, MK, change keys and sub-masters. KeyDog generates every key under it using total position progression, or rotating constant where you want it.</p>
-          <p>Depth limits, MACS, position rules and progression steps are checked live. The capacity calculator warns when a level is short of room, before you have committed to anything. Not sure of the shape? The guided builder asks about door counts and growth, then recommends a design.</p>
-          <ul class="feat-bullet-list">
-            <li>Any number of levels, with the key bitting array shown and editable</li>
-            <li>Constant chambers, excluded ranges and patterns, and custom symbol schemes</li>
-            <li>Draft, regenerate with a new top master, then commit and lock</li>
-            <li>A committed system can have keys, masters and whole buildings added; existing bittings never change</li>
-          </ul>
-          <a href="/sales" class="btn btn-navy">Request pricing</a>
-        </div>
-        <div class="feat-image">
-          <figure class="shot">
-            <img src="/img/app/systems-committed.png" alt="A committed master key system shown as a tree from the top master AA down through masters A, B and C to change keys" width="560" height="372" loading="lazy">
-            <figcaption>Sample data. A committed three-level system with the selected key's details.</figcaption>
-          </figure>
-        </div>
-      </div>
+<section class="section" id="recovery">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">Recovery</p>
+      <h2>Rebuild an inherited system that has no records</h2>
+      <p>Enter the bittings you have decoded from keys on hand and, if you have them, the pinnings from cylinders you have pulled. KeyDog works out which chambers progress at each level, offers the readings that fit, and shows which keys fit none of them.</p>
+      <p>Pick a reading and KeyDog rebuilds it as a committed system you can add to. Keys that do not belong stay on record as the customer's outside keys, and new keys avoid them.</p>
+      <ul class="ticks" role="list">
+        <li>Import partial bitting lists from text or CSV</li>
+        <li>Pulled cylinder pinnings settle the top master exactly</li>
+        <li>Inconsistent keys are flagged with the reason</li>
+        <li>Nothing is saved until you choose to rebuild</li>
+      </ul>
     </div>
-  </section>
+    <figure class="fig">
+      <img src="/img/app/recovery.png" alt="The recovery screen with decoded keys on the left and an analysis on the right reconstructing levels and the top master" width="696" height="340" loading="lazy">
+      <figcaption><b>Fig. 3</b> Fifteen decoded keys analysed into levels and a top master. Sample data.</figcaption>
+    </figure>
+  </div>
+</section>
 
-  <!-- Pinning -->
-  <section class="feat-section" id="pinning">
-    <div class="section-inner">
-      <div class="feat-layout">
-        <div class="feat-text">
-          <div class="section-label">Analysis &amp; pinning</div>
-          <h2>Find the problems before the keys are cut.</h2>
-          <p>The analysis tab looks for unwanted cross keys, incidental masters, ghost keys (bittings a lock accepts that nobody was issued) and shear lines beyond a limit you set. Compare two systems to see where their keys interchange.</p>
-          <p>Pinning comes from the keys each lock has to accept, not from hand arithmetic: bottom pins, master pins and top pins per chamber, drawn as a diagram and listed with the pin kit's part numbers.</p>
-          <ul class="feat-bullet-list">
-            <li>Pinning for every cylinder at a site, saved back to the record</li>
-            <li>Kit lists by part number and pin change lists for rekeys</li>
-            <li>Shear-line and security-factor reporting</li>
-            <li>Print the pinning sheet, cutting list and door schedule as PDFs</li>
-          </ul>
-          <a href="/sales" class="btn btn-navy">Request pricing</a>
-        </div>
-        <div class="feat-image">
-          <figure class="shot">
-            <img src="/img/app/pinning.png" alt="Pin diagram for one cylinder from the pinning screen, showing the bottom, master and top pins in each chamber with the cut depths" width="620" height="307" loading="lazy">
-            <figcaption>Sample data. The pin diagram for one cylinder, from the pinning screen.</figcaption>
-          </figure>
-        </div>
-      </div>
+<section class="section section--paper" id="custody">
+  <div class="wrap split split--flip">
+    <div>
+      <p class="eyebrow">Issuance and custody</p>
+      <h2>Every key that is out has a name next to it</h2>
+      <p>Issue and return keys to employees, contractors and vendors with the date, time and who handed each one over. Group keys on rings and issue a ring as one unit. Overdue keys show in red on the desk and in the exceptions report.</p>
+      <p>When a key is reported lost, KeyDog marks it, records any fee, and lists every door it opens so the rekey starts in the right place.</p>
+      <ul class="ticks" role="list">
+        <li>Printable receipts with signature lines</li>
+        <li>Deposits, fees and a deposit ledger</li>
+        <li>Offboarding checklist when someone leaves</li>
+        <li>Staff key requests: submit, approve or deny, hand over</li>
+      </ul>
     </div>
-  </section>
+    <figure class="fig">
+      <img src="/img/app/issuance.png" alt="The key issuance desk listing a key out to a holder with due date and issuing user, and buttons for return, lost, receipt and deposit" width="800" height="300" loading="lazy">
+      <figcaption><b>Fig. 4</b> The key desk with receipt, deposit and ring actions. Sample data.</figcaption>
+    </figure>
+  </div>
+</section>
 
-  <!-- Recovery -->
-  <section class="feat-section" id="recovery">
-    <div class="section-inner">
-      <div class="feat-layout">
-        <div class="feat-text">
-          <div class="section-label">Recovery</div>
-          <h2>Inherit a system with no records. Rebuild it.</h2>
-          <p>Paste in the bittings you have decoded from keys on hand, and optionally the pinnings from cylinders you have pulled. KeyDog infers which chambers progress at each level, offers the readings that fit, and shows which keys do not fit any of them.</p>
-          <p>When you pick a reading, one click rebuilds it as a committed system you can safely add to. Keys that do not belong stay on record as the customer's outside keys, and new keys avoid them.</p>
-          <ul class="feat-bullet-list">
-            <li>Import partial bitting lists from text or CSV</li>
-            <li>Pulled-cylinder pinnings settle the top master exactly</li>
-            <li>Inconsistent keys are flagged with the reason</li>
-            <li>Nothing is saved until you choose to rebuild</li>
-          </ul>
-          <a href="/sales" class="btn btn-navy">Request pricing</a>
-        </div>
-        <div class="feat-image">
-          <figure class="shot">
-            <img src="/img/app/recovery.png" alt="The recovery screen with decoded keys on the left and an analysis on the right reconstructing levels and the top master" width="696" height="340" loading="lazy">
-            <figcaption>Sample data. Fifteen decoded keys analysed into levels and a top master.</figcaption>
-          </figure>
-        </div>
-      </div>
+<section class="section" id="more">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Also included</p>
+      <h2>Records, rekeying, ordering and security</h2>
     </div>
-  </section>
-
-  <!-- Custody -->
-  <section class="feat-section" id="custody">
-    <div class="section-inner">
-      <div class="feat-layout">
-        <div class="feat-text">
-          <div class="section-label">Issuance &amp; custody</div>
-          <h2>Every key out has a name next to it.</h2>
-          <p>Issue and return keys to holders (employees, contractors, vendors) with the date, the time and who handed it over. Group keys on rings and issue the ring as one unit. Set due dates, and overdue keys show in red on the desk and in the exceptions report.</p>
-          <p>When a key is reported lost, KeyDog marks it, records any fee, and lists every door it opens so the rekey can start from the right place.</p>
-          <ul class="feat-bullet-list">
-            <li>Printable receipts with signature lines and an acknowledged record</li>
-            <li>Deposits, fees and a deposit ledger</li>
-            <li>Offboarding checklist when someone leaves</li>
-            <li>Staff key requests: submit, approve or deny, hand over</li>
-          </ul>
-          <a href="/sales" class="btn btn-navy">Request pricing</a>
-        </div>
-        <div class="feat-image">
-          <figure class="shot">
-            <img src="/img/app/issuance.png" alt="The key issuance desk listing a key out to a holder with due date and issuing user, and buttons for return, lost, receipt and deposit" width="800" height="300" loading="lazy">
-            <figcaption>Sample data. The key desk, with receipt, deposit and ring actions.</figcaption>
-          </figure>
-        </div>
+    <dl class="deflist">
+      <div id="records">
+        <dt>Records and doors</dt>
+        <dd>Customers, sites and buildings; a door schedule with hardware and cylinders; a keying matrix; floor plans with clickable doors. Search by partial bitting with <code>?</code> as a wildcard. Permanent bitting history. CSV and Excel import with a dry run.</dd>
       </div>
-    </div>
-  </section>
-
-</div><!-- /.feat-sections -->
-
-<!-- ── Everything around it ──────────────────────────────────────── -->
-<section class="feat-summary-section">
-  <div class="section-inner">
-    <div class="text-center" style="margin-bottom:2.5rem">
-      <div class="section-label">And everything around it</div>
-      <h2 class="section-title">The rest of the job</h2>
-    </div>
-    <div class="feat-summary-grid">
-
-      <div class="feat-summary-card" id="records">
-        <h3>Records &amp; doors</h3>
-        <p>Customers, sites and buildings; a door schedule with hardware and cylinders; a keying matrix; floor plans with clickable doors. Search by partial bitting with <code>?</code> as a wildcard. Permanent bitting history. CSV and Excel import with a dry run.</p>
+      <div>
+        <dt>Rekeying and expansion</dt>
+        <dd>Rekey a door onto an unused change key with a history per door. Lost key rekey plans tracked door by door, reserved bitting blocks, construction cores with a void date, and migration plans from an old system.</dd>
       </div>
-
-      <div class="feat-summary-card">
-        <h3>Rekeying &amp; expansion</h3>
-        <p>Rekey a door onto an unused change key with a history per door. Lost-key rekey plans tracked door by door, reserved bitting blocks, construction cores with a void date, and migration plans from an old system.</p>
+      <div>
+        <dt>Ordering and agreements</dt>
+        <dd>Keying schedules in the maker's template, purchase orders, key control agreements with authorized signers, factory system numbers, and door labels that match the factory box.</dd>
       </div>
-
-      <div class="feat-summary-card">
-        <h3>Ordering &amp; agreements</h3>
-        <p>Keying schedules in the maker's template, purchase orders, key control agreements with authorized signers, factory system numbers, and door labels matching the factory box.</p>
+      <div>
+        <dt>Jobs and billing</dt>
+        <dd>Work orders with technician notes and parts, a preventive maintenance scheduler, inventory with a low stock list, and invoices created from a work order. Tax rules and payment processing are not included.</dd>
       </div>
-
-      <div class="feat-summary-card">
-        <h3>Jobs &amp; billing</h3>
-        <p>Work orders with technician notes and parts, a preventive-maintenance scheduler, inventory with low-stock list, and invoices created from a work order. Tax rules and payment processing are not included.</p>
+      <div id="security">
+        <dt>Security and audit</dt>
+        <dd>An encrypted database and encrypted backups. Optional accounts with roles; users without permission see bittings redacted on every screen and report. Lockout and idle timeout. An append-only audit log protected by the database, with a hash chain you can verify.</dd>
       </div>
-
-      <div class="feat-summary-card" id="security">
-        <h3>Security &amp; audit</h3>
-        <p>An encrypted database and encrypted backups. Optional accounts with roles; users without permission see bittings redacted on every screen and report. Lockout and idle timeout. An append-only audit log, protected by the database itself, with a hash chain you can verify.</p>
+      <div>
+        <dt>Data you can take with you</dt>
+        <dd>A documented, readable client file for each customer, full CSV export, and a client data package you can hand over when service ends.</dd>
       </div>
-
-      <div class="feat-summary-card">
-        <h3>Your data stays yours</h3>
-        <p>A documented, readable client file for each customer, full CSV export, and a client data package you can hand over when service ends. Nothing is locked in a closed format.</p>
+      <div>
+        <dt>Spec library</dt>
+        <dd>96 keyway specs from 45 makers. Schlage SC1 is checked against the maker's published sheet; the others come from a published bitting reference and are marked unverified until you confirm them. Add your own as a file.</dd>
       </div>
-
-      <div class="feat-summary-card">
-        <h3>Spec library</h3>
-        <p>96 keyway specs from 45 makers are built in. Schlage SC1 is checked against the maker's published sheet; the others come from a published bitting reference and are marked unverified until you confirm them. Add your own as a file.</p>
+      <div>
+        <dt>Integrations</dt>
+        <dd>Email reports as PDF attachments, send overdue reminders, sync a people roster (missing people are flagged, never deleted automatically), import key cabinet logs, and receive webhooks when keys are issued.</dd>
       </div>
-
-      <div class="feat-summary-card">
-        <h3>Integrations</h3>
-        <p>Email reports as PDF attachments, send overdue reminders, sync a people roster (missing people are flagged, never deleted automatically), import key cabinet logs, and receive webhooks when keys are issued.</p>
+      <div>
+        <dt>Shop server</dt>
+        <dd>Several computers against one server over HTTPS. Sign-ins, roles and the audit log are enforced on the server, backups run there with an offsite copy, and a phone page handles look-ups in the field.</dd>
       </div>
+    </dl>
 
-      <div class="feat-summary-card">
-        <h3>Shop server</h3>
-        <p>Run several computers against one server over HTTPS. Sign-ins, roles and the audit log are enforced on the server, backups run there with an offsite copy, and a phone page handles look-ups in the field.</p>
-      </div>
+    <p class="note" id="limits"><strong>Current limits.</strong> KeyDog is Windows only. Design and pinning are built around pin tumbler cylinders. Interchangeable core (SFIC and LFIC) pinning is not included, and neither are code machine formats for specific cutters; a generic cut file is. Hosted access and the client portal are in development. If any of this matters to you, <a href="/sales">ask us</a>.</p>
+  </div>
+</section>
 
-    </div>
-
-    <div class="scope-note">
-      <strong>Where KeyDog stops today.</strong> It is Windows only. Design and pinning are built around pin tumbler cylinders. Interchangeable core (SFIC and LFIC) pinning is not included, and neither are code-machine formats for specific cutters (a generic cut file is). Hosted access and the client portal are in development, not yet released. If something here matters to you, <a href="/sales">ask us</a>.
+<section class="section section--paper">
+  <div class="wrap closing">
+    <h2>See how KeyDog would handle your system.</h2>
+    <div class="actions">
+      <a href="/sales" class="btn">Request pricing</a>
+      <a href="/support" class="btn btn--line">Ask a question</a>
     </div>
   </div>
 </section>
 
-<!-- ── CTA ───────────────────────────────────────────────────────── -->
-<section class="cta-section">
-  <div class="section-inner cta-inner">
-    <h2>Want to see it on your own system?</h2>
-    <p>Tell us about your shop or your campus and we will show you how KeyDog would handle it.</p>
-    <div class="cta-buttons">
-      <a href="/sales" class="btn btn-gold btn-lg">Request pricing</a>
-      <a href="/support" class="btn btn-outline-light btn-lg">Ask a question</a>
-    </div>
-  </div>
-</section>
+</main>
 
 <%- include('partials/footer') %>
 

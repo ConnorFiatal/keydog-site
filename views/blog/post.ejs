@@ -8,7 +8,7 @@
     "@type": "BlogPosting",
     "headline": <%- JSON.stringify(post.title) %>,
     "description": <%- JSON.stringify(post.description) %>,
-    "datePublished": "<%= post.date %>",
+    "datePublished": "<%= isoDate(post.date) %>",
     "author": { "@type": "Person", "name": "<%= post.author ? post.author.name : 'KeyDog Team' %>" },
     "publisher": { "@type": "Organization", "name": "KeyDog", "url": "<%= baseUrl %>" },
     "mainEntityOfPage": "<%= baseUrl %>/blog/<%= post.slug %>",
@@ -20,113 +20,90 @@
 
 <%- include('../partials/nav') %>
 
-<article class="blog-post">
+<main>
+<article>
 
-  <header class="blog-post-hero<%= post.hero ? ' blog-post-hero-with-image' : '' %>">
-    <div class="section-inner">
-      <a href="/blog" class="blog-back-link">← All posts</a>
-      <% if (post.hero) { %>
-        <figure class="blog-post-hero-figure">
-          <img src="<%= post.hero %>" alt="<%= post.heroAlt %>" loading="eager">
-        </figure>
-      <% } %>
-      <div class="blog-post-hero-inner">
-        <div class="blog-post-meta">
-          <span class="blog-cat-chip blog-cat-chip-light"><%= post.category %></span>
-          <span class="blog-meta-sep">·</span>
-          <time datetime="<%= post.date %>"><%= formatDate(post.date) %></time>
-          <span class="blog-meta-sep">·</span>
+  <header class="article-head">
+    <div class="wrap">
+      <div class="narrow">
+        <a href="/blog" class="back">&larr; All posts</a>
+        <div class="meta">
+          <span class="cat"><%= post.category %></span>
+          <time datetime="<%= isoDate(post.date) %>"><%= formatDate(post.date) %></time>
           <span><%= post.readingMinutes %> min read</span>
         </div>
-        <h1 class="blog-post-title"><%= post.title %></h1>
-        <p class="blog-post-dek"><%= post.description %></p>
+        <h1><%= post.title %></h1>
+        <p class="lede"><%= post.description %></p>
         <% if (post.author) { %>
-          <a href="/blog/author/<%= post.author.slug %>" class="blog-post-author">
-            <% if (post.author.photo) { %><img class="blog-avatar" src="<%= post.author.photo %>" alt="<%= post.author.name %>" width="36" height="36"><% } else { %><span class="blog-avatar"><%= post.author.initials %></span><% } %>
-            <span class="blog-post-author-text">
-              <strong><%= post.author.name %></strong>
-              <small><%= post.author.title %></small>
-            </span>
+          <a href="/blog/author/<%= post.author.slug %>" class="byline">
+            <img class="avatar" src="<%= post.author.photo %>" alt="" width="40" height="40">
+            <span><strong><%= post.author.name %></strong><small><%= post.author.title %></small></span>
           </a>
         <% } %>
       </div>
+      <% if (post.hero) { %>
+        <figure class="article-fig">
+          <img src="<%= post.hero %>" alt="<%= post.heroAlt %>">
+        </figure>
+      <% } %>
     </div>
   </header>
 
-  <div class="blog-post-body">
-    <div class="section-inner">
-      <div class="blog-prose">
-        <%- post.html %>
-      </div>
+  <div class="article-body">
+    <div class="wrap">
+      <div class="narrow">
+        <div class="prose"><%- post.html %></div>
 
-      <% if (post.tags && post.tags.length) { %>
-        <div class="blog-tags">
-          <% post.tags.forEach(function(t){ %><span class="blog-tag">#<%= t %></span><% }); %>
-        </div>
-      <% } %>
+        <% if (post.tags && post.tags.length) { %>
+          <p class="tags">Tags: <%= post.tags.join(', ') %></p>
+        <% } %>
 
-      <% if (post.author) { %>
-        <aside class="blog-author-card">
-          <a href="/blog/author/<%= post.author.slug %>" class="blog-avatar blog-avatar-lg" aria-label="<%= post.author.name %>">
-            <% if (post.author.photo) { %><img src="<%= post.author.photo %>" alt="<%= post.author.name %>" width="56" height="56" loading="lazy"><% } else { %><%= post.author.initials %><% } %>
-          </a>
-          <div class="blog-author-card-body">
-            <div class="blog-author-card-name">
-              <a href="/blog/author/<%= post.author.slug %>"><%= post.author.name %></a>
+        <% if (post.author) { %>
+          <aside class="author-box" aria-label="About the author">
+            <img class="avatar avatar--lg" src="<%= post.author.photo %>" alt="" width="64" height="64" loading="lazy">
+            <div>
+              <h2><a href="/blog/author/<%= post.author.slug %>"><%= post.author.name %></a></h2>
+              <p class="role"><%= post.author.title %></p>
+              <p><%= post.author.bio %></p>
+              <a href="/blog/author/<%= post.author.slug %>" class="more">All posts by <%= post.author.name.split(' ')[0] %></a>
             </div>
-            <div class="blog-author-card-title"><%= post.author.title %></div>
-            <p><%= post.author.bio %></p>
-            <a href="/blog/author/<%= post.author.slug %>" class="blog-author-card-link">More from <%= post.author.name.split(' ')[0] %> →</a>
-          </div>
-        </aside>
-      <% } %>
+          </aside>
+        <% } %>
 
-      <nav class="blog-pager" aria-label="Post navigation">
-        <% if (prev) { %>
-          <a href="/blog/<%= prev.slug %>" class="blog-pager-item">
-            <small>← Older</small><strong><%= prev.title %></strong>
-          </a>
-        <% } else { %><span></span><% } %>
-        <% if (next) { %>
-          <a href="/blog/<%= next.slug %>" class="blog-pager-item blog-pager-next">
-            <small>Newer →</small><strong><%= next.title %></strong>
-          </a>
-        <% } else { %><span></span><% } %>
-      </nav>
-
-      <% if (related && related.length) { %>
-        <section class="blog-related">
-          <h2 class="blog-related-title">Keep reading</h2>
-          <div class="blog-grid">
-            <% related.forEach(function(p){ %>
-              <article class="blog-card">
-                <a href="/blog/<%= p.slug %>" class="blog-card-inner">
-                  <div class="blog-card-meta">
-                    <span class="blog-cat-chip"><%= p.category %></span>
-                    <span class="blog-meta-sep">·</span>
-                    <time datetime="<%= p.date %>"><%= new Date(p.date).toLocaleDateString('en-US', { month:'short', day:'numeric', year:'numeric' }) %></time>
-                  </div>
-                  <h3 class="blog-card-title"><%= p.title %></h3>
-                  <p class="blog-card-excerpt"><%= p.description %></p>
-                </a>
-              </article>
-            <% }); %>
-          </div>
-        </section>
-      <% } %>
-
-      <section class="blog-cta">
-        <h2>See KeyDog for yourself</h2>
-        <p>Design the system, pin the lock, and keep every key on record. Talk to us about your shop or your campus.</p>
-        <div class="blog-cta-actions">
-          <a href="/sales" class="btn btn-gold">Request pricing</a>
-          <a href="/features" class="btn btn-outline-navy">See features</a>
-        </div>
-      </section>
-
+        <nav class="pager" aria-label="More posts">
+          <% if (prev) { %>
+            <a href="/blog/<%= prev.slug %>"><small>&larr; Older</small><strong><%= prev.title %></strong></a>
+          <% } %>
+          <% if (next) { %>
+            <a href="/blog/<%= next.slug %>" class="next"><small>Newer &rarr;</small><strong><%= next.title %></strong></a>
+          <% } %>
+        </nav>
+      </div>
     </div>
   </div>
+
 </article>
+
+<% if (related && related.length) { %>
+  <section class="section section--paper">
+    <div class="wrap">
+      <div class="section-head"><h2>Related posts</h2></div>
+      <%- include('../partials/post-list', { posts: related }) %>
+    </div>
+  </section>
+<% } %>
+
+<section class="section">
+  <div class="wrap closing">
+    <h2>KeyDog is Windows software for master key systems, pinning and key control.</h2>
+    <div class="actions">
+      <a href="/sales" class="btn">Request pricing</a>
+      <a href="/features" class="btn btn--line">See features</a>
+    </div>
+  </div>
+</section>
+
+</main>
 
 <%- include('../partials/footer') %>
 

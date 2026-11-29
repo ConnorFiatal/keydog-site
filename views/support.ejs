@@ -1,72 +1,40 @@
 <!DOCTYPE html>
 <html lang="en">
 <head><%- include('partials/head') %></head>
-<body class="page-minimal">
+<body>
 
 <%- include('partials/nav') %>
 
-<main class="support-page">
-  <div class="support-header">
-    <div class="section-label">Support</div>
-    <h1>How can we help?</h1>
-    <p>Reach our team however works best for you.</p>
+<main>
+
+<header class="page-head">
+  <div class="wrap">
+    <p class="eyebrow">Support</p>
+    <h1>Get help with KeyDog</h1>
+    <p class="lede">Call, chat or email. Questions about pricing or editions go to <a href="/sales">sales</a>.</p>
   </div>
+</header>
 
-  <div class="support-contacts">
-
-    <a href="tel:+18313163188" class="support-card">
-      <div class="support-card-icon">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.6 1.21h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.8a16 16 0 0 0 6 6l.95-1.95a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 15a2 2 0 0 1 0 1.92z"/>
-        </svg>
-      </div>
-      <h2>Call Us</h2>
-      <p class="support-card-action">(831) 316-3188</p>
-      <p class="support-card-note">Mon – Fri, 9 am – 5 pm PT</p>
-    </a>
-
-    <button class="support-card" onclick="BrevoConversations('openChat')">
-      <div class="support-card-icon">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
-        </svg>
-      </div>
-      <h2>Chat With Us</h2>
-      <p class="support-card-action">Start a live chat</p>
-      <p class="support-card-note">Typically replies in a few minutes</p>
-    </button>
-
-    <a href="mailto:support@keydog.io" class="support-card">
-      <div class="support-card-icon">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
-          <polyline points="22,6 12,13 2,6"/>
-        </svg>
-      </div>
-      <h2>Email Us</h2>
-      <p class="support-card-action">support@keydog.io</p>
-      <p class="support-card-note">We reply within one business day</p>
-    </a>
-
+<section class="section">
+  <div class="wrap contact">
+    <div>
+      <%- include('partials/methods', { email: 'support@keydog.io' }) %>
+    </div>
+    <div>
+      <h2 class="h-sm">Include in your message</h2>
+      <ul class="ticks" role="list">
+        <li>Your edition: Desktop or shop server</li>
+        <li>What you were doing and what happened</li>
+        <li>The exact text of any error message, or a screenshot</li>
+      </ul>
+    </div>
   </div>
+</section>
+
 </main>
 
 <%- include('partials/footer') %>
-
-<!-- Brevo Conversations {literal} -->
-<script>
-    (function(d, w, c) {
-        w.BrevoConversationsID = '6a0fbc5e06aa17e6b6039817';
-        w[c] = w[c] || function() {
-            (w[c].q = w[c].q || []).push(arguments);
-        };
-        var s = d.createElement('script');
-        s.async = true;
-        s.src = 'https://conversations-widget.brevo.com/brevo-conversations.js';
-        if (d.head) d.head.appendChild(s);
-    })(document, window, 'BrevoConversations');
-</script>
-<!-- /Brevo Conversations {/literal} -->
+<%- include('partials/chat') %>
 
 </body>
 </html>

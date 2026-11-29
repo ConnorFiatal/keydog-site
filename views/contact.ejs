@@ -1,52 +1,57 @@
 <!DOCTYPE html>
 <html lang="en">
 <head><%- include('partials/head') %></head>
-<body class="page-minimal">
+<body>
 
 <%- include('partials/nav') %>
 
-<main class="checkout-flow">
-  <div class="checkout-wrap checkout-wrap-narrow">
+<main>
 
-    <div class="checkout-card">
-      <div class="section-label">Sales</div>
-      <h1 class="checkout-title">Talk to the team</h1>
-      <p class="checkout-sub">Tell us about your shop or institution and we'll put together a quote.</p>
-
-      <form action="/contact" method="POST" class="checkout-form">
-        <div class="form-group">
-          <label for="name">Your name</label>
-          <input type="text" id="name" name="name" placeholder="Jane Smith" required autocomplete="name">
-        </div>
-        <div class="form-group">
-          <label for="email">Work email</label>
-          <input type="email" id="email" name="email" placeholder="jane@university.edu" required autocomplete="email">
-        </div>
-        <div class="form-group">
-          <label for="institution">Shop or institution name</label>
-          <input type="text" id="institution" name="institution" placeholder="Acme Lock &amp; Safe" required>
-        </div>
-        <div class="form-group">
-          <label for="buildings">Customer buildings you manage keys for</label>
-          <select id="buildings" name="buildings">
-            <option value="">Select a range</option>
-            <option>1–5</option>
-            <option>6–20</option>
-            <option>21–50</option>
-            <option>50+</option>
-          </select>
-        </div>
-        <div class="form-group">
-          <label for="message">Anything else we should know? <span class="label-optional">(optional)</span></label>
-          <textarea id="message" name="message" rows="4" placeholder="e.g. We need several computers, or we're migrating from another keying program…"></textarea>
-        </div>
-        <button type="submit" class="btn btn-gold btn-full btn-lg">Send message</button>
-      </form>
-
-      <p class="checkout-legal">We'll get back to you within one business day.</p>
-    </div>
-
+<header class="page-head">
+  <div class="wrap">
+    <p class="eyebrow">Sales</p>
+    <h1>Contact the team</h1>
+    <p class="lede">Tell us about your shop or institution and we will put together a quote.</p>
   </div>
+</header>
+
+<section class="section">
+  <div class="wrap">
+    <form action="/contact" method="POST" class="form form--narrow">
+      <div class="field">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required autocomplete="name">
+      </div>
+      <div class="field">
+        <label for="email">Work email</label>
+        <input type="email" id="email" name="email" required autocomplete="email">
+      </div>
+      <div class="field">
+        <label for="institution">Shop or institution</label>
+        <input type="text" id="institution" name="institution" required autocomplete="organization">
+      </div>
+      <div class="field">
+        <label for="buildings">Buildings you manage keys for</label>
+        <select id="buildings" name="buildings">
+          <option value="">Choose a range</option>
+          <option>1 to 5</option>
+          <option>6 to 20</option>
+          <option>21 to 50</option>
+          <option>More than 50</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="message">How you work today <span>(optional)</span></label>
+        <textarea id="message" name="message" rows="4"></textarea>
+      </div>
+      <div>
+        <button type="submit" class="btn btn--full">Send</button>
+      </div>
+      <p class="form-note">We reply within one business day.</p>
+    </form>
+  </div>
+</section>
+
 </main>
 
 <%- include('partials/footer') %>

@@ -1,0 +1,17 @@
+<ul class="post-list" role="list">
+  <% posts.forEach(function (p) { %>
+    <li>
+      <a href="/blog/<%= p.slug %>">
+        <div class="meta">
+          <time datetime="<%= isoDate(p.date) %>"><%= formatDate(p.date, 'short') %></time>
+          <span class="cat"><%= p.category %></span>
+        </div>
+        <div>
+          <h3><%= p.title %></h3>
+          <p><%= p.description %></p>
+        </div>
+        <div class="by"><%= p.author ? p.author.name : 'KeyDog team' %><br><%= p.readingMinutes %> min read</div>
+      </a>
+    </li>
+  <% }); %>
+</ul>

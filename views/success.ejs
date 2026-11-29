@@ -1,54 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
 <head><%- include('partials/head') %></head>
-<body class="page-minimal">
+<body>
 
 <%- include('partials/nav') %>
 
 <main class="status-page">
-  <div class="status-card">
-    <div class="status-icon status-icon-success">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-        <polyline points="20 6 9 17 4 12"/>
-      </svg>
-    </div>
-
-    <h1>Request received.</h1>
-    <p class="status-lead">
-      Thanks for reaching out. A member of our team will be in touch within one business day to talk through your setup and answer questions.
-    </p>
-
-    <div class="status-steps">
-      <div class="status-step status-step-done">
-        <div class="step-dot"></div>
-        <div class="step-body">
-          <strong>Request submitted</strong>
-          <span>We have your details</span>
-        </div>
-      </div>
-      <div class="status-step status-step-active">
-        <div class="step-dot"></div>
-        <div class="step-body">
-          <strong>Team review</strong>
-          <span>We'll reply within one business day</span>
-        </div>
-      </div>
-      <div class="status-step">
-        <div class="step-dot"></div>
-        <div class="step-body">
-          <strong>Next steps</strong>
-          <span>We agree the right edition, send a quote, and help you get installed</span>
-        </div>
-      </div>
-    </div>
-
-    <p class="status-note">
-      Need to follow up? Email us at <a href="mailto:support@keydog.io">support@keydog.io</a>
-    </p>
-
-    <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:8px">
-      <a href="/features" class="btn btn-gold">See features</a>
-      <a href="/" class="btn btn-ghost">Back to homepage</a>
+  <div class="wrap">
+    <p class="eyebrow">Request received</p>
+    <h1>Thanks. We will reply within one business day.</h1>
+    <p class="lede">We will talk through your setup, recommend an edition and send a quote. To add anything in the meantime, email <a href="mailto:support@keydog.io">support@keydog.io</a>.</p>
+    <div class="actions">
+      <a href="/features" class="btn">See features</a>
+      <a href="/" class="btn btn--line">Home</a>
     </div>
   </div>
 </main>

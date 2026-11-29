@@ -7,171 +7,116 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "How much does KeyDog cost?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Pricing is quoted per customer and edition. Tell us how you work and we will send a quote." }
-    },
-    {
-      "@type": "Question",
-      "name": "Where is my data stored?",
-      "acceptedAnswer": { "@type": "Answer", "text": "On the Desktop edition, in one encrypted file on your computer. With a shop server, on the server you run. Backups go to any folder you choose, including a network or cloud-synced folder." }
-    },
-    {
-      "@type": "Question",
-      "name": "What if I forget the database passphrase?",
-      "acceptedAnswer": { "@type": "Answer", "text": "There is no back door. KeyDog offers to print a recovery sheet when you create a database and reminds you once a year to check it is stored safely." }
-    },
-    {
-      "@type": "Question",
-      "name": "Can I take my data out of KeyDog?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Yes. Each customer can be exported as a documented client file, every list exports to CSV, and a client data package can be produced when service ends." }
-    },
-    {
-      "@type": "Question",
-      "name": "Does KeyDog run on Mac?",
-      "acceptedAnswer": { "@type": "Answer", "text": "No. KeyDog is Windows software." }
-    }
+    { "@type": "Question", "name": "How much does KeyDog cost?", "acceptedAnswer": { "@type": "Answer", "text": "Pricing is quoted per customer and edition. Tell us how you work and we will send a quote." } },
+    { "@type": "Question", "name": "Where is my data stored?", "acceptedAnswer": { "@type": "Answer", "text": "On the Desktop edition, in one encrypted file on your computer. With a shop server, on the server you run. Backups go to any folder you choose, including a network or cloud-synced folder." } },
+    { "@type": "Question", "name": "What if I forget the database passphrase?", "acceptedAnswer": { "@type": "Answer", "text": "There is no back door. KeyDog offers to print a recovery sheet when you create a database and reminds you once a year to check it is stored safely." } },
+    { "@type": "Question", "name": "Can I take my data out of KeyDog?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Each customer can be exported as a documented client file, every list exports to CSV, and a client data package can be produced when service ends." } },
+    { "@type": "Question", "name": "Does KeyDog run on Mac?", "acceptedAnswer": { "@type": "Answer", "text": "No. KeyDog is Windows software." } }
   ]
 }
 </script>
 </head>
-<body class="page-pricing">
+<body>
 
 <%- include('partials/nav') %>
 
+<%
+  // Y = included, N = not included, anything else is shown as written.
+  var rows = [
+    ['Master key system design and pinning',        'Y', 'Y', 'Y'],
+    ['Cross-key analysis and recovery',             'Y', 'Y', 'Y'],
+    ['Customers, sites, doors and keys',            'Y', 'Y', 'Y'],
+    ['Issuance, receipts and custody history',      'Y', 'Y', 'Y'],
+    ['Rekeying, ordering and key agreements',       'Y', 'Y', 'Y'],
+    ['Work orders, inventory and invoices',         'Y', 'Y', 'Y'],
+    ['Optional user accounts and roles',            'Y', 'Y', 'Y'],
+    ['Append-only audit log',                       'Y', 'Y', 'Y'],
+    ['Scheduled encrypted backups',                 'Y', 'Y', 'Y'],
+    ['PDF, Excel and CSV export',                   'Y', 'Y', 'Y'],
+    ['Several computers at once',                   'N', 'Y', 'Y'],
+    ['HTTPS only, sign-in required',                'N', 'Y', 'Y'],
+    ['Roles and audit log enforced on the server',  'N', 'Y', 'Y'],
+    ['Automatic backups with an offsite copy',      'N', 'Y', 'Y'],
+    ['Phone page for look-ups and issuing',         'N', 'Y', 'Y'],
+    ['Works across locations',                      'N', 'Over your VPN', 'Y'],
+    ['A separate database per company',             'N', 'N', 'Y'],
+    ['Two-factor sign-in',                          'N', 'N', 'Y'],
+    ['Staff request portal',                        'N', 'N', 'Y'],
+    ['Offline queue for field laptops',             'N', 'N', 'Y'],
+    ['Client portal with access codes',             'N', 'N', 'Planned'],
+  ];
+  function cell(v) {
+    if (v === 'Y') return '<td class="yes">&#10003;<span class="sr-only"> Included</span></td>';
+    if (v === 'N') return '<td class="no">&ndash;<span class="sr-only"> Not included</span></td>';
+    return '<td>' + v + '</td>';
+  }
+%>
+
 <main>
 
-  <section class="page-hero page-hero-sm">
-    <div class="section-inner text-center">
-      <div class="section-label">Editions</div>
-      <h1 class="page-hero-title">Pick the setup that fits your shop</h1>
-      <p class="page-hero-sub">The same program on one PC, on several computers, or hosted. Pricing is quoted per customer.</p>
+<header class="page-head">
+  <div class="wrap">
+    <p class="eyebrow">Editions</p>
+    <h1>Editions and pricing</h1>
+    <p class="lede">The same program on one PC, on several computers, or hosted. Pricing is quoted per customer, with no limits on keys or doors.</p>
+  </div>
+</header>
+
+<section class="section section--flush pt-0">
+  <div class="wrap">
+    <div class="table-scroll">
+      <table class="table matrix">
+        <caption class="sr-only">What each KeyDog edition includes</caption>
+        <thead>
+          <tr>
+            <th scope="col">Included</th>
+            <th scope="col" class="ed">
+              <span class="ed-name">Desktop</span>
+              <span class="status">Available</span>
+              <span class="ed-desc">One computer. The database is a single encrypted file.</span>
+              <a href="/sales" class="btn">Request pricing</a>
+            </th>
+            <th scope="col" class="ed">
+              <span class="ed-name">Shop server</span>
+              <span class="status">Available</span>
+              <span class="ed-desc">Several computers share one database on a server you run.</span>
+              <a href="/sales" class="btn">Request pricing</a>
+            </th>
+            <th scope="col" class="ed">
+              <span class="ed-name">Hosted</span>
+              <span class="status status--dev">In development</span>
+              <span class="ed-desc">Run for you online, with access for your clients.</span>
+              <a href="/sales" class="btn btn--line">Ask about early access</a>
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          <% rows.forEach(function (r) { %>
+            <tr><th scope="row"><%= r[0] %></th><%- cell(r[1]) %><%- cell(r[2]) %><%- cell(r[3]) %></tr>
+          <% }); %>
+        </tbody>
+      </table>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="pricing-full">
-    <div class="section-inner">
-
-      <div class="pricing-cards pricing-cards-lg">
-
-        <!-- Desktop -->
-        <div class="pricing-card">
-          <div class="plan-header">
-            <div class="plan-name">Desktop</div>
-            <span class="edition-status">Available</span>
-            <p class="plan-desc">One shop, one computer. The database is a single encrypted file you control.</p>
-          </div>
-          <ul class="plan-features plan-features-full">
-            <li class="feat-yes">Master key system design and pinning</li>
-            <li class="feat-yes">Cross-key analysis and recovery</li>
-            <li class="feat-yes">Customers, sites, doors and keys</li>
-            <li class="feat-yes">Issuance, receipts and custody history</li>
-            <li class="feat-yes">Rekeying, ordering and key agreements</li>
-            <li class="feat-yes">Work orders, inventory and invoices</li>
-            <li class="feat-yes">Optional user accounts and roles</li>
-            <li class="feat-yes">Tamper-evident audit log</li>
-            <li class="feat-yes">Scheduled encrypted backups</li>
-            <li class="feat-yes">PDF, Excel and CSV export</li>
-            <li class="feat-no">More than one computer at once</li>
-            <li class="feat-no">Phone page for field look-ups</li>
-          </ul>
-          <a href="/sales" class="btn btn-navy btn-full">Request pricing</a>
-        </div>
-
-        <!-- Shop server -->
-        <div class="pricing-card pricing-card-featured">
-          <div class="plan-badge">For growing shops</div>
-          <div class="plan-header">
-            <div class="plan-name">Shop server</div>
-            <span class="edition-status">Available</span>
-            <p class="plan-desc">Several computers share one database on a server you run, with roles enforced on the server.</p>
-          </div>
-          <ul class="plan-features plan-features-full">
-            <li class="feat-yes">Everything in Desktop</li>
-            <li class="feat-yes">Two or more computers at once</li>
-            <li class="feat-yes">HTTPS only, sign-in required</li>
-            <li class="feat-yes">Roles and audit log enforced server-side</li>
-            <li class="feat-yes">Automatic backups with an offsite copy</li>
-            <li class="feat-yes">Move an existing database onto the server</li>
-            <li class="feat-yes">Phone page for look-ups and issuing in the field</li>
-            <li class="feat-yes">Works across locations over your VPN</li>
-          </ul>
-          <a href="/sales" class="btn btn-gold btn-full">Request pricing</a>
-        </div>
-
-        <!-- Hosted -->
-        <div class="pricing-card">
-          <div class="plan-header">
-            <div class="plan-name">Hosted</div>
-            <span class="edition-status">In development</span>
-            <p class="plan-desc">KeyDog run for you online, with access for your clients. Ask about early access.</p>
-          </div>
-          <ul class="plan-features plan-features-full">
-            <li class="feat-yes">Everything in Shop server</li>
-            <li class="feat-yes">A separate database per company</li>
-            <li class="feat-yes">Two-factor sign-in</li>
-            <li class="feat-yes">Staff request portal</li>
-            <li class="feat-yes">Offline queue for field laptops</li>
-            <li class="feat-no">Client portal with access codes (planned)</li>
-          </ul>
-          <a href="/sales" class="btn btn-navy btn-full">Ask about early access</a>
-        </div>
-
-      </div>
-
-      <div class="pricing-trust-row">
-        <div class="pricing-trust-badge">
-          Encrypted database and encrypted backups
-        </div>
-        <div class="pricing-trust-badge">
-          Append-only audit log in every edition
-        </div>
-        <div class="pricing-trust-badge">
-          Your records export to open formats
-        </div>
-        <div class="pricing-trust-badge">
-          No per-key or per-door limits
-        </div>
-      </div>
-
-      <!-- FAQ -->
-      <div class="faq">
-        <h2 class="faq-title">Frequently asked questions</h2>
-        <div class="faq-grid">
-          <div class="faq-item">
-            <h3>How much does KeyDog cost?</h3>
-            <p>Pricing is quoted per customer and edition. <a href="/sales">Tell us how you work</a> and we will send a quote.</p>
-          </div>
-          <div class="faq-item">
-            <h3>Can I try it first?</h3>
-            <p>Talk to us about your setup and what an evaluation could look like for you. <a href="/sales">Get in touch</a>.</p>
-          </div>
-          <div class="faq-item">
-            <h3>Where is my data stored?</h3>
-            <p>On Desktop, in one encrypted file on your computer. With a shop server, on the server you run. Backups go to any folder you choose, including a network or cloud-synced folder for an offsite copy.</p>
-          </div>
-          <div class="faq-item">
-            <h3>What if I forget the passphrase?</h3>
-            <p>There is no back door: the passphrase is the only key. KeyDog offers to print a recovery sheet when you create a database and reminds you once a year to check it is stored safely.</p>
-          </div>
-          <div class="faq-item">
-            <h3>Can I take my data out?</h3>
-            <p>Yes. Each customer exports as a documented client file, every list exports to CSV, and a client data package can be produced when service ends.</p>
-          </div>
-          <div class="faq-item">
-            <h3>Does it run on Mac?</h3>
-            <p>No. KeyDog is Windows software.</p>
-          </div>
-          <div class="faq-item">
-            <h3>Is there a limit on keys or doors?</h3>
-            <p>No hard limits. KeyDog is tested with systems of 50,000 keys.</p>
-          </div>
-        </div>
-      </div>
-
+<section class="section section--paper">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Questions</p>
+      <h2>Common questions</h2>
     </div>
-  </section>
+    <dl class="deflist">
+      <div><dt>How much does KeyDog cost?</dt><dd>Pricing is quoted per customer and edition. <a href="/sales">Tell us how you work</a> and we will send a quote.</dd></div>
+      <div><dt>Can I try it first?</dt><dd>Talk to us about your setup and what an evaluation could look like. <a href="/sales">Get in touch</a>.</dd></div>
+      <div><dt>Where is my data stored?</dt><dd>On Desktop, in one encrypted file on your computer. With a shop server, on the server you run. Backups go to any folder you choose, including a network or cloud-synced folder for an offsite copy.</dd></div>
+      <div><dt>What if I forget the passphrase?</dt><dd>There is no back door: the passphrase is the only key. KeyDog offers to print a recovery sheet when you create a database and reminds you once a year to check it is stored safely.</dd></div>
+      <div><dt>Can I take my data out?</dt><dd>Yes. Each customer exports as a documented client file, every list exports to CSV, and a client data package can be produced when service ends.</dd></div>
+      <div><dt>Does it run on Mac?</dt><dd>No. KeyDog is Windows software.</dd></div>
+      <div><dt>Is there a limit on keys or doors?</dt><dd>No. KeyDog is tested with systems of 50,000 keys.</dd></div>
+    </dl>
+  </div>
+</section>
 
 </main>
 
