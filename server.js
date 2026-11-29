@@ -17,7 +17,7 @@ app.set('view engine', 'ejs');
 app.set('views', path.join(__dirname, 'views'));
 app.locals.baseUrl = BASE_URL;
 
-// Stripe webhook requires raw body — must mount before any body parsers
+// Stripe webhook requires raw body · must mount before any body parsers
 app.use('/webhook', webhookRoutes);
 
 app.use(express.urlencoded({ extended: true }));
@@ -26,21 +26,21 @@ app.use(express.static(path.join(__dirname, 'public')));
 
 app.get('/', (_req, res) =>
   res.render('index', {
-    title: 'KeyDog — Master Key Systems, Pinning & Key Control',
+    title: 'KeyDog · Master Key Systems, Pinning & Key Control',
     description: 'Windows software for master key system design, pinning, recovery and key control. Built for locksmiths and the facilities teams they serve.',
     canonical: BASE_URL,
   }));
 
 app.get('/features', (_req, res) =>
   res.render('features', {
-    title: 'Features — Master Key Design, Pinning & Key Control — KeyDog',
+    title: 'Features · Master Key Design, Pinning & Key Control · KeyDog',
     description: 'Master key system design, cross-key analysis, pinning sheets, recovery of inherited systems, key issuance and custody, and a tamper-evident audit log.',
     canonical: `${BASE_URL}/features`,
   }));
 
 app.get('/pricing', (_req, res) =>
   res.render('pricing', {
-    title: 'Editions & Pricing — KeyDog',
+    title: 'Editions & Pricing · KeyDog',
     description: 'KeyDog runs on one PC, on a shop server for several computers, or hosted. Pricing is quoted per customer.',
     canonical: `${BASE_URL}/pricing`,
   }));
@@ -49,14 +49,14 @@ app.get('/signup', (_req, res) => res.redirect(301, '/sales'));
 
 app.get('/support', (_req, res) =>
   res.render('support', {
-    title: 'Support — KeyDog',
+    title: 'Support · KeyDog',
     description: 'Need help with KeyDog? Email support@keydog.io and our team will respond within one business day.',
     canonical: `${BASE_URL}/support`,
   }));
 
 app.get('/sales', (_req, res) =>
   res.render('sales', {
-    title: 'Talk to Sales — KeyDog',
+    title: 'Talk to Sales · KeyDog',
     description: 'Talk to the KeyDog team about master key systems and key control for your shop or campus. Request pricing.',
     canonical: `${BASE_URL}/sales`,
   }));
@@ -69,7 +69,7 @@ app.post('/sales', async (req, res) => {
 
 app.get('/contact', (_req, res) =>
   res.render('contact', {
-    title: 'Contact Sales — KeyDog',
+    title: 'Contact Sales · KeyDog',
     description: 'Contact the KeyDog team about editions and pricing for locksmith shops and institutional facilities.',
     canonical: `${BASE_URL}/contact`,
   }));
@@ -82,7 +82,7 @@ app.post('/contact', async (req, res) => {
 
 app.get('/success', (_req, res) =>
   res.render('success', {
-    title: 'Request Received — KeyDog',
+    title: 'Request Received · KeyDog',
     description: 'Your request has been received. The KeyDog team will be in touch within one business day.',
     canonical: `${BASE_URL}/success`,
     noindex: true,
@@ -92,15 +92,15 @@ app.get('/cancel', (_req, res) => res.redirect(301, '/sales'));
 
 app.get('/terms', (_req, res) =>
   res.render('terms', {
-    title: 'Terms of Service — KeyDog',
+    title: 'Terms of Service · KeyDog',
     description: 'Read the KeyDog Terms of Service.',
     canonical: `${BASE_URL}/terms`,
   }));
 
 app.get('/privacy', (_req, res) =>
   res.render('privacy', {
-    title: 'Privacy Policy — KeyDog',
-    description: 'KeyDog Privacy Policy — how we collect, store, and protect your data.',
+    title: 'Privacy Policy · KeyDog',
+    description: 'KeyDog Privacy Policy · how we collect, store, and protect your data.',
     canonical: `${BASE_URL}/privacy`,
   }));
 
@@ -108,7 +108,7 @@ app.use('/blog', blogRoutes);
 
 app.get('/company', (_req, res) =>
   res.render('company', {
-    title: 'About GoodDog Labs — KeyDog',
+    title: 'About GoodDog Labs · KeyDog',
     description: 'KeyDog is built by GoodDog Labs, a software studio focused on operational tools for locksmiths and facilities teams.',
     canonical: `${BASE_URL}/company`,
   }));
@@ -154,7 +154,7 @@ app.get('/sitemap.xml', (_req, res) => {
 });
 
 app.use((_req, res) => res.status(404).render('404', {
-  title: 'Page Not Found — KeyDog',
+  title: 'Page Not Found · KeyDog',
   description: 'The page you were looking for could not be found.',
   canonical: BASE_URL,
   noindex: true,

@@ -8,7 +8,7 @@ router.get('/', (req, res) => {
   const posts = blog.all();
   const categories = blog.categories();
   res.render('blog/index', {
-    title: 'The KeyDog Blog — Master Key Systems & Key Control',
+    title: 'The KeyDog Blog · Master Key Systems & Key Control',
     description: 'Notes on master key system design, pinning, recovery and key control from the team building KeyDog.',
     canonical: `${baseUrl}/blog`,
     posts,
@@ -27,8 +27,8 @@ router.get('/category/:cat', (req, res, next) => {
   if (!match) return next();
   const posts = all.filter(p => p.category === match);
   res.render('blog/index', {
-    title: `${match} — The KeyDog Blog`,
-    description: `${match} posts from the KeyDog team — master key systems and key control.`,
+    title: `${match} · The KeyDog Blog`,
+    description: `${match} posts from the KeyDog team · master key systems and key control.`,
     canonical: `${baseUrl}/blog/category/${cat}`,
     posts,
     categories: blog.categories(),
@@ -44,7 +44,7 @@ router.get('/author/:slug', (req, res, next) => {
   if (!author) return next();
   const posts = blog.byAuthor(req.params.slug);
   res.render('blog/author', {
-    title: `${author.name} — The KeyDog Blog`,
+    title: `${author.name} · The KeyDog Blog`,
     description: `${author.name}, ${author.title}. ${author.short}`,
     canonical: `${baseUrl}/blog/author/${author.slug}`,
     author,
@@ -62,7 +62,7 @@ router.get('/:slug', (req, res, next) => {
     .filter(p => p.slug !== post.slug && (p.category === post.category || p.authorSlug === post.authorSlug))
     .slice(0, 3);
   res.render('blog/post', {
-    title: `${post.title} — KeyDog`,
+    title: `${post.title} · KeyDog`,
     description: post.description,
     canonical: `${baseUrl}/blog/${post.slug}`,
     post,

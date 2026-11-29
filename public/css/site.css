@@ -2,42 +2,49 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 :root {
-  --navy:         #0d1f3c;
-  --navy-700:     #142a52;
-  --navy-600:     #1a3464;
-  --navy-500:     #244080;
-  --gold:         #c49a3a;
-  --gold-light:   #ddb84e;
-  --gold-pale:    #fdf3d4;
-  --gold-bg:      #fff9ed;
-  --off-white:    #f8f6f1;
+  /* Steel-ink + brass. A working tool, not a brochure. */
+  --navy:         #14202e;
+  --navy-700:     #1b2b3d;
+  --navy-600:     #24374d;
+  --navy-500:     #35506d;
+  --gold:         #9a6b2f;
+  --gold-light:   #c08a3e;
+  --gold-pale:    #f0e7d8;
+  --gold-bg:      #f6f1e8;
+  --off-white:    #f4f2ee;
   --white:        #ffffff;
-  --text:         #0d1f3c;
-  --text-mid:     #2e4270;
-  --text-muted:   #6b7fa0;
-  --border:       #e0d9cc;
-  --border-light: #eee9e0;
-  --red:          #c0392b;
-  --red-bg:       #fdf0ef;
+  --text:         #141a21;
+  --text-mid:     #3a4552;
+  --text-muted:   #6a7580;
+  --border:       #cdd2d8;
+  --border-light: #e2e5e9;
+  --red:          #a4321f;
+  --red-bg:       #f8ece9;
 
-  --radius:    10px;
-  --radius-lg: 16px;
-  --radius-xl: 24px;
+  --font-sans: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, 'Cascadia Mono', Consolas, monospace;
+  --font-head: 'IBM Plex Sans', system-ui, sans-serif;
 
-  --shadow-sm: 0 1px 3px rgba(13,31,60,.07), 0 1px 2px rgba(13,31,60,.05);
-  --shadow:    0 4px 14px rgba(13,31,60,.10);
-  --shadow-lg: 0 16px 48px rgba(13,31,60,.15);
-  --shadow-xl: 0 32px 80px rgba(13,31,60,.18);
+  /* Flat, machined corners. */
+  --radius:    3px;
+  --radius-lg: 4px;
+  --radius-xl: 6px;
 
-  --nav-h: 68px;
-  --section-pad: clamp(72px, 8vw, 120px);
-  --inner-w: 1440px;
+  /* Borders do the work; shadows are a whisper. */
+  --shadow-sm: 0 1px 0 rgba(20,32,46,.04);
+  --shadow:    0 1px 2px rgba(20,32,46,.08);
+  --shadow-lg: 0 6px 16px rgba(20,32,46,.10);
+  --shadow-xl: 0 10px 28px rgba(20,32,46,.12);
+
+  --nav-h: 60px;
+  --section-pad: clamp(64px, 7vw, 104px);
+  --inner-w: 1320px;
 }
 
 html { scroll-behavior: smooth; }
 
 body {
-  font-family: 'DM Sans', system-ui, sans-serif;
+  font-family: var(--font-sans);
   color: var(--text);
   background: var(--white);
   line-height: 1.6;
@@ -46,12 +53,13 @@ body {
 }
 
 h1, h2, h3, h4 {
-  font-family: 'DM Serif Display', Georgia, serif;
-  line-height: 1.18;
-  letter-spacing: -0.02em;
+  font-family: var(--font-head);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
 }
 
-a { color: var(--navy-600); text-decoration: none; }
+a { color: var(--gold); text-decoration: none; }
 a:hover { text-decoration: underline; }
 
 img, svg { display: block; }
@@ -188,7 +196,7 @@ img, svg { display: block; }
   align-items: center;
   gap: 10px;
   color: var(--white);
-  font-family: 'DM Serif Display', serif;
+  font-family: var(--font-head);
   font-size: 1.25rem;
   letter-spacing: -0.01em;
   flex-shrink: 0;
@@ -729,7 +737,7 @@ img, svg { display: block; }
 }
 
 .hiw-num {
-  font-family: 'DM Serif Display', serif;
+  font-family: var(--font-head);
   font-size: 3rem;
   color: rgba(196,154,58,.3);
   line-height: 1;
@@ -820,7 +828,7 @@ img, svg { display: block; }
 }
 
 .plan-name {
-  font-family: 'DM Serif Display', serif;
+  font-family: var(--font-head);
   font-size: 1.4rem;
   color: var(--navy);
   margin-bottom: 12px;
@@ -835,7 +843,7 @@ img, svg { display: block; }
 }
 
 .price-amount {
-  font-family: 'DM Serif Display', serif;
+  font-family: var(--font-head);
   font-size: 2.6rem;
   color: var(--navy);
   line-height: 1;
@@ -1233,7 +1241,7 @@ img, svg { display: block; }
 }
 
 .badge-price {
-  font-family: 'DM Serif Display', serif;
+  font-family: var(--font-head);
   font-size: 1.1rem;
   color: var(--gold);
 }
@@ -1388,7 +1396,7 @@ img, svg { display: block; }
   text-align: center;
 }
 .support-header h1 {
-  font-family: 'DM Serif Display', serif;
+  font-family: var(--font-head);
   font-size: clamp(2rem, 5vw, 3rem);
   color: var(--navy);
   margin: 8px 0 10px;
@@ -1447,7 +1455,7 @@ img, svg { display: block; }
   color: var(--navy);
 }
 .support-card h2 {
-  font-family: 'DM Serif Display', serif;
+  font-family: var(--font-head);
   font-size: 1.3rem;
   color: var(--navy);
   margin: 0;
@@ -1570,7 +1578,7 @@ img, svg { display: block; }
 }
 
 .status-num {
-  font-family: 'DM Serif Display', serif;
+  font-family: var(--font-head);
   font-size: 5rem;
   color: var(--gold);
   line-height: 1;
@@ -2193,7 +2201,7 @@ table.am-tbl tr:last-child td { border-bottom:none; }
 }
 
 .metric-num {
-  font-family: 'DM Serif Display', Georgia, serif;
+  font-family: var(--font-head);
   font-size: 1.75rem;
   color: var(--navy);
   line-height: 1;
@@ -2632,7 +2640,7 @@ body.menu-open { overflow: hidden; }
   border-radius: 999px;
   background: var(--gold);
   color: var(--navy);
-  font-family: 'DM Serif Display', serif;
+  font-family: var(--font-head);
   font-size: 0.9rem;
   flex-shrink: 0;
 }
@@ -2768,7 +2776,7 @@ img.blog-avatar-sm { width: 28px; height: 28px; }
   border-left: 3px solid var(--gold);
   padding: 4px 0 4px 24px;
   margin: 1.8em 0;
-  font-family: 'DM Serif Display', serif;
+  font-family: var(--font-head);
   font-style: italic;
   font-size: 1.25rem;
   color: var(--navy);
@@ -2852,7 +2860,7 @@ img.blog-avatar-sm { width: 28px; height: 28px; }
 .blog-author-card .blog-avatar-lg { text-decoration: none; }
 .blog-author-card-body { flex: 1; }
 .blog-author-card-name {
-  font-family: 'DM Serif Display', serif;
+  font-family: var(--font-head);
   font-size: 1.3rem;
   color: var(--navy);
   margin-bottom: 2px;
@@ -3012,3 +3020,134 @@ img.blog-avatar-sm { width: 28px; height: 28px; }
   .feat-layout, .demo-layout { grid-template-columns: minmax(0, 1fr); }
   .feat-image, .demo-image-wrap { min-width: 0; }
 }
+
+/* ════════════════════════════════════════════════════════════════════
+   UTILITARIAN OVERRIDES — flatten the template "AI" tells.
+   Kept as one appended layer so the cascade handles it without
+   rewriting the rules above. ponytail: override layer, fold upstream
+   into the base rules if this file ever gets a real refactor.
+   ════════════════════════════════════════════════════════════════════ */
+
+/* Flat backgrounds — no diagonal brochure gradients */
+.hero,
+.cta-section,
+.blog-cta,
+.blog-post-hero,
+.blog-post-hero-with-image,
+.blog-hero { background: var(--navy); }
+.blog-hero { background: var(--off-white); }
+.blog-feature::before { display: none; }
+
+/* Eyebrows: mono spec-label with a tick, not a pastel pill */
+.section-label,
+.edition-status,
+.blog-cat-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: none;
+  padding: 0;
+  border-radius: 0;
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  color: var(--gold);
+}
+.section-label::before,
+.edition-status::before,
+.blog-cat-chip::before {
+  content: '';
+  width: 16px;
+  height: 2px;
+  background: var(--gold);
+  flex-shrink: 0;
+}
+.hiw .section-label { justify-content: center; }
+.blog-feature .blog-cat-chip,
+.blog-cat-chip-light { color: var(--gold-light); }
+
+/* Hero badge: plain mono line, no pill */
+.hero-badge {
+  background: none;
+  border: none;
+  border-left: 2px solid var(--gold);
+  border-radius: 0;
+  padding: 2px 0 2px 12px;
+  font-family: var(--font-mono);
+  font-weight: 500;
+  text-transform: none;
+  letter-spacing: 0.02em;
+  color: rgba(255,255,255,.7);
+}
+.hero-headline em { font-style: normal; color: var(--gold-light); }
+
+/* Numerals and data read as spec type — mono, not display serif */
+.price-amount,
+.hiw-num,
+.metric-num,
+.status-num,
+.badge-price,
+.trust-stat strong {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.hiw-num { color: var(--gold); opacity: .55; font-weight: 500; }
+
+/* Cards sit still. Borders change on hover, nothing floats. */
+.feature-card:hover,
+.feat-teaser-item:hover,
+.feat-summary-card:hover,
+.support-card:hover,
+.testimonial-card:hover,
+.blog-card:hover,
+.blog-feature:hover,
+.pricing-card-featured {
+  transform: none;
+}
+.feature-card:hover,
+.feat-teaser-item:hover,
+.feat-summary-card:hover,
+.support-card:hover,
+.testimonial-card:hover { box-shadow: none; border-color: var(--navy-500); }
+.btn:hover { transform: none; }
+.btn-gold:hover { box-shadow: none; }
+
+/* Feature icons: bordered metal swatch, not a soft pastel chip */
+.feature-icon {
+  background: var(--off-white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+.feature-icon svg { color: var(--navy); stroke: var(--navy); }
+
+/* Square off the remaining pills */
+.plan-badge,
+.blog-cat,
+.pricing-trust-badge,
+.addons-group-badge,
+.blog-tag,
+.count-badge,
+.am-count-badge { border-radius: var(--radius); }
+.plan-badge { letter-spacing: 0.04em; }
+
+/* Before/After: drop the badge chrome and the centered chevron medallion,
+   let the two columns stand as a plain comparison */
+.replace-badge { border-radius: 0; padding: 0 0 8px; background: none; border-bottom: 2px solid; }
+.replace-badge-bad { color: var(--red); border-color: var(--red); background: none; }
+.replace-badge-good { color: var(--gold); border-color: var(--gold); background: none; }
+.replace-col { border-radius: var(--radius); }
+.replace-col-after { box-shadow: none; }
+.replace-divider-icon { background: var(--white); border-radius: 0; }
+
+/* Shots: square frame, flat hairline, no deep drop shadow */
+.shot { border-radius: var(--radius); box-shadow: var(--shadow); }
+
+/* Section titles: tighter, sans, workmanlike */
+.section-title { letter-spacing: -0.02em; }
+
+/* Mono utility on nav/footer eyebrows and trust labels */
+.trust-label,
+.footer-col h4,
+.am-stat-lbl { font-family: var(--font-mono); }
