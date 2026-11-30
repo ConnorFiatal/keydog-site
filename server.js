@@ -3,6 +3,7 @@ const express = require('express');
 const path = require('path');
 
 const webhookRoutes  = require('./routes/webhook');
+const checkoutRoutes = require('./routes/checkout');
 const blogRoutes     = require('./routes/blog');
 const { notifyInquiry } = require('./lib/notify');
 const blog = require('./lib/blog');
@@ -29,6 +30,9 @@ app.use(express.urlencoded({ extended: true }));
 app.use(express.json());
 app.use(express.static(path.join(__dirname, 'public')));
 
+// KeyDog MAX subscription checkout; the webhook provisions the instance.
+app.use('/checkout', checkoutRoutes);
+
 app.get('/', (_req, res) =>
   res.render('index', {
     title: 'KeyDog · Master Key Systems, Pinning & Key Control',
@@ -46,7 +50,7 @@ app.get('/features', (_req, res) =>
 app.get('/pricing', (_req, res) =>
   res.render('pricing', {
     title: 'Editions & Pricing · KeyDog',
-    description: 'KeyDog runs on one PC, on a shop server for several computers, or hosted. Pricing is quoted per customer.',
+    description: 'KeyDog editions: Desktop for one PC, Self Hosted on your own server, and KeyDog MAX, run by us. Pricing is quoted per customer.',
     canonical: `${BASE_URL}/pricing`,
   }));
 

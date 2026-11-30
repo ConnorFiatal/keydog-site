@@ -1,6 +1,6 @@
 ---
 title: "Inside the Design: Where KeyDog Keeps Your Records"
-description: "KeyDog keeps each customer's records in an encrypted database file that you control. Here is how that works on one PC, on a shop server, and in the hosted edition now in development."
+description: "KeyDog keeps each customer's records in an encrypted database file that you control. Here is how that works on one PC, on your own server with Self Hosted, and on ours with KeyDog MAX."
 date: "2026-03-24"
 author: "diego-guisande"
 category: "Product"
@@ -21,24 +21,24 @@ On the Desktop edition the database is a file on the shop's computer, and you ch
 
 There is no server to run and nothing to connect to. The cost is that the file lives on one machine, so if that machine fails, you rely on your backups.
 
-## Shop server: several computers
+## Self Hosted: several computers on your server
 
-When several computers need the same records, the shop server holds the database and the desktop program talks to it over HTTPS. Requests are made one at a time, which keeps the data consistent and is fast enough for a shop.
+When several computers need the same records, the Self Hosted server holds the database and the desktop program talks to it over HTTPS. Requests are made one at a time, which keeps the data consistent and is fast enough for a shop.
 
 The server checks each request against the signed-in user's role, so a modified desktop program cannot read bittings it has no right to see. The audit log is written on the server. Backups run from the server, with a verified copy and an optional offsite folder.
 
 Moving a single-PC database onto the server is a supported step. The migration copies every table, reports the row counts on each side, and runs an integrity check on the copy. The original file is not changed.
 
-## Hosted: in development
+## KeyDog MAX: run by us
 
-A hosted edition, run by us, is in development and is not released. Its design keeps one database file per company, with a key derived for each company. That keeps one company's records and sign-ins apart from another's, and tests check that a company code cannot be used to reach another company's files.
+KeyDog MAX is the same server, run by us. Each company gets its own instance with one database file and a key derived for that company. That keeps one company's records and sign-ins apart from another's, and tests check that a company code cannot be used to reach another company's files.
 
-We are not going to offer hosting until the remaining items are done. Among them: an independent security review, and per-company keys held in a proper secrets store. We would rather say that plainly now than sell it early.
+Your computers connect with a company code from any location, with no VPN to set up. We handle updates and backups. Leaving MAX works the same way as leaving any other edition: you get your records as documented client files and CSV.
 
 ## Which one to choose
 
 - **One computer, one shop:** Desktop.
-- **Several computers in one shop, or field staff on phones:** Shop server.
-- **Hosted:** not yet available. Ask us about early access if it matters to you.
+- **Several computers, and you want the server on your own hardware:** Self Hosted.
+- **Several computers or locations, and you would rather not run a server:** KeyDog MAX.
 
 The design rule behind all three is the same: a customer's records should stay readable, portable and separate from everyone else's, whichever edition you run.

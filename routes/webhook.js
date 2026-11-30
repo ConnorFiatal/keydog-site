@@ -45,7 +45,7 @@ router.post('/stripe', express.raw({ type: 'application/json' }), async (req, re
           subscriptionId: session.subscription,
           email:          session.customer_details?.email ?? session.customer_email,
           company:        session.metadata?.company ?? '',
-          plan:           session.metadata?.plan    ?? 'starter',
+          plan:           session.metadata?.plan    ?? 'max',
         };
 
         let result;
@@ -82,7 +82,7 @@ router.post('/stripe', express.raw({ type: 'application/json' }), async (req, re
         const planChanged = prev?.items || prev?.metadata;
         if (!planChanged) break;
 
-        const newPlan = sub.metadata?.plan ?? 'starter';
+        const newPlan = sub.metadata?.plan ?? 'max';
         const oldPlan = prev?.metadata?.plan ?? newPlan;
         if (newPlan === oldPlan) break;
 

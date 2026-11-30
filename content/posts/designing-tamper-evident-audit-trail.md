@@ -44,7 +44,7 @@ The newest hash is the useful part. If you write it down, or keep a copy somewhe
 Be clear about the limits, because an auditor will ask.
 
 - **It does not stop a determined editor.** Someone who can edit every row can recompute the chain from the first row on. The chain makes that visible only if you have kept an earlier hash to compare against.
-- **It does not prove who made a change.** It records the user name the program was given. Accounts with passwords and two-factor sign-in on the shop server make that name more reliable, but they are not a signature.
+- **It does not prove who made a change.** It records the user name the program was given. Accounts with passwords and two-factor sign-in on Self Hosted and KeyDog MAX make that name more reliable, but they are not a signature.
 - **It does not cover the time of the change.** The time is the computer's clock. Keep the clock correct.
 
 ## Why this shape

@@ -41,6 +41,6 @@ Reports can also be emailed as PDF attachments, using the mail settings you ente
 
 ## Before you upgrade a live shop
 
-If you run the shop server, check that every computer runs the same version of the program. The shop server refuses requests from a mismatched client with a message that says which side to update, so the failure is visible rather than silent.
+If you run Self Hosted, check that every computer runs the same version of the program. The server refuses requests from a mismatched client with a message that says which side to update, so the failure is visible rather than silent.
 
 For questions about any of these, [contact the team](/support).

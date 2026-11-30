@@ -4,14 +4,15 @@ const Stripe  = require('stripe');
 
 const stripe = Stripe(process.env.STRIPE_SECRET_KEY);
 
+// KeyDog MAX is the only plan sold online. Desktop and Self Hosted are quoted by sales.
 const PRICE_IDS = {
-  starter: process.env.STRIPE_PRICE_STARTER,
-  campus:  process.env.STRIPE_PRICE_CAMPUS,
+  max: process.env.STRIPE_PRICE_MAX,
 };
 
-// POST /checkout/session  — body: { plan, company, email }
+// POST /checkout/session  · body: { company, email, plan? }
 router.post('/session', async (req, res) => {
-  const { plan, company, email } = req.body;
+  const { company, email } = req.body;
+  const plan = req.body.plan || 'max';
 
   if (!PRICE_IDS[plan]) return res.redirect('/pricing');
 

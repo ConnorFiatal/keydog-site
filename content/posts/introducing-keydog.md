@@ -28,7 +28,7 @@ We wanted one program that holds the design, the records and the custody trail, 
 - **Records and issuance.** Customers, sites, doors, cylinders, holders, rings, receipts and deposits. Every issue and return is recorded with the person who handled it.
 - **Audit.** An append-only log, protected by the database itself, with a hash chain you can check from the audit screen.
 
-Your data lives in one encrypted database file. The program can also run against a shop server, so several computers share the same records.
+Your data lives in one encrypted database file. The program can also connect to a server, so several computers share the same records: your own with Self Hosted, or ours with KeyDog MAX.
 
 ## Who it is for
 
@@ -46,7 +46,6 @@ We would rather you hear this from us than find it out later.
 - **Windows only.** There is no Mac version.
 - **Pin tumbler cylinders only.** Sidelocks, disc, dimple and high-security hardware each need their own geometry, and most of them are not in the program.
 - **No interchangeable core pinning** (SFIC or LFIC).
-- **The hosted edition is in development.** The shop server is the multi-computer option today.
 - **Some manufacturer data is unverified.** Only the Schlage SC1 six-pin specification has been checked against the manufacturer's own sheet. The other specs are marked as unverified in the library.
 
 ## How to start

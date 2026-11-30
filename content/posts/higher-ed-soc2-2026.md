@@ -32,13 +32,13 @@ Some ask for a third-party report, such as a SOC 2 Type II audit. Those reports 
 - **Audit log.** Append-only, protected by database triggers, and chained so that changes are visible. The chain is explained in our post on the audit trail.
 - **Backups.** Encrypted, verified and pruned, with an offsite copy to any folder you choose.
 - **Data export.** Each customer exports to a documented file format, and every list exports to CSV.
-- **Shop server.** For several computers, the server enforces sign-in, roles and the audit log, and requires HTTPS.
+- **Self Hosted and KeyDog MAX.** For several computers, the server enforces sign-in, roles and the audit log, and requires HTTPS. On KeyDog MAX each company has its own instance and database.
 
 ## What KeyDog does not have yet
 
 - **No third-party certification.** There is no SOC 2 report, no ISO certification, and no penetration test report at the time of writing. We have reviewed our own code, and we have a list of known gaps.
-- **Hosted edition is in development.** The hosted service is not released, so questions about hosting, data centres and provider controls do not yet have final answers.
-- **No single sign-on** on the shop server today.
+- **No hosting attestations.** KeyDog MAX has no third-party report on hosting, data centres or provider controls yet. Ask us for the current details.
+- **No single sign-on** on Self Hosted or KeyDog MAX today.
 
 ## What to ask us
 
