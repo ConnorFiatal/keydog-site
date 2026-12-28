@@ -11,13 +11,13 @@
   <div class="wrap">
     <p class="eyebrow">Features</p>
     <h1>What KeyDog does</h1>
-    <p class="lede">Master key system design, pinning, recovery, key records and key custody, in one Windows program with one encrypted database.</p>
+    <p class="lede">Master key system design, pinning, recovery and key control in one Windows program.</p>
     <ul class="jump" role="list">
       <li><a href="#design">System design</a></li>
       <li><a href="#pinning">Analysis and pinning</a></li>
       <li><a href="#recovery">Recovery</a></li>
       <li><a href="#custody">Issuance and custody</a></li>
-      <li><a href="#more">Records, rekeying, ordering and security</a></li>
+      <li><a href="#more">Records, portal and security</a></li>
       <li><a href="#limits">Current limits</a></li>
     </ul>
   </div>
@@ -28,13 +28,13 @@
     <div>
       <p class="eyebrow">Master key system design</p>
       <h2>Generate the whole system with the rules enforced</h2>
-      <p>Choose a keyway from the spec library, enter or generate a top master, and describe the hierarchy: GGMK, GMK, MK, change keys and sub-masters. KeyDog generates every key under it using total position progression, or rotating constant where you want it.</p>
-      <p>Depth limits, MACS, position rules and progression steps are checked live. The capacity calculator warns when a level is short of room before you commit. If you are unsure of the shape, the guided builder asks about door counts and growth and recommends a design.</p>
+      <p>Choose a keyway, a top master and a hierarchy, and KeyDog generates every key under it by total position progression or rotating constant.</p>
       <ul class="ticks" role="list">
-        <li>Any number of levels, with the key bitting array shown and editable</li>
+        <li>Depth limits, MACS, progression and capacity checked live</li>
+        <li>Any number of levels, with an editable key bitting array</li>
+        <li>A guided builder that recommends a design from door counts and growth</li>
         <li>Constant chambers, excluded ranges and patterns, and custom symbol schemes</li>
-        <li>Draft, regenerate with a new top master, then commit and lock</li>
-        <li>Keys, masters and whole buildings can be added to a committed system; existing bittings never change</li>
+        <li>Committed systems can grow; existing bittings never change</li>
       </ul>
     </div>
     <figure class="fig">
@@ -49,10 +49,10 @@
     <div>
       <p class="eyebrow">Analysis and pinning</p>
       <h2>Find the problems before the keys are cut</h2>
-      <p>Analysis looks for unwanted cross keys, incidental masters, ghost keys (bittings a lock accepts that nobody was issued) and shear lines beyond a limit you set. Compare two systems to see where their keys interchange.</p>
-      <p>Pinning comes from the keys each lock has to accept: bottom, master and top pins per chamber, drawn as a diagram and listed with the pin kit's part numbers.</p>
+      <p>Analysis finds unwanted cross keys, incidental masters and ghost keys (bittings a lock accepts that nobody was issued).</p>
       <ul class="ticks" role="list">
-        <li>Pinning for every cylinder at a site, saved back to the record</li>
+        <li>Pin diagrams and part numbers for every cylinder at a site</li>
+        <li>Interchange check between two systems</li>
         <li>Kit lists by part number and pin change lists for rekeys</li>
         <li>Shear line and security factor reporting</li>
         <li>Pinning sheet, cutting list and door schedule as PDFs</li>
@@ -70,12 +70,11 @@
     <div>
       <p class="eyebrow">Recovery</p>
       <h2>Rebuild an inherited system that has no records</h2>
-      <p>Enter the bittings you have decoded from keys on hand and, if you have them, the pinnings from cylinders you have pulled. KeyDog works out which chambers progress at each level, offers the readings that fit, and shows which keys fit none of them.</p>
-      <p>Pick a reading and KeyDog rebuilds it as a committed system you can add to. Keys that do not belong stay on record as the customer's outside keys, and new keys avoid them.</p>
+      <p>Enter decoded keys and pulled cylinder pinnings, pick the reading that fits, and KeyDog rebuilds it as a system you can add to.</p>
       <ul class="ticks" role="list">
         <li>Import partial bitting lists from text or CSV</li>
         <li>Pulled cylinder pinnings settle the top master exactly</li>
-        <li>Inconsistent keys are flagged with the reason</li>
+        <li>Keys that do not fit are flagged, kept on record and avoided by new keys</li>
         <li>Nothing is saved until you choose to rebuild</li>
       </ul>
     </div>
@@ -90,14 +89,14 @@
   <div class="wrap split split--flip">
     <div>
       <p class="eyebrow">Issuance and custody</p>
-      <h2>Every key that is out has a name next to it</h2>
-      <p>Issue and return keys to employees, contractors and vendors with the date, time and who handed each one over. Group keys on rings and issue a ring as one unit. Overdue keys show in red on the desk and in the exceptions report.</p>
-      <p>When a key is reported lost, KeyDog marks it, records any fee, and lists every door it opens so the rekey starts in the right place.</p>
+      <h2>Know who holds every key</h2>
+      <p>Issue and return keys and rings with the date, the due date and who handed each one over.</p>
       <ul class="ticks" role="list">
-        <li>Printable receipts with signature lines</li>
-        <li>Deposits, fees and a deposit ledger</li>
+        <li>Lost key reports that list every door the key opens</li>
+        <li>Overdue list and reminder emails</li>
+        <li>Receipts, deposits and fees</li>
         <li>Offboarding checklist when someone leaves</li>
-        <li>Staff key requests: submit, approve or deny, hand over</li>
+        <li>Rules for who may take a key ring, and when</li>
       </ul>
     </div>
     <figure class="fig">
@@ -111,58 +110,66 @@
   <div class="wrap">
     <div class="section-head">
       <p class="eyebrow">Also included</p>
-      <h2>Records, rekeying, ordering and security</h2>
+      <h2>Records, portal and security</h2>
     </div>
     <dl class="deflist">
       <div id="records">
         <dt>Records and doors</dt>
-        <dd>Customers, sites and buildings; a door schedule with hardware and cylinders; a keying matrix; floor plans with clickable doors. Search by partial bitting with <code>?</code> as a wildcard. Permanent bitting history. CSV and Excel import with a dry run.</dd>
+        <dd>Customers, sites, doors, hardware and cylinders; a keying matrix; floor plans with clickable doors; search by partial bitting; CSV and Excel import with a preview.</dd>
+      </div>
+      <div id="portal">
+        <dt>Client portal</dt>
+        <dd>Your clients see their doors and keys, request and approve keys, sign receipts and report losses in a browser. They never see a bitting.</dd>
       </div>
       <div>
         <dt>Rekeying and expansion</dt>
-        <dd>Rekey a door onto an unused change key with a history per door. Lost key rekey plans tracked door by door, reserved bitting blocks, construction cores with a void date, and migration plans from an old system.</dd>
+        <dd>Rekey plans tracked door by door, reserved bitting blocks, construction cores with a void date, and migration plans from an old system.</dd>
+      </div>
+      <div>
+        <dt>Core exchange by mail</dt>
+        <dd>Ship replacement interchangeable cores to a client site and track each one from approval to return.</dd>
       </div>
       <div>
         <dt>Ordering and agreements</dt>
-        <dd>Keying schedules in the maker's template, purchase orders, key control agreements with authorized signers, factory system numbers, and door labels that match the factory box.</dd>
+        <dd>Keying schedules, purchase orders, key control agreements with authorized signers, factory system numbers and door labels.</dd>
       </div>
       <div>
         <dt>Jobs and billing</dt>
-        <dd>Work orders with technician notes and parts, a preventive maintenance scheduler, inventory with a low stock list, and invoices created from a work order. Tax rules and payment processing are not included.</dd>
+        <dd>Work orders, maintenance schedules, inventory, quotes and invoices. Tax rules and payment processing are not included.</dd>
       </div>
       <div id="security">
         <dt>Security and audit</dt>
-        <dd>An encrypted database and encrypted backups. Optional accounts with roles; users without permission see bittings redacted on every screen and report. Lockout and idle timeout. An append-only audit log protected by the database, with a hash chain you can verify.</dd>
+        <dd>An encrypted database and backups, roles that redact bittings on every screen and report, and an append-only audit log with a hash chain you can verify.</dd>
       </div>
       <div>
-        <dt>Data you can take with you</dt>
-        <dd>A documented, readable client file for each customer, full CSV export, and a client data package you can hand over when service ends.</dd>
+        <dt>Data export</dt>
+        <dd>A documented client file for each customer, full CSV export, and a data package to hand over when service ends.</dd>
       </div>
       <div>
         <dt>Spec library</dt>
-        <dd>96 keyway specs from 45 makers. Schlage SC1 is checked against the maker's published sheet; the others come from a published bitting reference and are marked unverified until you confirm them. Add your own as a file.</dd>
+        <dd>97 keyway specs from 45 makers. Only Schlage SC1 and SC4 are verified; the rest come from a published reference and are marked unverified until you confirm them.</dd>
       </div>
       <div>
         <dt>Integrations</dt>
-        <dd>Email reports as PDF attachments, send overdue reminders, sync a people roster (missing people are flagged, never deleted automatically), import key cabinet logs, and receive webhooks when keys are issued.</dd>
+        <dd>Emailed PDF reports, people roster and key cabinet log imports, webhooks, and a read-only API on Self Hosted and KeyDog MAX.</dd>
       </div>
       <div>
         <dt>Self Hosted</dt>
-        <dd>Several computers against one server over HTTPS. Sign-ins, roles and the audit log are enforced on the server, backups run there with an offsite copy, and a phone page handles look-ups in the field.</dd>
+        <dd>Several computers share one server you run, with sign-ins, roles and the audit log enforced there. Includes a phone page for the field.</dd>
       </div>
       <div>
         <dt>KeyDog MAX</dt>
-        <dd>Everything in Self Hosted, with the server run by us. Each company gets its own encrypted database and sign-ins, kept apart from every other company. Updates and backups are handled for you, and your computers connect from any location with a company code.</dd>
+        <dd>Everything in Self Hosted, on a server we run, update and back up. Each company gets its own encrypted database.</dd>
       </div>
     </dl>
 
-    <p class="note" id="limits"><strong>Current limits.</strong> KeyDog is Windows only. Design and pinning are built around pin tumbler cylinders. Interchangeable core (SFIC and LFIC) pinning is not included, and neither are code machine formats for specific cutters; a generic cut file is. The client portal is in development. If any of this matters to you, <a href="/sales">ask us</a>.</p>
+    <p class="note" id="limits"><strong>Current limits.</strong> The KeyDog program is Windows only. Design and pinning cover pin tumbler cylinders, not interchangeable core (SFIC and LFIC) pinning. Cut files are generic, not specific to a code machine. There is no single sign-on.</p>
   </div>
 </section>
 
 <section class="section section--paper">
   <div class="wrap closing">
-    <h2>See how KeyDog would handle your system.</h2>
+    <h2>Request a quote</h2>
     <div class="actions">
       <a href="/sales" class="btn">Request pricing</a>
       <a href="/support" class="btn btn--line">Ask a question</a>

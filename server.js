@@ -36,7 +36,7 @@ app.use('/checkout', checkoutRoutes);
 app.get('/', (_req, res) =>
   res.render('index', {
     title: 'KeyDog · Master Key Systems, Pinning & Key Control',
-    description: 'Windows software for master key system design, pinning, recovery and key control. Built for locksmiths and the facilities teams they serve.',
+    description: 'Windows software for master key system design, pinning, recovery and key control, for locksmiths and facilities teams.',
     canonical: BASE_URL,
   }));
 
@@ -59,14 +59,14 @@ app.get('/signup', (_req, res) => res.redirect(301, '/sales'));
 app.get('/support', (_req, res) =>
   res.render('support', {
     title: 'Support · KeyDog',
-    description: 'Need help with KeyDog? Email support@keydog.io and our team will respond within one business day.',
+    description: 'KeyDog support by phone, live chat or email. Email is answered within one business day.',
     canonical: `${BASE_URL}/support`,
   }));
 
 app.get('/sales', (_req, res) =>
   res.render('sales', {
     title: 'Talk to Sales · KeyDog',
-    description: 'Talk to the KeyDog team about master key systems and key control for your shop or campus. Request pricing.',
+    description: 'Request KeyDog pricing for your shop or campus.',
     canonical: `${BASE_URL}/sales`,
   }));
 
@@ -92,7 +92,7 @@ app.post('/contact', async (req, res) => {
 app.get('/success', (_req, res) =>
   res.render('success', {
     title: 'Request Received · KeyDog',
-    description: 'Your request has been received. The KeyDog team will be in touch within one business day.',
+    description: 'Your request has been received. We will reply within one business day.',
     canonical: `${BASE_URL}/success`,
     noindex: true,
   }));
@@ -118,7 +118,7 @@ app.use('/blog', blogRoutes);
 app.get('/company', (_req, res) =>
   res.render('company', {
     title: 'About GoodDog Labs · KeyDog',
-    description: 'KeyDog is built by GoodDog Labs, a software studio focused on operational tools for locksmiths and facilities teams.',
+    description: 'KeyDog is built by GoodDog Labs, which makes software for locksmiths and facilities teams.',
     canonical: `${BASE_URL}/company`,
   }));
 

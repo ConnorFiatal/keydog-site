@@ -1,6 +1,6 @@
 ---
 title: "What Procurement Will Ask a Key-Control Vendor About Security"
-description: "Universities and colleges increasingly ask security questions of any vendor that holds operational records. Here is what those questions usually cover, and an honest account of where KeyDog stands."
+description: "The security questions universities ask key-control vendors, and where KeyDog stands on each."
 date: "2026-02-24"
 hero: "/img/blog/higher-ed-soc2-2026.png"
 author: "connor-fiatal"
@@ -8,40 +8,36 @@ category: "Industry"
 tags: ["security questionnaire", "compliance", "higher education", "procurement"]
 ---
 
-Procurement teams at universities and community colleges now ask questions that used to be reserved for cloud vendors. Key-control software holds the bittings for every building, who holds which key, and the record of every issue. That is operational data an attacker would want, so the questions are reasonable.
-
-This post explains what those questions usually cover, and where KeyDog stands today. It does not claim a certification we do not hold.
+Key-control software holds the bittings for every building and the record of who holds which key. Procurement teams at universities and colleges now ask how it is protected.
 
 ## The questions you will see
 
-Most security questionnaires ask some version of these:
-
 - Where is our data stored, and who can access it?
 - Is it encrypted at rest and in transit?
-- Who can see the sensitive parts, such as bittings, and how is that controlled?
+- Who can see the sensitive parts, such as bittings?
 - Is there an audit log, and can it be changed?
 - How are backups made, tested and kept?
 - What happens to our data when the contract ends?
 
-Some ask for a third-party report, such as a SOC 2 Type II audit. Those reports take a year or more to produce and cost real money, so a vendor that does not have one should say so plainly rather than offer a letter that looks like one.
+Some ask for a third-party report, such as a SOC 2 Type II audit.
 
 ## What KeyDog does today
 
-- **Encryption at rest.** The database is encrypted with SQLCipher. It opens only with the passphrase, and the passphrase has no recovery. A lost passphrase means lost records, so the program asks you to print a recovery sheet when you create a database.
-- **Roles and bitting visibility.** Users without permission to view bittings see them redacted on every screen, report and export, and the audit log is redacted the same way.
-- **Audit log.** Append-only, protected by database triggers, and chained so that changes are visible. The chain is explained in our post on the audit trail.
-- **Backups.** Encrypted, verified and pruned, with an offsite copy to any folder you choose.
-- **Data export.** Each customer exports to a documented file format, and every list exports to CSV.
-- **Self Hosted and KeyDog MAX.** For several computers, the server enforces sign-in, roles and the audit log, and requires HTTPS. On KeyDog MAX each company has its own instance and database.
+- **Encryption at rest.** The database and its backups are encrypted with SQLCipher.
+- **Encryption in transit.** Self Hosted and KeyDog MAX require HTTPS.
+- **Bitting visibility.** Users without permission see bittings redacted on every screen, report and export, and in the audit log.
+- **Two-factor sign-in.** Available on Self Hosted and KeyDog MAX, and an administrator can require it for administrators.
+- **Audit log.** Append-only, protected by database triggers, and [hash-chained](/blog/designing-tamper-evident-audit-trail) so that changes are visible.
+- **Backups.** Encrypted and verified, with an offsite copy.
+- **Separation.** On KeyDog MAX each company has its own encrypted database.
+- **Data export.** Each customer exports to a documented file format and to CSV.
 
 ## What KeyDog does not have yet
 
-- **No third-party certification.** There is no SOC 2 report, no ISO certification, and no penetration test report at the time of writing. We have reviewed our own code, and we have a list of known gaps.
-- **No hosting attestations.** KeyDog MAX has no third-party report on hosting, data centres or provider controls yet. Ask us for the current details.
-- **No single sign-on** on Self Hosted or KeyDog MAX today.
+- **No third-party certification.** There is no SOC 2 report, ISO certification or penetration test report.
+- **No hosting attestations** for KeyDog MAX.
+- **No single sign-on.**
 
 ## What to ask us
 
-If a procurement team sends a questionnaire, send it to us and we will answer it line by line, marking anything we do not do. A short, honest answer is more useful to a security team than a long one that overstates what is in place.
-
-If your questionnaire asks for a certificate we do not hold, tell us what the goal is. Often the underlying concern, such as who can see bittings or what happens to data on exit, can be answered with evidence from the product.
+Send us your questionnaire and we will answer it line by line, marking anything we do not do.

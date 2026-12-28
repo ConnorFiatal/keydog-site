@@ -7,11 +7,11 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "How much does KeyDog cost?", "acceptedAnswer": { "@type": "Answer", "text": "Pricing is quoted per customer and edition. Tell us how you work and we will send a quote." } },
-    { "@type": "Question", "name": "Where is my data stored?", "acceptedAnswer": { "@type": "Answer", "text": "On the Desktop edition, in one encrypted file on your computer. With Self Hosted, on the server you run. With KeyDog MAX, on our servers, in a database kept separate for your company. Backups go to any folder you choose, including a network or cloud-synced folder." } },
-    { "@type": "Question", "name": "What if I forget the database passphrase?", "acceptedAnswer": { "@type": "Answer", "text": "There is no back door. KeyDog offers to print a recovery sheet when you create a database and reminds you once a year to check it is stored safely." } },
-    { "@type": "Question", "name": "Can I take my data out of KeyDog?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Each customer can be exported as a documented client file, every list exports to CSV, and a client data package can be produced when service ends." } },
-    { "@type": "Question", "name": "Does KeyDog run on Mac?", "acceptedAnswer": { "@type": "Answer", "text": "No. KeyDog is Windows software." } }
+    { "@type": "Question", "name": "How much does KeyDog cost?", "acceptedAnswer": { "@type": "Answer", "text": "Pricing is quoted per customer and edition." } },
+    { "@type": "Question", "name": "Where is my data stored?", "acceptedAnswer": { "@type": "Answer", "text": "On Desktop, in one encrypted file on your computer. With Self Hosted, on the server you run. With KeyDog MAX, on our servers, in a database kept separate for your company." } },
+    { "@type": "Question", "name": "What if I forget the database passphrase?", "acceptedAnswer": { "@type": "Answer", "text": "On Desktop and Self Hosted, the records cannot be recovered without it. KeyDog offers to print a recovery sheet when you create a database. On KeyDog MAX there is no passphrase for you to keep." } },
+    { "@type": "Question", "name": "Can I take my data out of KeyDog?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, as a documented client file for each customer and as CSV." } },
+    { "@type": "Question", "name": "Does KeyDog run on Mac?", "acceptedAnswer": { "@type": "Answer", "text": "No. The program is Windows only. The client portal and phone page run in a browser." } }
   ]
 }
 </script>
@@ -28,6 +28,7 @@
     ['Customers, sites, doors and keys',            'Y', 'Y', 'Y'],
     ['Issuance, receipts and custody history',      'Y', 'Y', 'Y'],
     ['Rekeying, ordering and key agreements',       'Y', 'Y', 'Y'],
+    ['Core exchange by mail',                       'Y', 'Y', 'Y'],
     ['Work orders, inventory and invoices',         'Y', 'Y', 'Y'],
     ['Optional user accounts and roles',            'Y', 'Y', 'Y'],
     ['Append-only audit log',                       'Y', 'Y', 'Y'],
@@ -38,14 +39,14 @@
     ['Roles and audit log enforced on the server',  'N', 'Y', 'Y'],
     ['Automatic backups with an offsite copy',      'N', 'Y', 'Y'],
     ['Phone page for look-ups and issuing',         'N', 'Y', 'Y'],
+    ['Two-factor sign-in',                          'N', 'Y', 'Y'],
+    ['Staff key requests online',                   'N', 'Y', 'Y'],
+    ['Offline queue for the field',                 'N', 'Y', 'Y'],
+    ['Client portal',                               'N', 'If clients can reach your server', 'Y'],
     ['Works across locations',                      'N', 'Over your VPN', 'Y'],
     ['Server run, updated and backed up for you',   'N', 'N', 'Y'],
     ['A separate database per company',             'N', 'N', 'Y'],
-    ['Two-factor sign-in',                          'N', 'N', 'Y'],
-    ['Staff request portal',                        'N', 'N', 'Y'],
-    ['Offline queue for field laptops',             'N', 'N', 'Y'],
-    ['Client portal with access codes',             'N', 'N', 'Planned'],
-  ];
+      ];
   function cell(v) {
     if (v === 'Y') return '<td class="yes">&#10003;<span class="sr-only"> Included</span></td>';
     if (v === 'N') return '<td class="no">&ndash;<span class="sr-only"> Not included</span></td>';
@@ -59,7 +60,7 @@
   <div class="wrap">
     <p class="eyebrow">Editions</p>
     <h1>Editions and pricing</h1>
-    <p class="lede">The same program on one PC, on your own server (Self Hosted), or run by us (KeyDog MAX). Pricing is quoted per customer, with no limits on keys or doors.</p>
+    <p class="lede">Pricing is quoted per customer, with no limits on keys or doors.</p>
   </div>
 </header>
 
@@ -86,7 +87,7 @@
             <th scope="col" class="ed">
               <span class="ed-name">KeyDog MAX</span>
               <span class="status">Available</span>
-              <span class="ed-desc">We run the server for you. Your computers connect from any location with a company code.</span>
+              <span class="ed-desc">We run the server. Your computers connect from any location.</span>
               <a href="/sales" class="btn">Request pricing</a>
             </th>
           </tr>
@@ -108,12 +109,12 @@
       <h2>Common questions</h2>
     </div>
     <dl class="deflist">
-      <div><dt>How much does KeyDog cost?</dt><dd>Pricing is quoted per customer and edition. <a href="/sales">Tell us how you work</a> and we will send a quote.</dd></div>
-      <div><dt>Can I try it first?</dt><dd>Talk to us about your setup and what an evaluation could look like. <a href="/sales">Get in touch</a>.</dd></div>
-      <div><dt>Where is my data stored?</dt><dd>On Desktop, in one encrypted file on your computer. With Self Hosted, on the server you run. With KeyDog MAX, on our servers, in a database kept separate for your company. Backups go to any folder you choose, including a network or cloud-synced folder for an offsite copy.</dd></div>
-      <div><dt>What if I forget the passphrase?</dt><dd>There is no back door: the passphrase is the only key. KeyDog offers to print a recovery sheet when you create a database and reminds you once a year to check it is stored safely.</dd></div>
-      <div><dt>Can I take my data out?</dt><dd>Yes. Each customer exports as a documented client file, every list exports to CSV, and a client data package can be produced when service ends.</dd></div>
-      <div><dt>Does it run on Mac?</dt><dd>No. KeyDog is Windows software.</dd></div>
+      <div><dt>How much does KeyDog cost?</dt><dd>Pricing is quoted per customer and edition. <a href="/sales">Request a quote</a>.</dd></div>
+      <div><dt>Can I try it first?</dt><dd><a href="/sales">Ask us about an evaluation</a>.</dd></div>
+      <div><dt>Where is my data stored?</dt><dd>On Desktop, in one encrypted file on your computer. With Self Hosted, on the server you run. With KeyDog MAX, on our servers, in a database kept separate for your company.</dd></div>
+      <div><dt>What if I forget the passphrase?</dt><dd>On Desktop and Self Hosted, the records cannot be recovered without it. KeyDog offers to print a recovery sheet when you create a database. On KeyDog MAX there is no passphrase for you to keep.</dd></div>
+      <div><dt>Can I take my data out?</dt><dd>Yes, as a documented client file for each customer and as CSV.</dd></div>
+      <div><dt>Does it run on Mac?</dt><dd>No. The program is Windows only. The client portal and phone page run in a browser.</dd></div>
       <div><dt>Is there a limit on keys or doors?</dt><dd>No. KeyDog is tested with systems of 50,000 keys.</dd></div>
     </dl>
   </div>

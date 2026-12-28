@@ -11,7 +11,7 @@
   <div class="wrap">
     <p class="eyebrow">Blog</p>
     <h1><%= activeCategory || 'KeyDog blog' %></h1>
-    <p class="lede">Master key systems, pinning, recovery and key control, written by the people building KeyDog.</p>
+    <p class="lede">Master key systems, pinning, recovery and key control.</p>
     <ul class="cats" role="list" aria-label="Categories">
       <li><a href="/blog" <%- activeCategory ? '' : 'aria-current="page"' %>>All posts</a></li>
       <% categories.forEach(function (c) { var slug = c.toLowerCase().replace(/\s+/g, '-'); %>
