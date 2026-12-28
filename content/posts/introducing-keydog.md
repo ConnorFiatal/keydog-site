@@ -21,6 +21,7 @@ We wanted one program that holds the design, the records and the custody trail.
 ## What KeyDog does
 
 - **Master key system design.** Choose a keyway, a top master and the levels, and KeyDog generates the keys and checks them against the keyway's rules.
+- **Spec library.** 97 verified keyway specs from 45 makers.
 - **Analysis.** Finds unwanted cross keys, incidental masters and ghost keys before anything is cut.
 - **Pinning.** A pin diagram and part numbers for each cylinder.
 - **Recovery.** Rebuilds a system from decoded keys and pulled-cylinder pinnings.
