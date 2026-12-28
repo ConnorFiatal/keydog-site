@@ -11,46 +11,16 @@
       "@id": "<%= baseUrl %>/#organization",
       "name": "KeyDog",
       "url": "<%= baseUrl %>",
-      "description": "Campus key, door, and access credential management for higher education and institutional facilities teams.",
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "contactType": "customer support",
-        "email": "support@keydog.io"
-      }
+      "description": "Master key system design, pinning, key records and key control software for locksmiths and facilities teams.",
+      "contactPoint": { "@type": "ContactPoint", "contactType": "customer support", "email": "support@keydog.io" }
     },
     {
       "@type": "SoftwareApplication",
       "name": "KeyDog",
       "applicationCategory": "BusinessApplication",
-      "operatingSystem": "Web",
+      "operatingSystem": "Windows",
       "url": "<%= baseUrl %>",
-      "description": "Physical key tracking, door management, and access credential control for campus facilities teams.",
-      "offers": [
-        {
-          "@type": "Offer",
-          "name": "Starter",
-          "price": "49",
-          "priceCurrency": "USD",
-          "priceSpecification": {
-            "@type": "UnitPriceSpecification",
-            "price": "49",
-            "priceCurrency": "USD",
-            "billingDuration": "P1M"
-          }
-        },
-        {
-          "@type": "Offer",
-          "name": "Campus",
-          "price": "199",
-          "priceCurrency": "USD",
-          "priceSpecification": {
-            "@type": "UnitPriceSpecification",
-            "price": "199",
-            "priceCurrency": "USD",
-            "billingDuration": "P1M"
-          }
-        }
-      ]
+      "description": "Windows software for designing master key systems, generating pinning sheets, recovering inherited systems, and tracking every key, door and holder."
     }
   ]
 }
@@ -60,633 +30,172 @@
 
 <%- include('partials/nav') %>
 
-<!-- ── Hero ──────────────────────────────────────────────────────── -->
+<main>
+
 <section class="hero">
-<div class="hero-content">
-  <div class="hero-inner">
-    <div class="hero-badge">For facilities, education &amp; institutional campuses</div>
-    <h1 class="hero-headline">
-      Every key.<br>
-      Every door.<br>
-      <em>Under control.</em>
-    </h1>
-    <p class="hero-sub">
-      Manage physical keys, fob profiles, door records, and audit trails across every building,
-      site, and campus — from one organised platform.
-    </p>
-    <div class="hero-cta">
-      <a href="/sales" class="btn btn-gold btn-lg">Contact sales</a>
-      <a href="https://demo.keydog.io" target="_blank" rel="noopener" class="btn btn-outline-light btn-lg">Try live demo</a>
+  <div class="wrap">
+    <p class="eyebrow">For locksmiths and facilities teams</p>
+    <h1>Master key design, pinning and key records in one Windows program.</h1>
+    <p class="lede">Design a system, work out the pinning, and keep a record of every key, door and key holder in one encrypted database.</p>
+    <div class="actions">
+      <a href="/sales" class="btn">Request pricing</a>
+      <a href="/features" class="btn btn--line">See features</a>
     </div>
-    <p class="hero-note">14-day free trial &nbsp;·&nbsp; Account setup within 24 hours</p>
-  </div>
 
-  <div class="hero-visual" aria-hidden="true">
-    <div class="mock-browser">
-      <div class="mock-browser-bar">
-        <span class="mock-dot"></span><span class="mock-dot"></span><span class="mock-dot"></span>
-        <span class="mock-url">app.keydog.io</span>
-      </div>
-      <div class="am-inner am-inner-hero">
-        <div class="am-sidebar">
-          <div class="am-sidebar-logo">Key<span>Dog</span></div>
-          <div class="am-nav">
-            <div class="am-nav-item am-active">
-              <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
-              Dashboard
-            </div>
-            <div class="am-nav-item">
-              <svg viewBox="0 0 24 24"><path d="m21 2-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0 3 3L22 7l-3-3m-3.5 3.5L19 4"/></svg>
-              Physical Keys
-            </div>
-            <div class="am-nav-item">
-              <svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-              Doors
-            </div>
-            <div class="am-nav-item">
-              <svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>
-              FOB Profiles
-            </div>
-            <div class="am-nav-item">
-              <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
-              Staff
-            </div>
-            <div class="am-nav-item">
-              <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-              Audit Log
-            </div>
-          </div>
-        </div>
-        <div class="am-body">
-          <div class="am-topbar">
-            <div class="am-page-title">Dashboard</div>
-          </div>
-          <div class="am-content">
-            <div class="am-stats am-stats-2x2">
-              <div class="am-stat-card">
-                <div class="am-stat-icon am-icon-blue"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg></div>
-                <div><div class="am-stat-num">47</div><div class="am-stat-lbl">Active Staff</div></div>
-              </div>
-              <div class="am-stat-card">
-                <div class="am-stat-icon am-icon-slate"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div>
-                <div><div class="am-stat-num">124</div><div class="am-stat-lbl">Doors</div></div>
-              </div>
-              <div class="am-stat-card">
-                <div class="am-stat-icon am-icon-cyan"><svg viewBox="0 0 24 24"><path d="m21 2-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0 3 3L22 7l-3-3m-3.5 3.5L19 4"/></svg></div>
-                <div><div class="am-stat-num">312</div><div class="am-stat-lbl">Keys</div></div>
-              </div>
-              <div class="am-stat-card">
-                <div class="am-stat-icon am-icon-orange"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></div>
-                <div><div class="am-stat-num">9</div><div class="am-stat-lbl">FOB Profiles</div></div>
-              </div>
-            </div>
-            <div class="am-card" style="flex:1;overflow:hidden">
-              <div class="am-card-hd">Recent Audit Activity</div>
-              <table class="am-tbl">
-                <thead><tr><th>When</th><th>Action</th><th>Resource</th><th>By</th></tr></thead>
-                <tbody>
-                  <tr><td class="am-muted">Today 09:42</td><td><span class="am-tag am-tag-blue">ISSUE</span></td><td class="am-link">Key K-0087</td><td class="am-muted">j.morrison</td></tr>
-                  <tr><td class="am-muted">Today 09:18</td><td><span class="am-tag am-tag-green">GRANT</span></td><td class="am-link">Safe · Main Office</td><td class="am-muted">j.morrison</td></tr>
-                  <tr><td class="am-muted">Today 08:55</td><td><span class="am-tag am-tag-red">REVOKE</span></td><td class="am-link">FOB · Faculty</td><td class="am-muted">admin</td></tr>
-                  <tr><td class="am-muted">Yest. 16:30</td><td><span class="am-tag am-tag-blue">ISSUE</span></td><td class="am-link">Key K-0042</td><td class="am-muted">j.morrison</td></tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
+    <figure class="fig">
+      <img src="/img/app/main.png" alt="The KeyDog home screen with tiles for issuance, rekeying, master key systems, pinning, recovery and more" width="910" height="520">
+      <figcaption><b>Fig. 1</b> The home screen. Sample data.</figcaption>
+    </figure>
+    <dl class="facts">
+      <div><dt>Platform</dt><dd>Windows</dd></div>
+      <div><dt>Database</dt><dd>Encrypted, on your PC, your server or ours</dd></div>
+      <div><dt>Keyway specs</dt><dd>96 from 45 makers</dd></div>
+      <div><dt>Tested with</dt><dd>50,000 keys</dd></div>
+    </dl>
   </div>
-</div><!-- /.hero-content -->
 </section>
 
-<!-- ── Trust bar ─────────────────────────────────────────────────── -->
-<div class="trust-bar">
-  <div class="trust-inner">
-    <span class="trust-label">Trusted across</span>
-    <div class="trust-sectors">
-      <div class="trust-sector">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
-        Higher Education
-      </div>
-      <div class="trust-sector-divider"></div>
-      <div class="trust-sector">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
-        Healthcare
-      </div>
-      <div class="trust-sector-divider"></div>
-      <div class="trust-sector">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 3H8a2 2 0 0 0-2 2v2h12V5a2 2 0 0 0-2-2z"/></svg>
-        Government
-      </div>
-      <div class="trust-sector-divider"></div>
-      <div class="trust-sector">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-        Institutional Facilities
-      </div>
+<section class="section section--flush">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">What it does</p>
+      <h2>One program from design to key control</h2>
+      <p class="muted">Most shops use a key generator, a spreadsheet and a paper binder. KeyDog keeps the design, the pinning, the records and the custody trail together.</p>
     </div>
-    <div class="trust-stats">
-      <div class="trust-stat"><strong>10,000+</strong> keys tracked</div>
-      <div class="trust-divider"></div>
-      <div class="trust-stat"><strong>500+</strong> door records</div>
-      <div class="trust-divider"></div>
-      <div class="trust-stat"><strong>100%</strong> audit coverage</div>
-    </div>
+    <ul class="rows" role="list">
+      <li><a href="/features#design"><h3>Master key system design</h3><p>Hierarchies, progression and capacity, generated and checked against the keyway's rules.</p><span class="go" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="/features#pinning"><h3>Analysis and pinning</h3><p>Cross-key analysis, pin diagrams, pinning sheets and kit lists.</p><span class="go" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="/features#recovery"><h3>Recovery</h3><p>Rebuild an inherited system from decoded keys and pulled cylinders.</p><span class="go" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="/features#custody"><h3>Issuance and custody</h3><p>Who holds which key, with receipts, due dates and a full history.</p><span class="go" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="/features#records"><h3>Records and doors</h3><p>Customers, sites, doors, cylinders, a keying matrix and floor plans.</p><span class="go" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="/features#security"><h3>Security and audit</h3><p>Encrypted data, roles that hide bittings, and an append-only audit log.</p><span class="go" aria-hidden="true">&rarr;</span></a></li>
+    </ul>
   </div>
-</div>
+</section>
 
-<!-- ── Features teaser ────────────────────────────────────────── -->
-<section class="features-teaser" id="features">
-  <div class="section-inner">
-    <div class="section-label">Everything you need</div>
-    <h2 class="section-title">One platform, every access credential</h2>
-    <p class="section-sub">Stop juggling spreadsheets, binders, and paper sign-outs. KeyDog covers the full lifecycle — from key issuance to door audits.</p>
-
-    <div class="feat-teaser-grid">
-      <a href="/features#keys" class="feat-teaser-item">
-        <div class="feature-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"/></svg>
-        </div>
-        <h3>Physical Key Tracking</h3>
-      </a>
-      <a href="/features#doors" class="feat-teaser-item">
-        <div class="feature-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-        </div>
-        <h3>Door Management</h3>
-      </a>
-      <a href="/features#fobs" class="feat-teaser-item">
-        <div class="feature-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M16 10a2 2 0 1 1-4 0 2 2 0 0 1 4 0z"/><path d="M6 10h.01M6 14h12"/></svg>
-        </div>
-        <h3>Fob Profiles</h3>
-      </a>
-      <a href="/features#audit" class="feat-teaser-item">
-        <div class="feature-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-        </div>
-        <h3>Audit Trail</h3>
-      </a>
-      <a href="/features#staff" class="feat-teaser-item">
-        <div class="feature-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-        </div>
-        <h3>Staff &amp; Safe Management</h3>
-      </a>
-      <a href="/features#agreements" class="feat-teaser-item">
-        <div class="feature-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
-        </div>
-        <h3>Key Agreements &amp; Reports</h3>
-      </a>
+<section class="section section--paper">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">Master key systems</p>
+      <h2>Design it once, with the rules enforced</h2>
+      <p>Pick a keyway, set a top master and the hierarchy, and KeyDog generates every key under it. Depth limits, MACS and progression rules are checked as you type. The capacity calculator warns you when a level is short of room.</p>
+      <ul class="ticks" role="list">
+        <li>Total position progression or rotating constant, any number of levels</li>
+        <li>Editable key bitting array, constant cuts and reserved blocks</li>
+        <li>A committed system can grow but is never regenerated</li>
+      </ul>
+      <div class="actions"><a href="/features#design" class="btn btn--line">How design works</a></div>
     </div>
+    <figure class="fig">
+      <img src="/img/app/systems-draft.png" alt="The KeyDog system designer showing a Schlage SC1 six-pin draft with levels, key bitting array and capacity check" width="926" height="400" loading="lazy">
+      <figcaption><b>Fig. 2</b> The system designer: levels, key bitting array and capacity check. Sample data.</figcaption>
+    </figure>
+  </div>
+</section>
 
-    <div class="feat-teaser-cta">
-      <a href="/features" class="btn btn-navy">Explore all features &rarr;</a>
+<section class="section">
+  <div class="wrap split split--flip">
+    <div>
+      <p class="eyebrow">Pinning</p>
+      <h2>From the hierarchy to the bench</h2>
+      <p>Pinning is worked out from the keys each lock has to accept. Bottom, master and top pins come out per chamber with the pin kit's part numbers, so the pinning sheet matches the system on screen.</p>
+      <ul class="ticks" role="list">
+        <li>Pin diagrams for every cylinder</li>
+        <li>Unwanted cross keys, incidental masters and ghost keys found before cutting</li>
+        <li>Kit lists and pin change lists for rekeys</li>
+      </ul>
+      <div class="actions"><a href="/features#pinning" class="btn btn--line">How pinning works</a></div>
+    </div>
+    <figure class="fig">
+      <img src="/img/app/pinning.png" alt="Pin diagram for one cylinder from the KeyDog pinning screen, one column per chamber" width="620" height="307" loading="lazy">
+      <figcaption><b>Fig. 3</b> The pin diagram for one cylinder. Sample data.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section section--paper">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Why switch</p>
+      <h2>Where binders and spreadsheets fall short</h2>
+    </div>
+    <div class="table-scroll">
+      <table class="table">
+        <thead>
+          <tr><th scope="col">Task</th><th scope="col">Binder or spreadsheet</th><th scope="col">KeyDog</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Bitting records</th><td>In a notebook, a spreadsheet or one person's head</td><td>One encrypted record with a permanent history</td></tr>
+          <tr><th scope="row">Cross keys</th><td>Found after the keys are cut</td><td>Flagged by analysis before cutting</td></tr>
+          <tr><th scope="row">Inherited systems</th><td>Arrive with no records</td><td>Rebuilt from decoded keys and pulled cylinders</td></tr>
+          <tr><th scope="row">Lost master key</th><td>Nobody can say which doors it opens</td><td>Every door it opens, with a rekey plan</td></tr>
+          <tr><th scope="row">Pinning sheets</th><td>Worked out by hand, one door at a time</td><td>Generated from the same record, with kit lists</td></tr>
+        </tbody>
+      </table>
     </div>
   </div>
 </section>
 
-<!-- ── Demo screenshot ───────────────────────────────────────────── -->
-<section class="demo-section" id="demo">
-  <div class="section-inner">
-    <div class="demo-layout">
-      <div class="demo-copy">
-        <div class="section-label">Dashboard</div>
-        <h2 class="section-title">Everything at a glance</h2>
-        <p>The KeyDog dashboard gives facilities managers a real-time view of active keys, outstanding checkouts, door status, and recent audit activity — all without digging through spreadsheets.</p>
-        <ul class="demo-list">
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-            Live stats for keys, doors, staff, and safes
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-            Overdue key alerts with automatic email reminders
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-            Recent audit log with user and timestamp
-          </li>
-        </ul>
-        <div class="demo-cta-row">
-          <a href="https://demo.keydog.io" target="_blank" rel="noopener" class="btn btn-navy">Try live demo</a>
-          <a href="/sales" class="btn btn-outline-navy">Contact sales</a>
-        </div>
-      </div>
-      <div class="demo-image-wrap">
-        <div class="app-mock">
-          <div class="app-mock-bar">
-            <span class="am-dot am-dot-r"></span><span class="am-dot am-dot-y"></span><span class="am-dot am-dot-g"></span>
-            <span class="app-mock-bar-url">app.keydog.io / dashboard</span>
-          </div>
-          <div class="am-inner">
-            <div class="am-sidebar">
-              <div class="am-sidebar-logo">Key<span>Dog</span></div>
-              <div class="am-nav">
-                <div class="am-nav-item am-active"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Dashboard</div>
-                <div class="am-nav-item"><svg viewBox="0 0 24 24"><path d="m21 2-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0 3 3L22 7l-3-3m-3.5 3.5L19 4"/></svg>Physical Keys</div>
-                <div class="am-nav-item"><svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>Doors</div>
-                <div class="am-nav-item"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>FOB Profiles</div>
-                <div class="am-nav-item"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>Staff</div>
-                <div class="am-nav-item"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Audit Log</div>
-                <div class="am-nav-item"><svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>Reports</div>
-              </div>
-            </div>
-            <div class="am-body">
-              <div class="am-topbar">
-                <div class="am-page-title">Dashboard</div>
-              </div>
-              <div class="am-content">
-                <div class="am-stats am-stats-3">
-                  <div class="am-stat-card"><div class="am-stat-icon am-icon-blue"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg></div><div><div class="am-stat-num">47</div><div class="am-stat-lbl">Active Staff</div></div></div>
-                  <div class="am-stat-card"><div class="am-stat-icon am-icon-slate"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div><div><div class="am-stat-num">124</div><div class="am-stat-lbl">Doors</div></div></div>
-                  <div class="am-stat-card"><div class="am-stat-icon am-icon-purple"><svg viewBox="0 0 24 24"><line x1="6" y1="3" x2="6" y2="15"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 0 1-9 9"/></svg></div><div><div class="am-stat-num">4</div><div class="am-stat-lbl">Key Systems</div></div></div>
-                  <div class="am-stat-card"><div class="am-stat-icon am-icon-cyan"><svg viewBox="0 0 24 24"><path d="m21 2-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0 3 3L22 7l-3-3m-3.5 3.5L19 4"/></svg></div><div><div class="am-stat-num">312</div><div class="am-stat-lbl">Keys</div></div></div>
-                  <div class="am-stat-card"><div class="am-stat-icon am-icon-orange"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></div><div><div class="am-stat-num">9</div><div class="am-stat-lbl">FOB Profiles</div></div></div>
-                  <div class="am-stat-card"><div class="am-stat-icon am-icon-teal"><svg viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M12 15h8M16 11v8"/></svg></div><div><div class="am-stat-num">58</div><div class="am-stat-lbl">Keyrings</div></div></div>
-                </div>
-                <div class="am-card" style="flex:1;overflow:hidden">
-                  <div class="am-card-hd">Recent Audit Activity <span class="am-btn-sm">View All</span></div>
-                  <table class="am-tbl">
-                    <thead><tr><th>When</th><th>Action</th><th>Resource</th><th>Staff / Detail</th><th>By</th></tr></thead>
-                    <tbody>
-                      <tr><td class="am-muted">May 14, 09:42</td><td><span class="am-tag am-tag-blue">ISSUE</span></td><td><span class="am-tag am-tag-outline">Physical Key</span> K-0087</td><td class="am-link">Chen, Lisa</td><td class="am-muted">j.morrison</td></tr>
-                      <tr><td class="am-muted">May 14, 09:18</td><td><span class="am-tag am-tag-green">GRANT</span></td><td><span class="am-tag am-tag-outline">Safe</span> Main Office</td><td class="am-link">Williams, Sarah</td><td class="am-muted">j.morrison</td></tr>
-                      <tr><td class="am-muted">May 14, 08:55</td><td><span class="am-tag am-tag-red">REVOKE</span></td><td><span class="am-tag am-tag-outline">FOB Profile</span> Faculty</td><td class="am-link">Thompson, Kevin</td><td class="am-muted">admin</td></tr>
-                      <tr><td class="am-muted">May 13, 16:30</td><td><span class="am-tag am-tag-blue">ISSUE</span></td><td><span class="am-tag am-tag-outline">Physical Key</span> K-0042</td><td class="am-link">Patel, Ravi</td><td class="am-muted">j.morrison</td></tr>
-                    </tbody>
-                  </table>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
+<section class="section" id="how-it-works">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Getting started</p>
+      <h2>From install to first system</h2>
+    </div>
+    <ol class="steps">
+      <li>
+        <h3>Talk to us</h3>
+        <p>Tell us how you work and which edition fits: Desktop, Self Hosted or KeyDog MAX. We answer questions and send the installer.</p>
+      </li>
+      <li>
+        <h3>Bring your records in</h3>
+        <p>Create an encrypted database and import doors and keys from CSV or Excel. If records are missing, rebuild the system from decoded keys and pulled cylinders.</p>
+      </li>
+      <li>
+        <h3>Design, key and issue</h3>
+        <p>Generate systems, print pinning sheets and cutting lists, and issue keys with receipts. The audit log keeps the history.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Editions</p>
+      <h2>Start on one PC and add computers later</h2>
+      <p class="muted">Every edition is the same program. Pricing is quoted per customer.</p>
+    </div>
+    <div class="table-scroll">
+      <table class="table">
+        <thead>
+          <tr><th scope="col">Edition</th><th scope="col">How it runs</th><th scope="col">Status</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Desktop</th><td>One computer. The database is a single encrypted file.</td><td><span class="status">Available</span></td></tr>
+          <tr><th scope="row">Self Hosted</th><td>Several computers share one database on a server you run, with roles enforced on the server.</td><td><span class="status">Available</span></td></tr>
+          <tr><th scope="row">KeyDog MAX</th><td>We run the server for you. Your computers connect from any location with a company code.</td><td><span class="status">Available</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="actions"><a href="/pricing" class="btn btn--line">Compare editions</a></div>
+  </div>
+</section>
+
+<section class="section section--paper">
+  <div class="wrap closing">
+    <h2>Tell us how you work and we will send a quote.</h2>
+    <div class="actions">
+      <a href="/sales" class="btn">Request pricing</a>
+      <a href="/support" class="btn btn--line">Ask a question</a>
     </div>
   </div>
 </section>
 
-<!-- ── Second feature spotlight ──────────────────────────────────── -->
-<section class="demo-section demo-section-alt">
-  <div class="section-inner">
-    <div class="demo-layout demo-layout-reverse">
-      <div class="demo-image-wrap">
-        <div class="app-mock">
-          <div class="app-mock-bar">
-            <span class="am-dot am-dot-r"></span><span class="am-dot am-dot-y"></span><span class="am-dot am-dot-g"></span>
-            <span class="app-mock-bar-url">app.keydog.io / floor-plans</span>
-          </div>
-          <div class="am-inner">
-            <div class="am-sidebar">
-              <div class="am-sidebar-logo">Key<span>Dog</span></div>
-              <div class="am-nav">
-                <div class="am-nav-item"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Dashboard</div>
-                <div class="am-nav-item"><svg viewBox="0 0 24 24"><path d="m21 2-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0 3 3L22 7l-3-3m-3.5 3.5L19 4"/></svg>Physical Keys</div>
-                <div class="am-nav-item"><svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>Doors</div>
-                <div class="am-nav-item am-active"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M3 9h18M9 21V9"/></svg>Floor Plans</div>
-                <div class="am-nav-item"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>Staff</div>
-                <div class="am-nav-item"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Audit Log</div>
-              </div>
-            </div>
-            <div class="am-body">
-              <div class="am-topbar">
-                <div><div class="am-page-title">Floor Plans</div><div class="am-page-sub">6 plans across 4 buildings</div></div>
-                <span class="am-btn-sm">+ Upload Plan</span>
-              </div>
-              <div class="am-content">
-                <div class="am-card" style="flex:1;overflow:hidden">
-                  <div class="am-fp-list">
-                    <div class="am-fp-row">
-                      <div><div class="am-fp-name">Administration Building</div><div class="am-fp-meta">12 doors pinned · Last updated May 2</div></div>
-                      <span class="am-count-badge">12 doors</span>
-                    </div>
-                    <div class="am-fp-row">
-                      <div><div class="am-fp-name">Science Hall — Level 1</div><div class="am-fp-meta">8 doors pinned · Last updated Apr 28</div></div>
-                      <span class="am-count-badge">8 doors</span>
-                    </div>
-                    <div class="am-fp-row">
-                      <div><div class="am-fp-name">Science Hall — Level 2</div><div class="am-fp-meta">7 doors pinned · Last updated Apr 15</div></div>
-                      <span class="am-count-badge">7 doors</span>
-                    </div>
-                    <div class="am-fp-row">
-                      <div><div class="am-fp-name">Library — Main Floor</div><div class="am-fp-meta">6 doors pinned · Last updated May 8</div></div>
-                      <span class="am-count-badge">6 doors</span>
-                    </div>
-                    <div class="am-fp-row">
-                      <div><div class="am-fp-name">Physical Plant</div><div class="am-fp-meta">4 doors pinned · Last updated Jan 12</div></div>
-                      <span class="am-count-badge">4 doors</span>
-                    </div>
-                    <div class="am-fp-row">
-                      <div><div class="am-fp-name">Student Center</div><div class="am-fp-meta">9 doors pinned · Last updated Feb 25</div></div>
-                      <span class="am-count-badge">9 doors</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="demo-copy">
-        <div class="section-label">Floor Plans</div>
-        <h2 class="section-title">Map keys to spaces visually</h2>
-        <p>Upload floor plans and link every key and door to a location. Your team can find the right key without knowing building codes or reference numbers.</p>
-        <ul class="demo-list">
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-            Upload building PDFs or images
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-            Pin keys and doors to floor plan locations
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-            Click any pin for full key or door details
-          </li>
-        </ul>
-        <div class="demo-cta-row">
-          <a href="https://demo.keydog.io" target="_blank" rel="noopener" class="btn btn-navy">Try live demo</a>
-          <a href="/sales" class="btn btn-outline-navy">Contact sales</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ── How it works ──────────────────────────────────────────────── -->
-<section class="hiw" id="how-it-works">
-  <div class="section-inner">
-    <div class="section-label">Simple by design</div>
-    <h2 class="section-title">Up and running in 24 hours</h2>
-
-    <div class="hiw-steps">
-      <div class="hiw-step">
-        <div class="hiw-num">01</div>
-        <h3>Contact our team</h3>
-        <p>Tell us about your campus and which plan fits. We handle setup end-to-end and send your login details by email — account ready within 24 hours.</p>
-      </div>
-      <div class="hiw-connector" aria-hidden="true"></div>
-      <div class="hiw-step">
-        <div class="hiw-num">02</div>
-        <h3>Import your data</h3>
-        <p>Upload a CSV of existing keys, staff, or doors. KeyDog's import wizard maps columns automatically.</p>
-      </div>
-      <div class="hiw-connector" aria-hidden="true"></div>
-      <div class="hiw-step">
-        <div class="hiw-num">03</div>
-        <h3>Start managing</h3>
-        <p>Check out keys, log transactions, generate reports, and never lose track of who has what again.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ── Replace your spreadsheets ─────────────────────────────────── -->
-<section class="replace-section">
-  <div class="section-inner">
-    <div class="section-label">The problem</div>
-    <h2 class="section-title replace-title">Spreadsheets weren't built for this</h2>
-    <p class="section-sub replace-sub">Every facilities team starts with a spreadsheet. Here's where it breaks down.</p>
-
-    <div class="replace-grid">
-      <div class="replace-col replace-col-before">
-        <div class="replace-col-header">
-          <span class="replace-badge replace-badge-bad">Before KeyDog</span>
-        </div>
-        <ul class="replace-list replace-list-bad">
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-            "Who has key K-042?" — nobody knows without calling around
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-            Two people edit the spreadsheet at once and overwrite each other
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-            Staff leave with keys still checked out — no one notices for months
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-            Audits require a full day of cross-referencing binders and email threads
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-            No paper trail means no accountability when something goes missing
-          </li>
-        </ul>
-      </div>
-
-      <div class="replace-divider-col" aria-hidden="true">
-        <div class="replace-divider-line"></div>
-        <div class="replace-divider-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
-        </div>
-        <div class="replace-divider-line"></div>
-      </div>
-
-      <div class="replace-col replace-col-after">
-        <div class="replace-col-header">
-          <span class="replace-badge replace-badge-good">With KeyDog</span>
-        </div>
-        <ul class="replace-list replace-list-good">
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-            Real-time key register — search by name, stamp, or building in seconds
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-            Single authoritative record — no version conflicts, no overwritten data
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-            Automated overdue alerts sent by email on a schedule you set
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-            Export your full audit log to CSV in under a minute
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-            Every action timestamped and attributed — no edits, no deletions
-          </li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ── Testimonials ───────────────────────────────────────────────── -->
-<section class="testimonials">
-  <div class="section-inner">
-    <div class="section-label">Customer stories</div>
-    <h2 class="section-title">Teams that ditched the spreadsheets</h2>
-
-    <div class="testimonial-grid">
-
-      <div class="testimonial-card">
-        <div class="testimonial-metrics">
-          <div class="testimonial-metric">
-            <span class="metric-num">312</span>
-            <span class="metric-lbl">keys tracked</span>
-          </div>
-          <div class="testimonial-metric-divider"></div>
-          <div class="testimonial-metric">
-            <span class="metric-num">0</span>
-            <span class="metric-lbl">unaccounted since go-live</span>
-          </div>
-        </div>
-        <blockquote class="testimonial-quote">"We were running on a shared Excel file that three people could edit at once. KeyDog gave us a single source of truth — I can see exactly who has what from any device."</blockquote>
-        <div class="testimonial-author">
-          <div class="author-avatar">JM</div>
-          <div class="author-info">
-            <strong>Jennifer Morrison</strong>
-            <span>Director of Facilities, Riverside Community College</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="testimonial-card">
-        <div class="testimonial-metrics">
-          <div class="testimonial-metric">
-            <span class="metric-num">5</span>
-            <span class="metric-lbl">buildings managed</span>
-          </div>
-          <div class="testimonial-metric-divider"></div>
-          <div class="testimonial-metric">
-            <span class="metric-num">24h</span>
-            <span class="metric-lbl">to go live</span>
-          </div>
-        </div>
-        <blockquote class="testimonial-quote">"During our accreditation review I exported three years of key transactions in two minutes. That used to be a full day of digging through binders and email threads."</blockquote>
-        <div class="testimonial-author">
-          <div class="author-avatar">RP</div>
-          <div class="author-info">
-            <strong>Robert Park</strong>
-            <span>Facilities Manager, Northgate University</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="testimonial-card">
-        <div class="testimonial-metrics">
-          <div class="testimonial-metric">
-            <span class="metric-num">47</span>
-            <span class="metric-lbl">staff onboarded</span>
-          </div>
-          <div class="testimonial-metric-divider"></div>
-          <div class="testimonial-metric">
-            <span class="metric-num">5 min</span>
-            <span class="metric-lbl">offboarding checklist</span>
-          </div>
-        </div>
-        <blockquote class="testimonial-quote">"When someone leaves I run their staff record and see every key and fob in their name instantly. Offboarding used to take a week of cross-referencing. Now it's five minutes."</blockquote>
-        <div class="testimonial-author">
-          <div class="author-avatar">SW</div>
-          <div class="author-info">
-            <strong>Sarah Willis</strong>
-            <span>Security Coordinator, Lakewood Medical Center</span>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ── Pricing preview ───────────────────────────────────────────── -->
-<section class="pricing-preview">
-  <div class="section-inner">
-    <div class="section-label">Transparent pricing</div>
-    <h2 class="section-title">Simple pricing for every scale</h2>
-
-    <div class="pricing-cards">
-
-      <div class="pricing-card">
-        <div class="plan-name">Starter</div>
-        <div class="plan-price"><span class="price-amount">$49</span><span class="price-period">/mo</span></div>
-        <p class="plan-desc">Up to 15 buildings. Core key and door tracking.</p>
-        <ul class="plan-features">
-          <li>Up to 15 campus buildings</li>
-          <li>Unlimited admin users</li>
-          <li>Unlimited keys &amp; users</li>
-          <li>Key &amp; door tracking</li>
-          <li>3-year audit log</li>
-          <li>Custom subdomain</li>
-          <li>Email notifications</li>
-        </ul>
-        <a href="/sales" class="btn btn-navy btn-full">Contact sales</a>
-      </div>
-
-      <div class="pricing-card pricing-card-featured">
-        <div class="plan-badge">Most popular</div>
-        <div class="plan-name">Campus</div>
-        <div class="plan-price"><span class="price-amount">$199</span><span class="price-period">/mo</span></div>
-        <p class="plan-desc">Up to 50 buildings, every feature included.</p>
-        <ul class="plan-features">
-          <li>Up to 50 campus buildings</li>
-          <li>Unlimited admin users</li>
-          <li>Unlimited keys &amp; users</li>
-          <li>Everything in Starter</li>
-          <li>Floor plan management</li>
-          <li>Key agreement workflows</li>
-          <li>Ring checkout system</li>
-          <li>Requests &amp; approval workflows</li>
-          <li>10-year audit retention</li>
-          <li>Custom subdomain</li>
-        </ul>
-        <a href="/sales" class="btn btn-gold btn-full">Contact sales</a>
-      </div>
-
-      <div class="pricing-card">
-        <div class="plan-name">Enterprise</div>
-        <div class="plan-price"><span class="price-amount">Custom</span></div>
-        <p class="plan-desc">Campus plus SSO / SAML for centralised identity.</p>
-        <ul class="plan-features">
-          <li>Everything in Campus</li>
-          <li>SSO / SAML integration</li>
-          <li>Uptime SLA</li>
-          <li>Dedicated onboarding</li>
-        </ul>
-        <a href="/sales" class="btn btn-navy btn-full">Contact sales</a>
-      </div>
-
-    </div>
-
-    <p class="pricing-note">All plans include a 14-day free trial. Account setup within 24 hours of your request.</p>
-  </div>
-</section>
-
-<!-- ── Final CTA ─────────────────────────────────────────────────── -->
-<section class="cta-section">
-  <div class="section-inner cta-inner">
-    <h2>Stop losing track of who has what.</h2>
-    <p>Facilities teams across education, healthcare, and government use KeyDog to replace spreadsheets and binders with a single source of truth.</p>
-    <div class="cta-buttons">
-      <a href="https://demo.keydog.io" target="_blank" rel="noopener" class="btn btn-gold btn-lg">Try live demo</a>
-      <a href="/sales" class="btn btn-outline-light btn-lg">Contact sales</a>
-    </div>
-  </div>
-</section>
+</main>
 
 <%- include('partials/footer') %>
-
-<!-- Brevo Conversations {literal} -->
-<script>
-    (function(d, w, c) {
-        w.BrevoConversationsID = '6a0fbc5e06aa17e6b6039817';
-        w[c] = w[c] || function() {
-            (w[c].q = w[c].q || []).push(arguments);
-        };
-        var s = d.createElement('script');
-        s.async = true;
-        s.src = 'https://conversations-widget.brevo.com/brevo-conversations.js';
-        if (d.head) d.head.appendChild(s);
-    })(document, window, 'BrevoConversations');
-</script>
-<!-- /Brevo Conversations {/literal} -->
+<%- include('partials/chat') %>
 
 </body>
 </html>
