@@ -2,9 +2,9 @@
 title: "Worked example: three key lists, one record"
 description: "A worked example of combining a key tracker, a door list and paper sign-out sheets into one record. Illustrative, not a customer story."
 date: "2026-05-19"
-hero: "/img/blog/customer-story-school-district-consolidation.png"
+updated: "2026-12-27"
 author: "chad-reynolds"
-category: "Customer Story"
+category: "Worked Example"
 tags: ["worked example", "K-12", "school district", "consolidation"]
 ---
 
@@ -18,7 +18,7 @@ Decide what the single record must answer. For this district: which keys does ea
 
 ## Load the doors first
 
-Import the door spreadsheet. The preview stops on errors, so a bad row does not reach the record. A corrected file can be imported again.
+Import the door spreadsheet without its key column. The preview stops on errors, so a bad row does not reach the record. A corrected file can be imported again.
 
 ## Match the keys to the doors
 
@@ -26,7 +26,7 @@ This is the slow part, because someone has to check each cylinder against the ke
 
 ## Put the sign-outs in one place
 
-Enter each sheet as issues and returns, with the date on the sheet. Mark any line that cannot be read rather than guessing.
+Type the keys still out into one spreadsheet, with the dates on the sheets, and [import it](/blog/importing-keys-and-doors). Mark any line that cannot be read rather than guessing.
 
 ## Retire the old lists, but keep them
 

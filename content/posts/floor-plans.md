@@ -1,8 +1,8 @@
 ---
-title: "Floor Plans in KeyDog: From Image to Key Map"
+title: "Floor Plans in KeyDog"
 description: "KeyDog stores the floor plan with the records, places each door on it, and shows every key that opens a door when you click it."
 date: "2026-01-27"
-hero: "/img/blog/floor-plans-from-pdf-to-live-access-map.png"
+updated: "2026-12-27"
 author: "connor-fiatal"
 category: "Feature"
 tags: ["floor plans", "feature", "doors"]

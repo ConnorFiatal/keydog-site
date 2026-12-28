@@ -2,6 +2,7 @@
 title: "The Real Cost of a Single Lost Master Key"
 description: "What a lost master key costs on a campus, using an illustrative example with stated assumptions."
 date: "2025-12-02"
+updated: "2026-12-27"
 author: "chad-reynolds"
 category: "Industry"
 tags: ["key control", "rekey costs", "facilities", "risk management"]

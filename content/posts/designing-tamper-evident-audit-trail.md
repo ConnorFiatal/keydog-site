@@ -2,6 +2,7 @@
 title: "How We Designed KeyDog's Audit Log"
 description: "Why the KeyDog audit log is append-only, how the database refuses edits, how a hash chain makes changes visible, and what it cannot prove."
 date: "2025-12-16"
+updated: "2026-12-27"
 author: "diego-guisande"
 category: "Feature"
 tags: ["audit log", "compliance", "engineering", "sqlite"]

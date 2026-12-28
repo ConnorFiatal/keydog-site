@@ -2,7 +2,7 @@
 title: "Inheriting a Key System: A 30-Day Plan for a New Facilities Director"
 description: "A 30-day plan for a campus with no key documentation: what to list, what to fix first and what to tell the board."
 date: "2026-04-21"
-hero: "/img/blog/30-day-playbook-new-facilities-director.png"
+updated: "2026-12-27"
 author: "chad-reynolds"
 category: "Industry"
 tags: ["facilities director", "onboarding", "playbook", "leadership transition"]

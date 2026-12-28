@@ -152,7 +152,7 @@ app.get('/sitemap.xml', (_req, res) => {
     `  <url>\n    <loc>${BASE_URL}${p.path}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>${p.changefreq}</changefreq>\n    <priority>${p.priority}</priority>\n  </url>`
   ).join('\n');
   const postUrls = blog.all().map(p =>
-    `  <url>\n    <loc>${BASE_URL}/blog/${p.slug}</loc>\n    <lastmod>${blog.isoDate(p.date)}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.7</priority>\n  </url>`
+    `  <url>\n    <loc>${BASE_URL}/blog/${p.slug}</loc>\n    <lastmod>${blog.isoDate(p.updated || p.date)}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.7</priority>\n  </url>`
   ).join('\n');
   const authorUrls = blog.authors().map(a =>
     `  <url>\n    <loc>${BASE_URL}/blog/author/${a.slug}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.5</priority>\n  </url>`

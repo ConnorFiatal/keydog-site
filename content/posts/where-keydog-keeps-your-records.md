@@ -2,8 +2,9 @@
 title: "Inside the Design: Where KeyDog Keeps Your Records"
 description: "How KeyDog stores your records on one PC, on your own server with Self Hosted, and on ours with KeyDog MAX."
 date: "2026-03-24"
+updated: "2026-12-27"
 author: "diego-guisande"
-category: "Product"
+category: "Feature"
 tags: ["architecture", "data", "storage", "isolation"]
 ---
 

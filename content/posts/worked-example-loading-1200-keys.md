@@ -2,9 +2,9 @@
 title: "Worked example: loading 1,200 keys into one record"
 description: "A worked example of moving a paper-and-binder key system into a single record. The figures are illustrative."
 date: "2026-03-10"
-hero: "/img/blog/customer-story-boarding-school-onboarding.png"
+updated: "2026-12-27"
 author: "chad-reynolds"
-category: "Customer Story"
+category: "Worked Example"
 tags: ["worked example", "K-12", "boarding school", "implementation"]
 ---
 
@@ -20,13 +20,15 @@ For most schools the order is buildings and doors, then masters, then change key
 
 ## Day 2: Load the buildings and doors
 
-Enter the customer, the site and the nine buildings, then import the door list from CSV or Excel. KeyDog previews the import with row numbers and saves nothing if there is an error.
+Enter the customer, the site and the nine buildings, then [import the door list](/blog/importing-keys-and-doors) from CSV or Excel. KeyDog previews the import with row numbers and saves nothing if there is an error.
 
 ## Day 3: Record the keys you have
 
 Enter each key's symbol, bitting and description, or import them. KeyDog checks each bitting against the keyway's spec and rejects duplicate symbols.
 
 Where the keys belong to a system, rebuild it from the decoded keys and any pulled-cylinder pinnings. Keys that do not fit stay on record as the customer's outside keys.
+
+![Decoded keys on the left and the levels and top master worked out from them on the right, with sample data](/img/app/recovery.png)
 
 ## Day 4: Check the picture
 

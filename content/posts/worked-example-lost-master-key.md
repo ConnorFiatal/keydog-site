@@ -2,9 +2,9 @@
 title: "Worked example: a lost master key, from report to rekey"
 description: "A worked example of responding to a lost master key: what to record, which doors it opens, and how to track the rekey. The figures are illustrative."
 date: "2026-01-13"
-hero: "/img/blog/customer-story-community-college-lost-keys.png"
+updated: "2026-12-27"
 author: "chad-reynolds"
-category: "Customer Story"
+category: "Worked Example"
 tags: ["worked example", "higher education", "lost keys", "rekeying"]
 ---
 
@@ -15,6 +15,8 @@ A community college has 47 active master and change keys and an out-of-date list
 ## Step 1: Record the loss
 
 Report the copy lost in KeyDog. The record notes who had it, the date and any fee, and the exceptions report flags it until someone reinstates it with a reason.
+
+![The KeyDog key desk, with a key out to a holder and buttons for return and lost, with sample data](/img/app/issuance.png)
 
 ## Step 2: Find what it opens
 

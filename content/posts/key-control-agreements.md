@@ -2,10 +2,10 @@
 title: "Key Control Agreements: Recording Who Signed and What They Agreed"
 description: "What goes in a key control agreement, why the signer and the date matter, and what KeyDog records about it."
 date: "2026-04-07"
-hero: "/img/blog/key-agreements-pdf-workflows.png"
+updated: "2026-12-27"
 author: "connor-fiatal"
 category: "Feature"
-tags: ["key agreements", "key control", "policy", "documentation"]
+tags: ["key agreements", "key control", "restricted keyways"]
 ---
 
 Many restricted keyways require a signed key control agreement naming who may order keys for a system.
@@ -26,7 +26,7 @@ KeyDog stores each agreement against the key system it covers:
 - the authorized signers,
 - the signing date and an optional expiry date,
 - the version of the terms that was signed, and
-- a document reference.
+- the signed copy itself, or a reference to where it is kept.
 
 For a restricted keyway, KeyDog refuses an order unless the system has an authorized signer and a signed agreement that has not expired.
 
@@ -34,6 +34,6 @@ For a restricted keyway, KeyDog refuses an order unless the system has an author
 
 - Before the first restricted order, confirm the signer is current and the agreement is signed.
 - Enter the signing date, the expiry date and the factory system number.
-- Keep the signed copy, and put its location in the document reference.
+- Attach the signed copy to the agreement.
 - Review signers each year.
 - When an authorized signer leaves, record the change the same day.

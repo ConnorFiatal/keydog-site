@@ -566,6 +566,7 @@ code { font-family: var(--mono); font-size: 0.9em; }
 .prose hr { border: 0; border-top: 1px solid var(--line); margin-block: 2.2em; }
 .prose img { border: 1px solid var(--line); }
 .prose table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+@media (max-width: 640px) { .prose table { display: block; overflow-x: auto; } }
 .prose th, .prose td { text-align: left; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--line); }
 .prose th { font-family: var(--mono); font-size: 0.78rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); border-bottom-color: var(--ink); }
 

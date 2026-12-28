@@ -2,12 +2,15 @@
 title: "Introducing KeyDog: Master Key Systems, Pinning and Key Control"
 description: "KeyDog is Windows software for designing master key systems, pinning cylinders, recovering inherited systems and tracking keys. What it does, who it is for, and what it does not do yet."
 date: "2026-11-16"
+updated: "2026-12-27"
 author: "connor-fiatal"
 category: "Company"
 tags: ["announcement", "master key systems", "pinning", "key control"]
 ---
 
 KeyDog is a Windows program for designing master key systems, pinning cylinders, recovering systems with no records, and tracking every key.
+
+![The KeyDog home screen, with sample data](/img/app/main.png)
 
 ## Why we built it
 

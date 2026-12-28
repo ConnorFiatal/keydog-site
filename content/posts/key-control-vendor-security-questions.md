@@ -2,7 +2,7 @@
 title: "What Procurement Will Ask a Key-Control Vendor About Security"
 description: "The security questions universities ask key-control vendors, and where KeyDog stands on each."
 date: "2026-02-24"
-hero: "/img/blog/higher-ed-soc2-2026.png"
+updated: "2026-12-27"
 author: "connor-fiatal"
 category: "Industry"
 tags: ["security questionnaire", "compliance", "higher education", "procurement"]

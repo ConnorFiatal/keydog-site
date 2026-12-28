@@ -3,13 +3,30 @@ const blog = require('../lib/blog');
 
 const router = express.Router();
 
+// Old addresses from the previous web product.
+const MOVED = {
+  '/customer-story-boarding-school-onboarding': '/worked-example-loading-1200-keys',
+  '/customer-story-community-college-lost-keys': '/worked-example-lost-master-key',
+  '/customer-story-school-district-consolidation': '/worked-example-three-key-lists',
+  '/floor-plans-from-pdf-to-live-access-map': '/floor-plans',
+  '/higher-ed-soc2-2026': '/key-control-vendor-security-questions',
+  '/key-agreements-pdf-workflows': '/key-control-agreements',
+  '/one-instance-per-customer': '/where-keydog-keeps-your-records',
+  '/release-notes-2-3-kiosks-bulk-imports': '/importing-keys-and-doors',
+  '/release-notes-2-4-permissions-engine': '/key-requests-roles-reports',
+  '/category/customer-story': '/category/worked-example',
+  '/category/release-notes': '/category/feature',
+  '/category/product': '/category/feature',
+};
+router.get(Object.keys(MOVED), (req, res) => res.redirect(301, `/blog${MOVED[req.path.toLowerCase().replace(/\/$/, '')]}`));
+
 router.get('/', (req, res) => {
   const baseUrl = req.app.locals.baseUrl;
   const posts = blog.all();
   const categories = blog.categories();
   res.render('blog/index', {
     title: 'The KeyDog Blog · Master Key Systems & Key Control',
-    description: 'Notes on master key system design, pinning, recovery and key control from the team building KeyDog.',
+    description: 'Articles on master key system design, pinning, recovery and key control.',
     canonical: `${baseUrl}/blog`,
     posts,
     categories,
@@ -28,7 +45,7 @@ router.get('/category/:cat', (req, res, next) => {
   const posts = all.filter(p => p.category === match);
   res.render('blog/index', {
     title: `${match} · The KeyDog Blog`,
-    description: `${match} posts from the KeyDog team · master key systems and key control.`,
+    description: `${match} posts on master key systems and key control.`,
     canonical: `${baseUrl}/blog/category/${cat}`,
     posts,
     categories: blog.categories(),

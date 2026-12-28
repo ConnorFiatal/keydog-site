@@ -2,6 +2,7 @@
 title: "Why Spreadsheets Fail for Key Systems"
 description: "Where a key spreadsheet breaks down, what a key record needs to do instead, and how to test a tool."
 date: "2025-11-04"
+updated: "2026-12-27"
 author: "chad-reynolds"
 category: "Industry"
 tags: ["key control", "facilities management", "spreadsheets"]

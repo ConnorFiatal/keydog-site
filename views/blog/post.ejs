@@ -9,7 +9,8 @@
     "headline": <%- JSON.stringify(post.title) %>,
     "description": <%- JSON.stringify(post.description) %>,
     "datePublished": "<%= isoDate(post.date) %>",
-    "author": { "@type": "Person", "name": "<%= post.author ? post.author.name : 'KeyDog Team' %>" },
+<% if (post.updated) { %>    "dateModified": "<%= isoDate(post.updated) %>",
+<% } %>    "author": { "@type": "Person", "name": "<%= post.author ? post.author.name : 'KeyDog Team' %>" },
     "publisher": { "@type": "Organization", "name": "KeyDog", "url": "<%= baseUrl %>" },
     "mainEntityOfPage": "<%= baseUrl %>/blog/<%= post.slug %>",
     "articleSection": "<%= post.category %>"
@@ -30,6 +31,7 @@
         <div class="meta">
           <span class="cat"><%= post.category %></span>
           <time datetime="<%= isoDate(post.date) %>"><%= formatDate(post.date) %></time>
+          <% if (post.updated) { %><span>Updated <time datetime="<%= isoDate(post.updated) %>"><%= formatDate(post.updated) %></time></span><% } %>
           <span><%= post.readingMinutes %> min read</span>
         </div>
         <h1><%= post.title %></h1>
