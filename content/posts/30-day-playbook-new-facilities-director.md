@@ -8,7 +8,7 @@ category: "Industry"
 tags: ["facilities director", "onboarding", "playbook", "leadership transition"]
 ---
 
-You have taken over a campus with little key documentation, and the board wants a report. This plan takes 30 days and does not need new software.
+You have taken over a campus with little key documentation, and the board wants a report. This plan takes 30 days.
 
 ## Week 1: Find out what exists
 

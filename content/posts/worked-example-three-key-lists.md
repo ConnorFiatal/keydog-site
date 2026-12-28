@@ -1,6 +1,6 @@
 ---
 title: "Worked example: three key lists, one record"
-description: "A worked example of combining a key tracker, a door list and paper sign-out sheets into one record. Illustrative, not a customer story."
+description: "A worked example of combining a key tracker, a door list and paper sign-out sheets into one record. The district is illustrative."
 date: "2026-05-19"
 updated: "2026-12-27"
 author: "chad-reynolds"
@@ -8,7 +8,7 @@ category: "Worked Example"
 tags: ["worked example", "K-12", "school district", "consolidation"]
 ---
 
-This is a worked example, not a customer story. The district and its numbers are invented.
+The district in this example is illustrative.
 
 A school district keeps a key tracker, a two-year-old door spreadsheet and paper sign-out sheets in each school office. None of them agree.
 

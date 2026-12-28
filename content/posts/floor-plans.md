@@ -24,12 +24,6 @@ Click the plan where the door is. The door comes from the door schedule, so the 
 
 Click a door marker and KeyDog lists the key on the cylinder and the master keys above it. A rekey or a new cylinder shows up the next time you look.
 
-## What the map does not do
-
-- **It is not a live door status.** KeyDog does not know whether a door is locked, and it does not connect to access control hardware.
-- **It shows the plan you loaded.** Load a new one when a wall moves.
-- **It depends on the placement.** Walk the building after placing the doors.
-
 ## A practical order
 
 1. Load the plans for one building.

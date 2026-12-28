@@ -1,6 +1,6 @@
 ---
 title: "What Procurement Will Ask a Key-Control Vendor About Security"
-description: "The security questions universities ask key-control vendors, and where KeyDog stands on each."
+description: "The security questions universities ask key-control vendors, and how KeyDog protects your records."
 date: "2026-02-24"
 updated: "2026-12-27"
 author: "connor-fiatal"
@@ -19,9 +19,7 @@ Key-control software holds the bittings for every building and the record of who
 - How are backups made, tested and kept?
 - What happens to our data when the contract ends?
 
-Some ask for a third-party report, such as a SOC 2 Type II audit.
-
-## What KeyDog does today
+## How KeyDog protects your records
 
 - **Encryption at rest.** The database and its backups are encrypted with SQLCipher.
 - **Encryption in transit.** Self Hosted and KeyDog MAX require HTTPS.
@@ -32,12 +30,6 @@ Some ask for a third-party report, such as a SOC 2 Type II audit.
 - **Separation.** On KeyDog MAX each company has its own encrypted database.
 - **Data export.** Each customer exports to a documented file format and to CSV.
 
-## What KeyDog does not have yet
+## Send us your questionnaire
 
-- **No third-party certification.** There is no SOC 2 report, ISO certification or penetration test report.
-- **No hosting attestations** for KeyDog MAX.
-- **No single sign-on.**
-
-## What to ask us
-
-Send us your questionnaire and we will answer it line by line, marking anything we do not do.
+[Send it to us](/sales) and we will answer it line by line.

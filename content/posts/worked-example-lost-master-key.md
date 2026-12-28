@@ -8,7 +8,7 @@ category: "Worked Example"
 tags: ["worked example", "higher education", "lost keys", "rekeying"]
 ---
 
-This is a worked example, not a customer story. The college, the counts and the timings are invented.
+The college and the figures in this example are illustrative.
 
 A community college has 47 active master and change keys and an out-of-date list of who holds them. A sub-master goes missing on a Friday.
 

@@ -8,13 +8,13 @@ category: "Worked Example"
 tags: ["worked example", "K-12", "boarding school", "implementation"]
 ---
 
-This is a worked example, not a customer story. The school, the counts and the timings are invented.
+The school and the figures in this example are illustrative.
 
 Take a boarding school with about 1,200 keys across nine buildings, kept in binders and a shared spreadsheet that disagree with each other.
 
 ## Day 1: Set up and decide the scope
 
-Create the encrypted database and print its recovery sheet. Without the passphrase, nothing in the file can be read.
+Create the encrypted database and print its recovery sheet. Store the sheet and the passphrase somewhere safe.
 
 For most schools the order is buildings and doors, then masters, then change keys, then holders.
 

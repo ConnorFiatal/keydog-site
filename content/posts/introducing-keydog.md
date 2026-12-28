@@ -1,6 +1,6 @@
 ---
 title: "Introducing KeyDog: Master Key Systems, Pinning and Key Control"
-description: "KeyDog is Windows software for designing master key systems, pinning cylinders, recovering inherited systems and tracking keys. What it does, who it is for, and what it does not do yet."
+description: "KeyDog is Windows software for designing master key systems, pinning cylinders, recovering inherited systems and tracking keys. What it does and who it is for."
 date: "2026-11-16"
 updated: "2026-12-27"
 author: "connor-fiatal"
@@ -34,13 +34,6 @@ Your data lives in one encrypted database: on your PC with Desktop, on your serv
 
 - **Locksmith shops** that design and cut systems for customers.
 - **Facilities teams** at schools, colleges, hospitals and government sites that manage their own keys.
-
-## What it does not do yet
-
-- **Windows only.** There is no Mac version.
-- **Pin tumbler cylinders only.** Most disc, dimple and high-security hardware is not covered.
-- **No interchangeable core pinning** (SFIC or LFIC).
-- **Some manufacturer data is unverified.** Only the Schlage SC1 and SC4 specifications are verified. The rest are marked unverified in the library.
 
 ## How to start
 

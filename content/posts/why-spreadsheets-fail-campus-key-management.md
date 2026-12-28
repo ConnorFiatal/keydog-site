@@ -38,8 +38,6 @@ Try three things with your own data:
 - Change a bitting and see whether the old value is still recorded.
 - Ask which doors a master opens. It should take less than a minute.
 
-## Where a spreadsheet still helps
-
-Use one for a quick calculation, a one-off comparison or a list you hand to someone else.
+## Where KeyDog fits
 
 KeyDog keeps the design, the pinning, the records and the custody trail in one encrypted database, and exports to open formats.

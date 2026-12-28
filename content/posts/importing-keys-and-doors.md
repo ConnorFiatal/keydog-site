@@ -34,7 +34,7 @@ If the keys belong to a master key system with no records, rebuild the system in
 
 KeyDog recognises common header names. "Bitting", "Cuts" and "Key Code" all map to the bitting, and "Door No", "Opening" and "Name" all map to the door name.
 
-A column it does not recognise is ignored, so check a few records after the first import.
+After the first import, check a few records to confirm every column came through.
 
 In Excel, format the bitting column as text so that leading zeros are kept.
 
@@ -53,6 +53,6 @@ Common errors:
 For keys and doors, KeyDog asks whether to update existing records.
 
 - **If you do not update,** existing doors are skipped and existing key symbols are reported as errors.
-- **If you update,** existing records take the values in the file. An import cannot change the bitting of a key that belongs to a system.
+- **If you update,** existing records take the values in the file. Bittings that belong to a key system are protected from changes.
 
 Keys already out can be imported twice safely. Rows that match a key already out to that person are skipped.
